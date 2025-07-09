@@ -41,7 +41,7 @@
     + Software installation disks for common software (not highly-specialized, discipline-specific software needed to render or emulate files in the future). Add these to our in-house "library" in the DAS cubicle to be used for future access purposes like emulation. 
  
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections/raw/7433080e3b5499296c17dd7dc1f320f44e8e7917/Wiki-Images/Digital-Media/DigitalMedia-Visualization-Transfer-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/raw/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Digital-Media/DigitalMedia-Visualization-Transfer-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
