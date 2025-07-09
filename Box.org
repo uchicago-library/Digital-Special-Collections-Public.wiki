@@ -84,7 +84,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 * III. Accessioning and Processing
 ** Arrangement, description, and restrictions review
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -97,7 +97,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Finalize the arrangement of files in the appraisal tab. All restricted files must be in the appropriate Restricted subfolder. 
 
 ** Migrate files to preservation formats for access
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]] 
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]] 
 1. Generate the Archivematica SIP. This is an automatic process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. 
 1. Normalize files for access. Conversions should be noted in ArchivesSpace item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record. 
@@ -109,7 +109,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
 
 ** Prepare an access copy (DIP)
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
 1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the Access folder. 
 1. Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder.
@@ -126,7 +126,7 @@ Right click or control click to open a larger view of this image in a new tab
     + A link to a file inventory or a file path in each Item record. 
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
-** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
+** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public-Public/wiki/ArchivesSpace][ArchivesSpace]]
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Box-Workflow/Box-Visualization-Accessioning-Section.png]]
 1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
 
