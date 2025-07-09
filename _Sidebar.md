@@ -1,4 +1,4 @@
-# [Home](https://github.com/uchicago-library/Digital-Special-Collections/wiki)
+# [Home](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki)
 
 # I. [Pre-Ingest](https://github.com/uchicago-library/Digital-Special-Collectionshttps://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Pre%E2%80%90Ingest)
 * [Digital Media](https://github.com/uchicago-library/Digital-Special-Collectionshttps://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Digital-Media#i-pre-ingest)
