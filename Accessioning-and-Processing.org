@@ -6,7 +6,7 @@ The following instructions are for accessioning and processing digital files aft
 | Email |[[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Email Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Email#iii-accessioning-and-processing][Email Accessioning and Processing Steps]] |
 
 ** Arrangement, description, and restrictions review
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -18,7 +18,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory in the appraisal tab for the AIP. Save this to the Access folder and add a file path to the file inventory to the appropriate ArchivesSpace Item record.
 
 ** Migrate files to preservation formats for access 
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
 1. Generate the Archivematica SIP. This is an automated process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica-Instructions][Archivematica]] and should complete with minimal intervention. 
 1. Normalize files for access. Conversions should be noted in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record. 
@@ -28,7 +28,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Download the packaged Archivematica AIP and transfer it to the Preservation folder. 
 
 ** Prepare an access copy (DIP)
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c59a8ae80d4020e011b6564d0104079eb403ae4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
 1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica-Instructions][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the Access folder. /Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder/.
 1. Add the Archivematica transfer ID to the Digital Object Record in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. 
@@ -46,7 +46,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
 ** Permanently store or discard any physical items (applicable to digital media and drives workflow)
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4-DecisionTree.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4-DecisionTree.png]]
 1. Revisit the donor agreement to determine if any physical items need to be returned to the donor. If so, return the items. 
 1. Digital media or drives may be kept if they meet the following criteria: 
    + The item has artefactual value 
