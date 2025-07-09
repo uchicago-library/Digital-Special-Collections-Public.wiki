@@ -1,0 +1,31 @@
+* Mac USB Disk Drive
+
+This disk drive is only compatible with Mac computers and will not work with either computer in the DAS cubicle or the USB WriteBlocker. Check with the Digital Accessions Specialist before using this device.
+
+** Box Contents
+The disk drive is in the devices drawer. The only cord you need is connected to the drive itself.
+
+** Set-Up
+1. Plug the USB end of the disk drive cord into a USB port on the computer. The drive may make a whirring sound.
+
+** Reading Media
+1. Insert the disk into the slot on the front of the drive. The drive should "grab" onto and pull in the disk automatically. Do not force the disk into the drive.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/Mac-Disk-Drive/Mac-DiskDrive-Front.png]]
+2. The drive will make a whirring sound and an icon should appear on the screen. Double click on the icon to view the disk contents.
+
+** Removing media
+ 1. To safely eject the disk, right click or control click on the desktop icon for the disk and select Eject.
+ 1. After a moment the icon should disappear from the screen. If sounds are on, you can hear a click noise.
+ 1. The disk should automatically pop out of the drive.
+
+** Repacking the device
+ 1. Return the drive to the devices drawer.
+  * *Under no circumstances should the drive be put away with a disk still inside.* If you have an issue ejecting the disk from the drive, follow the troubleshooting steps below or ask the Digital Accessions Specialist for assistance.
+
+** Troubleshooting
+*** The disk contents do not appear on the screen after a disk has been inserted.
+ * Open up finder (The blue face icon) and look under locations on the left side of the window. There may be a new entry in the list with the name of the disk. If the disk appears, click on the name to view the files.
+
+*** The disk will not eject.
+ * make sure that you have ejected the disk according to the directions above. Unplug the cord from the USB port and try a different port on the computer. If there are no other ports available, replug the cable into the same port. If the drive icon appears on the screen again, attempt the instructions for ejecting the disk. If the disk remains stuck, ask the DAS for assistance.

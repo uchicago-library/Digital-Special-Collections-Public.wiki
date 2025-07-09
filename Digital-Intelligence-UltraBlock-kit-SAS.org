@@ -1,0 +1,33 @@
+* Digital Intelligence UltraBlock kit SAS
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/SAS-WriteBlocker/SAS-Bridge-Box.png]]
+
+A device which is installed between storage media and the DAS computer is called a "bridge kit". The bridge kit has one connector for the storage media and another connector for the DAS computer. It allows you to read, but not alter the storage device under investigation.
+
+** Box Contents
+ * Bridge
+ * [[https://commons.wikimedia.org/wiki/File:USB_Type-A_plug_B%26W.svg][USB A]] to [[https://commons.wikimedia.org/wiki/File:USB_Type-B_plug_coloured.svg][USB B]] cable
+ * Unified [[https://commons.wikimedia.org/wiki/File:SFF-8484-internal-connector-0a.jpg][SAS]]/[[https://commons.wikimedia.org/wiki/File:SATA_Data_Cable.jpg][SATA]] cable
+ * power cable
+
+** Set-Up
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/SAS-WriteBlocker/SAS-Bridge-Top.png]]
+ 1. Connect the SAS drive to the SAS and DC Out ports on the side of the bridge
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/SAS-WriteBlocker/SAS-Bridge-SAS-Side.png]]
+ 1. Connect the bridge to the computer using the USB cable and the USB port on the opposite side of the bridge
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/SAS-WriteBlocker/SAS-Bridge-USB-Side.png]]
+ 1. Connect the power cable to the surge protector on the floor of the DAS cubicle and the bridge
+ 1. Turn on the bridge using the power button on the top of the bridge 
+  * Do not plug anything into the bridge while it is on. The bridge must be powered off before a drive is connected.
+
+** Investigate the drive
+
+** Repacking the bridge
+ 1. Safely eject the drive.
+ 1. Turn off the bridge
+ 1. Unplug the drive from the bridge
+ 1. Remove the cables from the drive and return them to the bag.
+
+** Troubleshooting
+ * If you encounter issues, refer to the Quick Reference Guide

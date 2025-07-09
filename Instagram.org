@@ -1,0 +1,53 @@
+* I. Pre-Ingest 
+** Log receipt of items
+3. Add an entry to the SCRC accession log in order to claim or note an accession number for the accession. Entries for the digital media or born-digital portions of hybrid accessions should be recorded in the row immediately below the entry for the analog portion of accession. The following fields should be used in the accession log:
+    + Accession number. (Entries for the digital media or born-digital portions of hybrid accessions should use the same accession number as the analog portion of the accession. These accessions no longer have -dig or -digital appended to the accession numbers.)
+    + Date received (if logging digital media separated from an analog collection, this date should match the date the analog collection was received), 
+    + Date accessioned 
+    + FY accessioned 
+    + Staff member assigned 
+    + Type of collection 
+    + Personal papers / records / collection 
+    + Location (either "In Digital Accessioning" or "LDR") 
+    + Restrictions
+
+** Create a stub record in ArchivesSpace
+4. Create a stub record for the accession in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. The stub record should include the following:
+    + Collection title
+    + Accession number
+    + Accession date
+    + General description of files transferred from network
+    + Conditions governing rights and access
+    + Provenance information that is known at the time materials are received
+
+* II. Transfer
+** Donor Instructions
+1. Instruct the donor to download their Instagram data using instructions from the Instagram Privacy Center. 
+2. This should result in a zip file of html files. Follow the instructions for transferring files through [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box][Box]] to transfer the zip file to staging.
+
+** Remove PII and unnecessary files
+The zip file from Instagram will contain PII and additional data about the Instagram account that should not be retained.
+1. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
+2. If you have not already done so, extract the contents of the zip file using 7Zip.
+
+*** Removing unnecessary files
+1. At the top level of the file structure keep only the media and your_instagram_activities folders and the start_here html file. Your top level file structure should look like the image below. Remember that the Restricted folder is part of the Staging template and not part of the files from Instagram.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/6193af72d6fb9849b37a5c274d7d807d25d51670/Wiki-Images/Social%20Media/Instagram/Intagram-top-level-folders.PNG]]
+1. Within the media folder only retain the other, posts, and stories folders. All other folders can be deleted unless you have been instructed to keep additional content.
+1. Within the your_instagram_activity folder, only retain the content folder. All other folders can be deleted unless you have been instructed to keep additional content.
+
+*** Scrub PII from Posts and Stories files
+The posts and stories html files in \your_instagram_activity\content will likely contain PII. At minimum the Device ID should be removed, but you should examine the files for other PII that needs to removed. Repeat the following instructions for both files.
+1. Open the file in a code editor. Right click on the file name, select Open with..., and choose a code editor. Depending on the editor, you may need to save the file once you have opened it in order for the formatting to display correctly.
+1. Locate the first use of the html tag you wish to delete in the file. You may want to use the search function. (Ctrl + f on Windows)
+1. The html file contains a series of tables with tr blocks and td blocks nestled inside those tr blocks. Do not delete the td blocks or tags because that will change the formatting. Instead highlight starting at the end of the opening td tag to the beginning of the closing td tag. This will encompass the Device Id tag and also a <div> block. The highlighted section will look like the image below. 
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/6193af72d6fb9849b37a5c274d7d807d25d51670/Wiki-Images/Social%20Media/Instagram/Instagram-Highlighted-Section.PNG]]
+
+1. Use the select all shortcut to select all instances of the tag you want to delete. In Windows this shortcut is Ctrl + F2. 
+1. Once all of the instances have been highlighted, delete using the backspace key. 
+1. After the deletion you should be left with td blocks that look like the image below.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/6193af72d6fb9849b37a5c274d7d807d25d51670/Wiki-Images/Social%20Media/Instagram/Instagram-After-Deletion.PNG]]
+1. This process works for exact matches in text. If more than one Device ID value was used, repeat the process to delete them all. 

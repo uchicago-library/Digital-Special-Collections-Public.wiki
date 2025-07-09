@@ -1,0 +1,36 @@
+* Overview
+FTK Imager is used to disk image optical disks that do not have special disk imaging needs.
+
+** Configurations
+
+** Instructions
+1. Open FTK Imager.
+1. Select "Add Evidence Item" from the File menu.
+1. In the pop-up screen, select logical drive as the Source Evidence Type and in the next screen select the drive that corresponds to the media reader or player you are using.
+
+*** Generating a file inventory
+1. Once the evidence item has been selected, it will be listed under the Evidence Tree section of the screen. Right click on the directory that corresponds to the media reader or player you are using and select "Export Directory Listing."
+1. In the pop-up window navigate to the Documentation folder of the collection folder and save the file inventory.
+
+*** Logical Copies
+1. In the Evidence Tree section of the screen locate the [root] folder, this should be at or very close to the top of the file tree.
+1. Right click on the [root] folder and select "Export Files," then select the Unprocessed folder in the collection folder as the destination.
+1. When the transfer has finished, click on the Remove Evidence button at the top of the screen.
+1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using
+
+*** Disk Imaging
+1. Click on the "Capture Disk Image" and select the Unprocessed folder in the collection folder as the destination and the item number as the filename. This will create a disk image of the media item.
+1. When the imaging has finished, click on the Remove Evidence button at the top of the screen.
+1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using.
+
+
+*** Extracting files from a disk image
+1. Open or reopen FTK Imager
+1. Select "Add Evidence Item" from the file menu.
+1. In the pop-up menu, select Image File and in the file explorer window navigate and select the correct disk image.
+1. The disk image contents will display in the Evidence Tree display on the left of the window.
+1. In the Evidence Tree section of the screen locate the [root] folder, this should be at or very close to the top of the file tree.
+1. Right click on the [root] folder and select "Export Files," then select the Unprocessed folder in the collection folder as the destination.
+1. When the transfer has finished, click on the Remove Evidence button at the top of the screen.
+1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using
+1. If you will not be retaining the original disk image, it may now be deleted.

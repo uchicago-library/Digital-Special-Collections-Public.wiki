@@ -1,0 +1,31 @@
+* Overview
+HashMyFiles is used to generate checksums and complete fixity checks.
+
+** Generating Checksums
+1. If you need to generate checksums for a whole folder of files, navigate to the folder in File Explorer and copy the file path.
+1. Open HashMyFiles; there should be an icon on the desktop of the DAS computer.
+1. Click on File in the top left corner and then click on either Add Files or Add Folder, depending upon your needs.
+
+    [[https://github.com/uchicago-library/Digital-Special-Collections/blob/0340bc78762bcad166d72fe7ff31170f9c004257/Wiki-Images/Software/HashMyFiles/HashMyFiles-Select-Menu.PNG]]
+  * If you are generating checksums for a single file:
+   * Select Add Files and navigate to the file in the pop-up window
+  * If you are generating checksums for an entire folder:
+   * Select Add folder and paste the file path you copied earlier into the text box
+
+    
+   * Make sure the "Add files in subfolders" checkbox is ticked and click on OK.
+1. The checksum generation will begin and the bottom of the screen will say Loading
+1. When the process is complete, the results will display in the same window and a total file count will display at the bottom of the window.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/0340bc78762bcad166d72fe7ff31170f9c004257/Wiki-Images/Software/HashMyFiles/HashMyFiles-Results.PNG]]
+
+** Saving the report
+1. Select all of the results using Ctrl + A. All the results should be highlighted in blue and the bottom of the screen should now say how many results have been selected.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/0340bc78762bcad166d72fe7ff31170f9c004257/Wiki-Images/Software/HashMyFiles/HashMyFiles-Results-Selected.PNG]]
+1. Click on the save button in the top left
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/0340bc78762bcad166d72fe7ff31170f9c004257/Wiki-Images/Software/HashMyFiles/HashMyFiles-Save-Button.PNG]]
+1. Title the file HashMyFiles-Report and save it to the Fixity checks folder for the collection. Make sure the file is saved as a txt file.
+
+

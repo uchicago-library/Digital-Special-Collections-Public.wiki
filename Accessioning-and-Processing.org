@@ -1,0 +1,70 @@
+The following instructions are for accessioning and processing digital files after they have been transferred to Digital Special Collections.
+
+| *File Types* | *Workflow Overview* | *Step-by-Step Instructions*  
+| All file types except email | [[https://www.canva.com/design/DAGKxfmlTa0/wR6OF_UqqXsLISZvH0lB6g/view?utm_content=DAGKxfmlTa0&utm_campaign=designshare&utm_medium=link&utm_source=editor][Accessioning and Processing Workflow Visualization]] | Follow steps below. | 
+
+| Email |[[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Email Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Email#iii-accessioning-and-processing][Email Accessioning and Processing Steps]] |
+
+** Arrangement, description, and restrictions review
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE
+1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions][Archivematica]] and continue with the workflow. 
+1. Start a Digital Object record in the appraisal tab of Archivematica. This should include the title, identifier, and conditions governing access if known. At this point in the workflow the title and identifier should both be the assigned unique identifier. Refer to the Description Guidelines for ArchivesSpace for further instructions.
+1. Use the Preview file and Examine contents tabs of the Analysis pane to survey file contents for possible restricted administrative content such as financial materials, personnel records, or student files. Follow the department’s Restrictions Decision Tree to know what type of content to restrict. Move any files with found restrictions to the appropriate Restricted sub-folder based on the restriction period. Note new restrictions in the “conditions governing access” notes in the Collection and Item records in ArchivesSpace.
+1. Use the Preview file and Examine contents tabs of the Analysis pane to better understand contents of files. In [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]], write scope and contents notes for the Collection and Item records. Note the total size and count of files in your scope notes (can use BulkReviewer, Hash My Files, and TreesizePro reports). Change the titles of Item records in ArchivesSpace to better reflect contents ("3.5-inch floppy disk, Ethnomusicology Book Project, Chapters 1-3"). 
+1. Finalize the arrangement of files in the appraisal tab. All restricted files must be in the appropriate Restriced subfolder. 
+1. Generate a file inventory in the appraisal tab for the AIP. Save this to the Access folder and add a file path to the file inventory to the appropriate ArchivesSpace Item record.
+
+** Migrate files to preservation formats for access 
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
+1. Generate the Archivematica SIP. This is an automated process in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions][Archivematica]] and should complete with minimal intervention. 
+1. Normalize files for access. Conversions should be noted in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item and/or collection records. 
+1. Connect the files from the transfer to the Digital Object Record. 
+
+** Save preservation copy (AIP)
+1. Package the AIP in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions][Archivematica]]. This is an automated process that should complete with minimal intervention. 
+1. Download the packaged Archivematica AIP and transfer it to the Preservation folder. 
+
+** Prepare an access copy (DIP)
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c59a8ae80d4020e011b6564d0104079eb403ae4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
+1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions][Archivematica]]. This is an automated process that should complete with minimal intervention. 
+1. Download the DIP from Archivematica and transfer it to the Access folder. /Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder/.
+1. Add the Archivematica transfer ID to the Digital Object Record in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. 
+
+** Finalize description
+1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
+    + Date information
+    + Total File size and count
+    + Scope and contents note
+    + Conditions governing access note
+    + Conditions governing use note
+    + Physical Characteristics and Technical Requirements note
+    + Processing information note (choices to normalize file formats, redact or remove PII, if material could not be processed because of technical limitations, etc.)
+    + A link to a file inventory or a file path in each Item record. 
+1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
+
+** Permanently store or discard any physical items (applicable to digital media and drives workflow)
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/2522a5c19d1a7a9fb3d7b4451615b1499fa3ca82/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4-DecisionTree.png]]
+1. Revisit the donor agreement to determine if any physical items need to be returned to the donor. If so, return the items. 
+1. Digital media or drives may be kept if they meet the following criteria: 
+   + The item has artefactual value 
+   + File transfer was unsuccessful 
+   + The file contents require specialized software or research data 
+   + The label on the item cannot be read 
+       + If any of these criteria are met, box the item, shelve it in long-term storage in the back of North, and update the item’s location in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. 
+1. If none of the above criteria have been met, the item can be put in the e-recycling bin once verification of a server backup has been received. 
+
+** Update status and location in ArchivesSpace
+1. Update the status of the accession from “in-progress” to “completed” in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. Any additional information should be added to the accession record if needed. 
+1. Check to make sure the location information for any physical items being kept is up-to-date.
+
+** Update SCRC accession log 
+1. Update the entry in the SCRC accession log with the date accessioned, FY accessioned, and any restrictions added. 
+
+** Clean up working copies of files
+1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted. 
+1. If files were transferred via Box, delete the Box folder that was used.
+1. If files were transferred from OneDrive or from SharePoint, any remaining working copies on the computer used for the original transfer/sync should also be deleted.
+1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions][Archivematica]] dashboard. 

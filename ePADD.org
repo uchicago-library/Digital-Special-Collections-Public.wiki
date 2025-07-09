@@ -1,0 +1,123 @@
+* Overview
+ePADD is used to convert email inboxes to mbox or eml format, identify duplicate messages, scan email messages for PII, and appraise email files.
+
+** Configurations
+
+*** Using emailchemy
+If the email files you need to work with are not in mbox or eml format, they will need to be converted with emailchemy.
+
+*You will need:*
+The emailchemy dongle. This is the labeled usb stick in a pouch in the devices drawer in the DAS cubicle. The dongle should work on any computer that has ePADD installed.  
+
+1. Insert the dongle into one of the USB ports on the computer. You do not need to open the USB file contents and can close the file explorer window if it automatically opens. 
+
+2. Open ePADD. After double clicking on the desktop icon, ePADD will open in a browser window. 
+
+3. Scroll down on the main screen of ePADD to the Import section. When ePADD has first started the Emailchemy license line will say "No license dongle present" in red. It may take up to a minute for the license dongle to register as ePADD finishes booting up, but the status should change to "License active" in green.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/Emailchemy-no-dongle.PNG]]
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/4b3e2738c4e7fe75621a436f2addffa0c7011988/Wiki-Images/Software/ePADD/ePADD-license-active.PNG]]
+
+4. Remember to safely eject the dongle before removing it from the computer once you are finished. 
+
+** Importing email
+
+*** About this Archive metadata
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/About-this-archive.PNG]]
+
+Before you can begin importing files, you will need to fill out three fields of information about the accession in the About this Archive section.
+
+1. Name of Archive Owner - This should be the name of the person whose email you are accessioning. E.g. Jane Doe.
+1. Primary email address - This should be the email address for the email inbox or emails you are accessioning. E.g. jane-doe@gmail.com
+1. Archive Title - This should be the title of the collection or accession these emails are from. Use the same title used in ArchivesSpace. E.g. Doe, Jane. Papers.
+
+*** Importing mbox files
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/MBOX-upload.PNG]]
+
+If the inbox you are accessioning is already in mbox format, use these instructions. If the inbox is not in mbox format it will need to be converted with emailchemy. Use the instructions for configuring emailchemy above, and use the instructions below for non-mbox files.
+1. Scroll down to the MBOX Files section
+1. Use the browse button to locate the working copy of files you would like to upload and then click confirm.
+1. If there are additional files or folders you want to include you can repeat the step above until you have selected all the files.
+1. Scroll down to the very bottom of the page (not just the section) and click the blue next button.
+
+*** Importing non-mbox files
+1. Before you begin, make sure that you have followed the instructions to set up emailchemy and that ePADD has registered the license. 
+1. Use the browse button to locate the working copy of files you would like to upload and then click confirm.
+1. Use the drop-down menu underneath Input File Format to select the format the files are in. If you are unsure, check the documentation in the Documentation folder or the Accession record in ArchivesSpace for more information.
+1. Unless you are importing more than one source of email at a time, you can leave the Name of email source field blank.
+1. Scroll to the bottom of the screen (not just the section) and click on the blue next button.
+
+*** Selecting folders
+On the next page you will select which folders from within the account you will transfer.
+1. Refer to communication with the donor, the donor agreement, and the accession record on ArchivesSpace to verify which folders should be transferred. Select the folders you wish to transfer. To transfer the whole account, select all the folders.
+1. Click next.
+1. The import will begin. Depending on the size of the files, this may take some time.
+
+** Reviewing import results
+
+*** DeDuplicating emails
+ePADD will automatically dedupe email messages in the inboxes you import, but the results of that process need to be reviewed and recorded in ArchivesSpace.
+
+*** Reviewing import reports
+
+1. While in the Appraisal module, click on the Browse tab, and then click on the Reports button.
+1. This will open up a file with information and error reports for the import. Underneath "Summary of error types" should be a line with the number of duplicate messages that were detected, such as "47 duplicate messages". 
+1. Note the number of duplicate emails in the Notes - Processing Information field of the ArchivesSpace Item record.
+1. Export and save copy of the import report to the Documentation folder.
+
+** Appraising emails
+
+*** Lexicon Search (PII Scan)
+1. While in the Appraisal module, click on the Browse tab, and then click on the Lexicon Search.
+1. This will open up the lexicon browse screen which will display all the lexicons currently available. If there is an additional or new lexicon you would like to import, you can do so on this page.
+1. Click on an existing lexicon to view the categories for that lexicon.
+1. Click on one of the categories to see all messages that contain a term in that category.
+
+**** Editing a lexicon
+
+*** Reviewing and Browsing emails
+1. In the Appraisal module click on the Browse tab.
+1. Click on either the Correspondents or Entities buttons to view correspondents and entities found in the emails.
+  * Entities in ePADD refers to subjects found by ePADD's natual language processing toolkit. These can include people, corporations and government agencies, diseases, awards, events, and other subjects. 
+1. From these pages you can review and browse email messages.
+
+*** Reviewing email attachments
+1. In the Appraisal tab click on Browse and then click on either Image Attachments or All Attachments.
+1. These will open up a list of attachments with image previews in chronological order. You can click on these to view the attachments.
+
+*** Reviewing metadata
+1. From the Dashboard in the Appraisal module locate the transfer you are working on and click on the pin symbol to the right of the collection name.
+1. This will open a pop-up window with information about the collection that should be recorded in the ArchivesSpace records.
+  * Record the date range in the ArchivesSpace Item record under Dates.
+  * Record the number of messages in the ArchivesSpace Item record under Extents.
+
+
+** Labeling emails
+Labeling emails that contain PII or other sensitive information will enable filtering out those emails when exporting DIP copies of the inbox. 
+1. In the Appraisal module, click on the search tab and then click on the Advanced Search link at the bottom of the page.
+1. Scroll down to the Miscellaneous section and under Lexicons select Sensitive, then click on the blue Search button at the bottom of the screen. This will open up a new window with the search results.
+1. Click on the Labels button on the top right. This will open up a list of available labels. 
+1. Find the restriction label for the appropriate amount of time and select Set For All to label all of the messages with the restriction.
+
+*** Adding new labels 
+1. In the Appraisal module click on Browse, then click on Folders, and then click on Manage labels.
+1. Click on the new label button and fill out the label type. If adding a new restrictions category, you will need to select Restriction label.
+1. Add a label name.
+1. If this is a label for content that is restricted for a set amount of time, set Until Date as the Restriction type and fill out the Restricted until field with the date the restriction will expire.
+1. Click on the blue update button at the bottom of the window to save.
+
+** Exporting
+1. Click on the Export tab to open up the Export options window.
+
+*** Exporting Message Headers (this will serve as a file inventory)
+1. In the Processing module click on the Export tab.
+1. Select Export Headers (CSV) in the drop-down menu.
+1. Click on the Browse button under "Specify Location" and navigate to the Documentation folder.
+1. Click on the blue Export button.
+
+** Saving an AIP and updated working copy
+
+*** Reviewing email contents
+ * Using the search functions
+ * Writing the Scope and Contents Notes

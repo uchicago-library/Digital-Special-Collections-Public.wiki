@@ -1,0 +1,109 @@
+* Overview and Visualization
+[[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Visualization]]
+* I. Pre-Ingest
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/004163c07a0cb06d2209414d186bdc52fbb4a7ae/Wiki-Images/Email-Visualization-PreIngest-Section.png]]
+** Obtain files
+If email files are being transferred through Box, follow the steps from the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box][Box Workflow]] until you have downloaded the files from Box. Then start this workflow at the Create a stub record in ArchivesSpace step below.
+
+If materials are being transferred by IT, work with IT and the Head of Digital Special Collections to gain access to files, using steps from this workflow, the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Local-Network--(SFTP)][Local Network Workflow]], and the other cloud services workflows as needed and appropriate. 
+
+** Log receipt of items
+1. If the email files make up the entire accession, Add an entry to the SCRC accession log in order to claim an accession number for the accession. The following fields should be used in the accession log:
+    + Accession number (no longer appending -digital to the end) 
+    + Date received
+    + Date accessioned 
+    + FY accessioned 
+    + Staff member assigned 
+    + Type of collection 
+    + Personal papers / records / collection 
+    + Location (either "In Digital Accessioning" or "LDR") 
+    + Restrictions
+
+** Create a stub record in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+4. Create a stub record for the accession in ArchivesSpace. The stub record should include the following:
+    + Collection title
+    + Accession number
+    + Accession date
+    + Conditions governing rights and access
+    + Provenance information that is known at the time materials are received
+
+* II. Transfer
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c836ce8cfbac3db06dfbdfbf63bf242ff6e807ec/Wiki-Images/Email-Visualization-Transfer-Section.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE
+
+** Update records in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+1. Mark the ArchivesSpace accession record as in progress.
+1. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.).
+3. If files in the accession are younger than 30 days old, the materials will need to be quarantined to ensure that virus-scanning software is up to date. Update the ArchivesSpace accession record with the date that files can be accessioned.
+
+** Prepare a landing spot for the files in a secure server space
+5. Create a temporary folder in Staging by creating a copy of the Template folder inside Staging and renaming it with the EADID. Make sure to add the EADID to the SCRC EADID list if you created a new one. 
+6. Within the new EADID folder you just created in Staging, create another folder with the accession number for the items you are transferring. Move the Admin and Data folders into that accession folder.
+7. Move any administrative documentation, including any lists of deaccessioned materials, to the Documentation folder.
+
+** Transfer files into secure server space
+4. Regardless of transfer method, move files into the Unprocessed folder in Staging. 
+5. Scan the files for viruses.
+6. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.  This will be the fixity information kept for the original copy. 
+
+** Create working copy of mbox
+18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using TeraCopy, make a copy of the contents of the Unprocessed folder and put it in the Working. This will be the working copy.
+
+** Upload working copy to [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ePADD][ePADD]]
+1. Generate a SHA 256 checksum for the working copy. This will only be used to verify that the file was successfully imported into ePADD. 
+1. Import the working copy into ePADD, ensure that the checksums are verified.
+1. If the inbox is not in mbox format, use emailchemy in ePADD to convert it to mbox. Make sure that the emailchemy dongle is plugged into your workstation.  
+
+* III. Accessioning and Processing
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part1.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE
+
+** Appraise files in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ePADD][ePADD]]
+1. Use ePADD to delete exact duplicate messages. 
+1. Record deletions in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item record. 
+1. Use the Sensitive Content Scan feature in ePADD to look for sensitive and protected content. Use both the built-in sensitive content lexicon and any other lexicons that are relevant to the known contents. 
+1. Use the results of the scan to label any messages with identified PII or other protected content. 
+1. Add any discovered restrictions to ArchivesSpace collection and item records. 
+1. If research interest justifies the time, generate an initial message inventory using the ePADD header export feature. 
+1. Use ePADD to survey the contents of the inbox
+1. Write Scope and Contents notes for the collection and item level records in ArchivesSpace based on findings. 
+1. Download the processed version of the inbox from ePADD, making sure to exclude any restricted emails. This is now the working copy of the inbox. Any generated reports should be saved in the Log files folder.
+
+** Migrate email attachments to preservation formats for access
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part2.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE
+
+1. Run [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Attachment-Converter][Attachment Converter]] on the working copy to generate an access copy. A report of any conversion failures should be saved. 
+1. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.  This will be the fixity information kept for the access copy. 
+2. If this email inbox makes up the entire accession, the AIP and DIP can be stored and the accession finished following the steps below. If the email inbox is part of a larger accession, move the original and access copies to the appropriate folders and proceed with the rest of the accession. 
+
+** Move AIP and DIP to storage
+1. Make sure the original inbox is in the Preservation folder and the processed and normalized access copy is in the Access folder. 
+
+** Finalize description
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part3.png]]
+1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
+    + Date information
+    + Total File size and count
+    + Scope and contents note
+    + Conditions governing access note
+    + Conditions governing use note
+    + Physical Characteristics and Technical Requirements note
+    + Processing information note (choices to normalize file formats, redact or remove PII, if material could not be processed because of technical limitations, etc.)
+    + A link to a message inventory - if it was created - in the Item record. 
+1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record.
+
+** Update status and location in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
+
+** Update SCRC accession log 
+1. Update the entry in the SCRC accession log with the date accessioned, FY accessioned, and any restrictions added.
+
+** Clean up working copies of files
+1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted. 

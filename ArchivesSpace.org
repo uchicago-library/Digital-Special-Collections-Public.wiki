@@ -1,0 +1,206 @@
+* Overview
+
+*** Jump to instructions for 
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#accession-records][Accession Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#collection-records][Collection Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#series-records][Series Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#item-records][Item Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#digital-object-records][Digital Object Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#media-locations][Adding Locations]]
+
+
+** Accession Records
+
+*** Creating Accession Records
+1. To start a new accession, click on the Create drop down menu in the top left corner of the main screen and select Accession.
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/CreateAccessionButton.PNG]]
+1. Refer to the instructions on the workflow pages to determine which fields should be filled and refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for more specifics about how each field should be filled out. 
+ * *Please note*: ArchivesSpace will not allow you to save the record until you have at least entered an identifier (the accession number). 
+1. Remember to save the accession record by clicking on the blue save button when you are done; ArchivesSpace does not autosave records. 
+
+*** Update Accession Record Status
+1. Open up the Accession you want to update.
+1. Click on the blue Edit button in the top left.
+1. Scroll down to the Collection Management section.
+1. If you are starting a new accession record you will need to click on the Add Collection Management Fields button.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Collection-Management.PNG]]
+1. In the drop-down menu next to Processing Status select the correct status for the accession. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for which status is appropriate.
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Other-Finding-Aids.PNG]]
+1. Remember to click the blue Save Accession button at the bottom of the page when you have finished editing the record.
+
+
+** Collection Records
+
+*** Creating Collection records
+Because default values are used to prepopulate some fields in records collection records cannot be spawned from accession records and instead must be created from scratch. 
+1. At the top of the page click on the Create drop-down menu and click on Resource.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/a58144ae1b39f7a34e9abfee5173d02b5dae15e1/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-CreateResource.PNG]]
+1. Refer to the appropriate workflow page and the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for guidance on which fields to fill out, making sure to select Collection as the Level of Description.
+ * *Please note*: ArchivesSpace will not allow you to save a collection record until you have filled out the Title, Identifier, Level of Description, Language, Dates, Extent, Language of Description and Script of Description fields. These fields all have a red asterisk. 
+1. Remember to save the accession record when you are done; ArchivesSpace does not autosave records. 
+
+** Series Records
+
+*** Creating Series Records
+1. Navigate to the collection record you wish to edit.
+1. Click on the blue Edit button
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/4100bae3821c503c8904f0a4cd91bdfab79d4077/Wiki-Images/Software/ArchivesSpace/EditCollection.PNG]]
+1. At the top of the screen will be a file tree. The top record is this tree is the collection record. Make sure it is selected and click the Add Child button above.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/CollectionAddChild.PNG]]
+1. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for guidance on which fields to fill out, making sure to select Series as the level of description before saving.
+ * *Please note*: ArchivesSpace will require you to at least add a level of description before the record can be saved.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/SeriesRecord.PNG]] 
+
+** Sub Series Records
+
+*** Creating Sub Series Records
+1. Navigate to the collection record you wish to add to  
+1. Click on the blue Edit button
+ 
+  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/EditCollection.PNG]]
+1. At the top of the screen will be a file tree. Make sure the series record you wish to add to is highlighted and click the Add Child button above.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/SeriesAddChild.PNG]]
+
+1. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for guidance on which fields to fill out, making sure to select Sub-Series as the level of description before saving. 
+ * If you need to add another sub-series record to the same series you can click on the +1 blue button next to the save button at the bottom of the screen. This will save the current record and create another record on the same level in the file tree. 
+  
+  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/SavePlusOne.PNG]]
+
+ * *Please note*: ArchivesSpace will require you to at least add a level of description before the record can be saved.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/SubSeriesRecord.PNG]]
+
+** Item Records
+
+*** Creating Item Records
+1. Navigate to the collection record you wish to add to   
+1. Click on the blue Edit button
+  
+  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/EditCollection.PNG]]  
+1. At the top of the screen will be a file tree. Make sure the series or sub-series record you wish to add to is highlighted and click the Add Child button above.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/4100bae3821c503c8904f0a4cd91bdfab79d4077/Wiki-Images/Software/ArchivesSpace/SubSeriesAddChild.PNG]] 
+1. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for guidance on which fields to fill out, making sure to select Item as the level of description before saving.
+ * *Please note*: ArchivesSpace will require you to add at least the Title, identifier, and level of description before saving the record. 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/ItemRecord.PNG]]
+
+*** Adding file inventories
+1. Open the Item record you want to edit
+1. Click on the blue Edit button in the top left
+1. Scroll down to the Notes section and click on the Add Note button
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Add-Notes.PNG]]
+1. In the drop down menu next to Note Type select Other Finding Aids
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Other-Finding-Aids.PNG]]
+1. Open up the folder for the accession and locate the file inventory (that should have been made using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]) in the Documentation.
+1. Copy the full file path to the file inventory.
+1. Paste the file path in the text box for the Other Finding Aids note you created in ArchivesSpace.
+
+
+1. Remember to click the blue Save Archival Object button at the bottom of the screen when you are finished editing the Item record.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Save-Archival-Object.PNG]]
+
+** Digital Object Records
+
+*** Creating Digital Object Records
+Digital Object records are created in Archivematica and appear in ArchivesSpace once the AIP storage step of the Archivematica transfer is completed. The steps for this process can be found on the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions#creating-digital-object-records][Archivematica instructions page]].
+
+*** Adding DIP filepaths
+1. Open the Digital Object record you want to edit in ArchivesSpace
+1. Click on the blue Edit button in the top left
+1. Scroll down to the File Versions section and click on the Add File Version button
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-File-Versions.PNG]]
+1. Open up the collection folder
+1. Locate the DIP in the access folder and copy the full file path to the DIP
+1. Paste the file path into the File URI field of the File Versions section in ArchivesSpace
+
+
+1. Remember to click on the blue Save Digital Object button at the bottom of the screen when you are finished editing.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Save-Digital-Object.PNG]]
+
+** Media Locations
+*** Adding items to boxes
+Box and location information for accessions is updated in the Instances section of the record.
+1. To add location information for an accession, scroll down to the Instances section and click on Add Container Instance.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/Instances.PNG]]
+1. Select Accession from the Type drop down menu. 
+ 1. If the box the accession is in has not been added to ArchivesSpace, use the Add a New Box instructions below
+ 1. If the box the accession is in has already been entered into ArchivesSpace, but items from this accession *have not* been linked to the box before, use the Adding to a Multi-Accession Box instructions below
+ 1. If the box the accession is in has already been entered into ArchivesSpace and items from this accession *have* been linked to this box before, the box should appear in the drop-down menu when you type the indicator in the Top Container text box. 
+
+*** Add a New Box
+1. Select “Create” from the Top Container drop down menu.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/68c81581481952caaf64a15c6cc572c7b0ebf0b7/Wiki-Images/Software/ArchivesSpace/CreateInstance.PNG]]
+1. Fill out the appropriate information in the pop-up menu. At minimum you will need an indicator (box number). 
+1. Then click on the Add Location button to add the location information.
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-Location-Button.PNG]]
+1. Set the Status as Current and the Start Date as the date the materials were placed in that location if known and today’s date if not. 
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-Location-Basics.PNG]]
+1. If the shelf location you are using is already in ArchivesSpace, you can begin typing the location in the Location field and it should appear. If it has not been created, you will need to add it. 
+
+**** Adding locations
+1. Click on the drop down arrow next to Location and select "Create"
+1. A pop-up window will open. Fill out the following 
+   * Building – This should be “Joseph Regenstein Library” 
+   * Floor – A
+   * Room – North Storage unless the materials are in a different location
+   * Coordinate Label 1 – Range
+   * Coordinate Indicator 1 – numerical indicator for the row 
+   * Coordinate Label 2 – Bay
+   * Coordinate Indicator 2 - numerical indicator for the bay
+   * Coordinate Label 3 – Shelf
+   * Coordinate Indicator 3 - numerical indicator for the shelf
+
+1. The form should resemble the images below
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-Location-information-1.PNG]]
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-Location-information-2.PNG]]
+
+1. Click on the blue Create and Link button at the bottom of the screen. The location will automatically be created and linked to the top container record you were creating. 
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchviesSpace-New-Location.PNG]]
+1. Double check the location to make sure the information is correct and click the blue Create and Link button to link the top container to the record. 
+1. Do not forget to save the accession. 
+Now when you view the accession and click on the drop down arrow underneath instances the location and box information will display
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-View-Location.PNG]] 
+  
+
+*** Adding to a Multi-Accession Box
+1. Click on the drop-down arrow next to the Top Container text box and select Browse. This will open a new pop-up window.
+ 
+  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/cfd8e5ab4e4cd489dd71dd9bec3d167b028e1dc6/Wiki-Images/Software/ArchivesSpace/ASpace-browse-containers.PNG]]
+1. In the Resource or Accession text box type the name of a collection or accession you know has items stored in this box. (Use the resource box if it is a collection and the accession box if it is an accession). If the accession or collection you are typing has items in many boxes and you need to narrow down search results you can also add the indicator for the box in the keyword section. Click on the search button.
+1. Matching results will appear at the bottom of the page. Select the box that you are looking for by clicking on the empty circle on the left of the results list. Once selected, the row will turn green. Click on the blue link button in the bottom left of the popup window.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/cfd8e5ab4e4cd489dd71dd9bec3d167b028e1dc6/Wiki-Images/Software/ArchivesSpace/ASpace-box-search-results.PNG]] 
+
+1. The pop-up window will automatically close and the correct box will now be listed as the top container. 
+1. Don’t forget to save your changes.
+
+*** Assigning locations to already created boxes
+If you did not add a location to a container at the time you created the container you can update the location afterwards.
+1. Open the accession stored in the box you wish to edit
+1. Scroll down to the instances section and locate the entry with the box you wish to edit
+1. Left click on the Box title (Do not click on the x on the right side) a small View pop-up bubble will appear. Click on the bubble.
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-view-box.PNG]] 
+1. The record for the Container will open. Click on the blue Edit button in the top left corner.
+1. Follow the instructions for linking a location in the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#adding-locations][New Box location instructions]]. 
+
+
+
+*** Searching in ArchivesSpace

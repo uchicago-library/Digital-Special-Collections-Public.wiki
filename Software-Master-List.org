@@ -1,0 +1,53 @@
+
+| *Tool* | *Workflow* | *Purpose* | *Priority* | *Instructions* |
+
+| Archivematica | All workflows | File normalization, AIP and DIP creation | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica Instructions]] | 
+
+| ArchivesSpace | All workflows | Collections management, descriptive metadata | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace Instructions]] |
+
+| Attachment Converter | Email | File normalization of email attachments | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Attachment-Converter][Attachment Converter Instructions]]|
+
+| Bagger | All workflows | Bagging files | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Bagger][Bagger Instructions]]|
+
+| BitCurator - Brasero | Digital media | Disk imaging optical disks with interactive elements | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Brasero][Brasero Instructions]]|
+
+| BitCurator - Brunnhilde | All workflows | Generating file inventories | Second choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Brunnhilde][Brunnhilde Instructions]]|
+
+| BitCurator - BulkReviewer | All workflows | PII scanning and analyzing file contents | First choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/BulkReviewer][BulkReviewer Instructions]]|
+
+| BitCurator - Cdrdao | Digital media | Disk imaging CDs | Second choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Cdrdao][Cdrdao Instructions]]|
+
+| BitCurator - ClamTK | Digital media | Virus scanning on Linux machine | Only tool for this task in a Linux system | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ClamTK][ClamTK Instructions]]|
+
+| BitCurator - CloneZilla | Digital media, Drives | Disk imaging media items without special disk imaging needs | Third choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/CloneZilla][CloneZilla Instructions]]|
+
+| BitCurator - Guymager | Digital media, Drives | Disk imaging media items without special disk imaging needs | Second choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Guymager][Guymager Instructions]]|
+
+| Box | Cloud | File transfer | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box-Instructions][Box Instructions]]|
+
+| emailchemy | Email | Email inbox conversion | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/emailchemy][emailchemy Instructions]]|
+
+| ePADD | Email | Processing email | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ePADD][ePADD Instructions]]|
+
+| Eraser | Network and Cloud | Erasing hard drives used for file transfer | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Eraser][Eraser Instructions]]|
+
+| Exact Audio Copy | Digital media | Disk imaging audio CDs | First choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Exact-Audio-Copy][Exact Audio Copy Instructions]]|
+
+| FileZilla | Network | SFTP transfer | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/FileZilla][FileZilla Instructions]]|
+
+| FTK Imager | Digital media, Drives | Disk imaging media items without special disk imaging needs | First choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/FTK-Imager][FTK Imager Instructions]]|
+
+| Google Takeout | Cloud | Google Drive transfer | Second choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Google-Takeout][Google Takeout Instructions]] |
+
+| Handbrake | Digital media | Creating MP4 copies of DVDs with interactive elements | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Handbrake][Handbrake Instructions]] |
+
+| HashMyFiles | All workflows | Checksum generation and fixity checks | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles Instructions]]|
+
+| Iso Buster | Digital media | Disk imaging Zip and Jaz drives | Third choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Iso-Buster][Iso Buster Instructions]]|
+
+| rclone | Cloud | Google Drive transfer | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/rclone][rclone Instructions]]|
+
+| TeraCopy | Digital media, Drives | Logical copy | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy Instructions]]|
+
+| TreeSize Pro | All workflows | Generating file inventories and scanning for duplicate files | First choice | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro Instructions]]|
+

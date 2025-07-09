@@ -1,0 +1,29 @@
+| *Tool* | *Type* | *Use Case* | *OS Compatibility* | *Instructions* |
+
+| WiebeTech USB 3.1 WriteBlocker | Write blocker | USB flash or hard drives, USB digital media readers and drives | Windows 10 and 11 | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][Instructions]] |
+
+| Tableau Forensic T8u USB Bridge WriteBlocker | Write blocker | Floppy disk drives, USB flash drives | Windows, Mac, and Linux | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Tableau-Forensic-T8u-USB-Bridge-WriteBlocker][Instructions]] |
+
+| WiebeTech Forensic ComboDock | Write blocker | PATA/IDE drives, SATA drives, MSATA, Mini PCIe PATA, SATA, and USB, MacBook Air 2010 | Windows 10 and 11, macOS 11 “Big Sur” or newer, Red Hat Enterprise Linux and Ubuntu LTS | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-Forensic-ComboDock][Instructions]] |
+
+| Digital Intelligence USB 3.0 Forensic Card Reader | Write blocker | Memory cards | Windows 7, 8, 10, MacOS X, Most modern Linux distributions | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/USB-3.0-Forensic-Card-Reader][Instructions]] |
+
+| Digital Intelligence UltraBlock kit PCIe | Write blocker | PCIe drives | Windows 7, 8, 10, MacOS X, Most modern Linux distributions | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Digital-Intelligence-UltraBlock-kit-PCIe][Instructions]] |
+
+| Tableau PCIe adapter for FireWire kit | Adapter for PCIe write blocker | Apple products and FireWire ports | | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Tableau-PCIe-adapter-for-FireWire-kit][Instructions]] |
+
+| Digital Intelligence UltraBlock kit SAS | Write blocker | SAS drives | Windows 7, 8, 10, MacOS X, Most modern Linux distributions | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Digital-Intelligence-UltraBlock-kit-SAS][Instructions]] |
+
+| Sabrent USB Floppy Disk Drive | Floppy disk drive | Floppy disks | | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Floppy-Disk-Drive][Instructions]] |
+
+| HP USB Floppy Disk Drive | Floppy disk drive | Floppy disks | | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Floppy-Disk-Drive][Instructions]] |
+
+| Iomega Zip 100 Drives | Zip disk drive | Zip disks | | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Zip-Disk-Drives][Instructions]] |
+
+| Iomega Zip 750 Drive | Zip disk drive | Zip disks | | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Zip-Disk-Drives][Instructions]] |
+
+| Apple USB Disk Drive | Optical disk drive | Any optical disks | Mac compatibility only | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Mac-USB-Disk-Drive][Instructions]] |
+
+| Wbacon tray loading BluRay player (2) | Optical disk drive | Any optical disks | Windows only | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Blu%E2%80%90Ray-Player][Instructions]]|
+
+| Jaz Disk Drive | Jaz Disk drive | Jaz disks |  | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Jaz-Disk-Drive][Instructions]] |

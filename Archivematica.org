@@ -1,0 +1,126 @@
+* Overview
+Archivematica is used to normalize files for access, complete final appraisal and arrangement of files, and create AIPs and DIPs for storage.
+
+** Logging in
+ * Archivematica has two different log-in portals: one for the dashboard and one for the storage system. For almost all tasks in Archivematica you will log into and use the Dashboard. 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/08a5436978c5c561d0c6e6fe05a70ee87fde3e95/Wiki-Images/Software/Archivematica/Archivematica-DashboardLogin.PNG]]
+ * Log in with your username and password. When you log in you should automatically be taken to the transfer tab
+
+** Transfer
+*** Starting a transfer
+1. Select unzipped bag as the Transfer Type 
+ * If you were instructed to instead create a zipped bag and have a zip file to transfer, use the zipped bag transfer type
+1. For transfer name and Accession no. use the assigned identifier (this should match the name of the bag without _bag). E.g. 2025-100-003
+1. Leave access system ID blank 
+1. Uncheck the box that says approve automatically
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/08a5436978c5c561d0c6e6fe05a70ee87fde3e95/Wiki-Images/Software/Archivematica/Archivematica-TransferInput.PNG]]
+1. Click on Browse. The contents of the Staging location should populate on the page below the input fields. It may take a few minutes for these results to populate, especially if this is the first time you opened Archivematica for the day and it may just display “Default transfer source” for a few minutes. If after a couple of minutes results have still not appeared, refresh the page or logout and log back in.  
+1. Navigate to the working folder for the accession you want to transfer. To expand folders click on the folder icons, DO NOT click on the names of the folders, that will select them for transfer. Once you have found the bag in the working folder, click on the title of the bag. It should highlight blue.
+
+1. Click Add. The file path should now appear above the Default transfer source window and the Start Transfer button should no longer appear greyed out. Nothing will change in the file tree. Do not click on the Add button again.
+ 
+1. Click on the green start transfer button
+ * If you have accidentally started multiple transfers by clicking on the add or start transfer buttons more than once or realize you have not selected the correct files, select Reject transfer when asked if you’d like to approve the transfer 
+1. A blue pop-up will appear at the top of the screen saying the transfer has started and the transfer will appear at the top of the transfer list in the lower half of the screen 
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-TransferStarted.PNG]]
+1. Click on the Actions drop down menu in the Approve bagit transfer line and select Approve transfer. The symbol will change from a bell to a circular arrow. [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-LoadingSymbol.PNG]] The line may briefly turn orange, but should then turn green. You will then be prompted for a series of microservice questions. The symbol in the left corner will change to a bell [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-BellSymbol.PNG]] when you have a decision to make. Many of the microservices will run without your intervention 
+ 1. Do you want to perform file format identification? - select Yes
+ 1. Examine contents? - select Examine contents
+1. If all other microservices complete successfully, the lines will be green and you will be prompted with the Create SIP(s) microservice. Select Send to backlog
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-SendToBacklog.PNG]]
+1. Once that line changes from orange to green, the SIP creation is complete
+1. Make sure the UUID, listed at the top bar of the transfer, is recorded in the appropriate ASpace record
+
+*** If a microservice fails
+ * If a microservice fails the line will turn red. Click on the gear to view the error message. Depending on the message and the microservice, you may be able to attempt the microservice again 
+
+
+** Appraisal
+
+*** Creating Digital Object records
+Digital Object records will be viewed in ArchivesSpace and can be edited further there, but should be started in Archivematica.
+1. Click on the ArchivesSpace tab and search for the collection you want to add to by searching with either the collection title or the EADID.
+1. Click on the collection in the search results
+1. Use the drop down arrows to navigate to the Item record this transfer is for and click on the title to select that record
+1. Click on the Add new digital object button
+1. In the backlog pane, search for the transfer with the files for this digital object
+1. Click and drag the transfer to the new digital object record in the ArchivesSpace pane. Remember that only one file or directory can be dragged and transferred at a time. if needed, repeat this process until all the needed folders have been connected.
+1. Once all the files have been added, click on the item record in the ArchivesSpace tab again and then click on Finalize arrangement. This will start a SIP on the Ingest tab in Archivematica.
+  * *Please note* The Digital object record will not appear in the ArchivesSpace repository until the AIP for the digital object has been stored. At this point in the workflow you will not see the digital object record you created in ArchivesSpace. 
+
+*** Preview Files
+1. Open the Appraisal tab at the top of the screen
+1. Use the search bar to locate the transfer you want to work on using either the name of the transfer (assigned identifier) or the UUID 
+1. Make sure both the Analysis and File List tabs are open 
+1. As you click on files and folders in the backlog tab they will appear in the file list tab.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-FileList.PNG]]
+1. In the File List tab click on the name of the file you want to view (not the checkbox next to the file name)  
+1. The file should appear in the preview file tab. Only files that can be rendered in a web browser will be able to be viewed in this tab.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-PreviewFile.PNG]] 
+1. If you need more room to view, you can “minimize” the backlog and file list tabs by clicking on them. This will not delete your selections, you can click on the tabs again to open them to the same place. You can also stretch the window by clicking and dragging from the bottom right corner. [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-ResizeWindow.PNG]]
+1. If needed, you can download individual files by clicking on the download button underneath the preview window 
+
+*** Examine Files (Bulk Extractor PII Scans)
+1. Make sure the Backlog and Analysis panes are open 
+1. Click on the top-level folder of a transfer (The one with the assigned identifier) 
+1. Click on Examine contents in the Analysis pane
+1. Toggle between PII and Credit card numbers to view the results of the examine contents scan
+ * Any files with results will display in the Files list. If no files display, then nothing was found during the scan
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/08a5436978c5c561d0c6e6fe05a70ee87fde3e95/Wiki-Images/Software/Archivematica/Archivematica-ExamineContentsNothingFound.PNG]]
+
+*** Tagging Files
+1. As you are reviewing files you may want to tag them with restriction periods or other notes to make them easily identifiable when you start to arrange the SIP. These tags only appear in the Appraisal tab, nothing will be added to the files when the AIP and DIP is created 
+1. Make sure the analysis and File List tabs are open 
+1. Click on the file in the backlog file tree
+1. The file should then appear in the file list. Click the check box next to the file(s) in the file list you want to add. Tags can be added to more than one file at once as long as they have been selected in the Backlog tab and appear in the file list 
+1. Type the tag you want to add into the text field at the top of the file list pane and click Add tag to selected files
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-AddTag.PNG]] 
+1. The tagged files will now appear with the tags next to their file names in the backlog pane 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-FilesWithTags.PNG]]
+1. To remove a tag from a file click on the – button on the tag. 
+
+*** Arrangement
+1. The SIP must be built from scratch in the backlog tab. When you are ready, make sure the Arrangement tab is open
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-ArrangementTab.PNG]]
+1. Click on Add a directory, type in the name for the new directory, and click on OK. When creating the very top-level directory, use the assigned identifier, e.g. 2025-100-003. Whatever you name this top-level directory will be the name associated with the package for the rest of the Archivematica process, be sure you have named it correctly. The folder will appear in the Arrangement pane. 
+ * If there are no files that need to restricted or otherwise moved, all files can be dragged and dropped from the backlog pane on the left side of the screen into the top-level directory you just created on the right side of the screen.
+ * If there are files that need to be added to a restricted folder and no restricted folder is present in the Backlog files, you will need to add one
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/08a5436978c5c561d0c6e6fe05a70ee87fde3e95/Wiki-Images/Software/Archivematica/Archivematica-AddingDirectories.PNG]]
+  1. Click and highlight the top-level directory and click on Add directory. Name the directory Restricted. Highlight the new Restricted folder by clicking on it and add any additional subfolders needed for restriction periods (R-30, R-50, etc.)
+  1. In order to see the subfolders you add, you will need to expand top level folders by clicking on the folder icons next to the folder names.
+ * If you’ve mistakenly added a folder, click on it to highlight it and then click on Delete selected. Make sure that only the folder or files you wish to remove from the SIP you are building. Anything that is highlighted in the Arrangement pane will be deleted when you click on delete selected. You may need to click on the reload button to see changes. 
+ * You can move whole folders at once, but individually selected files can only be moved one by one. The means that even if you have more than one file highlighted in the backlog pane, when you drag and drop, only the first file will move.
+1. Your arranged SIP should look something like the image below
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-CompletedSIP.PNG]]
+1. Once files are arranged as needed, make sure the top-level directory is highlighted (the one with the accession number) by clicking on the name of he directory and click on the blue Create SIP button. A loading circle will appear in the middle of the screen. When the SIP creation has started a loading circle will appear in the middle of the page and a green notification pop up will appear at the top of the page saying SIP successfully started. When the loading circle has disappeared, move to the ingest Tab at the top of the page. It should now have a red indicator. If nothing was previously in the Ingest tab the number will be 1. 
+
+** Ingest and Storage
+
+*** Ingesting and Storing the AIP
+1. After you’ve started the SIP, a red indicator will appear next to the ingest tab at the top of the page. Click on the Ingest tab. SIPs will appear with a list of microservices, very similar to how unprocessed transfers appear in the transfer tab. 
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-Reporticon.PNG]]
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-AIPPage.PNG]]
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2a080a95c22ab8e34e8ac4b8685dd457c3330a0/Wiki-Images/Software/Archivematica/Archivematica-ArchivalStorage.PNG]]
+
+*** Creating, Ingesting, and Storing the DIP
+
+** Terminology
+*** Tab vs. Pane
+ * The black buttons on the top of the screen (Transfer, Backlog, Appraisal, Ingest, etc.) correspond to tabs. E.g. In the Transfer tab, open up the Appraisal tab. 
+ * Within the Appraisal tab, the blue buttons (Backlog, Analysis, File list, etc) open up different panes. E.g. Click on Add Directory in the Arrangement pane, Results of the PII scan can be seen in the Analysis pane
+ * The subsections of these panes are also called tabs. E.g. you can view files in the Preview file tab of the Analysis pane. 
+
+** Troubleshooting
+ * I made a decision for a microservice, but it seems to be stuck on Awaiting decision.
+  * Depending on the microservice, it may take a few minutes (or more) to run. Refresh the page to see if the status changes.
+ * Examine Contents doesn’t show any results, but I really think some files should have been flagged. 
+  * In most cases, Bulk Extractor just has not caught any content. However, there are two ways to double-check 
+   * While in the Appraisal tab with your transfer selected in the backlog pane, mark the checkbox next to Show metadata & logs directories? The logs folder should now display in the transfer 
+   * If the Bulk Extractor scan found anything, there will be a log file in this folder for Bulk Extractor. If no log file for Bulk Extractor is in this folder, than the scan did not find anything. 
+   * You can also return to the transfer tab and click on the gear icon next to the Examine Contents microservice to look for any errors. 
+

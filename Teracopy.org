@@ -1,0 +1,46 @@
+* Overview
+TeraCopy is used to create logical copies of files and is already installed on the Windows machine in the DAS cubicle. You do not need to launch the application to copy and move files, but you will need to launch the application if you want to review past transfers.
+
+** Copying files
+1. Select the files you wish to copy, right click, and select copy. 
+1. Navigate to the file location you want to copy the files to.
+1. Right click and select paste
+1. A pop-up window will appear asking you if you would like to use File Explorer or TeraCopy to paste the files. Select TeraCopy.
+
+
+1. A pop-up window with a progress bar will appear to show the progress of the paste. The top bar shows the progress of a file and the bottom bar shows the overall progress. Once the process has finished, if no errors occurred, the pop-up window will automatically close.
+
+
+
+
+** Move files
+1. Select the files you wish to move
+1. Drag and drop the files to the location you want to move them to
+1. A pop-up window will appear asking you if you would like to use File Explorer or TeraCopy to move the files. Select TeraCopy.
+1. A pop-up window with a progress bar will appear to show the progress of the move. The top bar shows the progress of a file and the bottom bar shows the overall progress. Once the process has finished, if no errors occurred, the pop-up window will automatically close.
+
+** Reviewing transfers
+If you need to review the results of a move or copy after the window has closed, you can do so for a limited time in TeraCopy.
+1. Open TeraCopy, there should be an icon on the desktop
+1. On the left of the window will be a list of past transfers organized by date and time. Results are deleted after a week, so only results from the past week will be visible.
+
+
+1. Click on the transfer you want to review.
+1. The results will display on the right side of the screen. 
+
+
+The results page includes:
+  * Result of the transfer - whether or not the transfer was successful
+  * Source - the original location of the files
+  * Target - the location the files were copied or moved to
+  * The total size of the transfer
+  * A file list of all files included in the transfer 
+
+** Saving a copy of the results
+1. To save a copy of the results click on the printer icon 
+1. In the pop-up window select txt as the format
+1. Click on Print/Export... at the top of the pop-up window
+1. Select the file location you want to save the report to. It is good practice to save a report to the Log files folder for the collection.
+1. Click the Save button
+
+** Troubleshooting

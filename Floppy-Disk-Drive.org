@@ -1,0 +1,51 @@
+* Floppy Disk Drives
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/Drives.png]]
+
+These drives are for [[https://en.wikipedia.org/wiki/Floppy_disk#3%C2%BD-inch_floppy_disk][3.5" floppy disks]] only and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]. 
+Digital Special Collections has 3 floppy disk drives, each is in a purple pouch in the devices drawer and each pouch should contain a drive and a cable. 
+
+The instructions below are for the Sabrent floppy disk drive, but they should work for all three drives.
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/54822970b3bb3dc0c7899864336366150625612f/Wiki-Images/Hardware/Floppy-Disk-Drives/Floppydisk-front.png]]
+
+** Set-Up
+*You will need:*
+ * The drive
+ * A [[https://commons.wikimedia.org/wiki/File:USB_Type-A_plug_B%26W.svg][USB A]] to [[https://commons.wikimedia.org/wiki/File:USB_Type-B_plug_coloured.svg][USB B]] cable
+  * This cable should be in the pouch with the drive
+ 
+1. The USB WriteBlocker should be connected to the computer and validated and the floppy disk drive should be connected to the WriteBlocker.
+1. make sure that the write protection tab on the floppy disk is flipped to the lock position. If the tab is in the write protect position there will be a hole in both of the bottom corners.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/write-protect-switch-detail.png]]
+
+ Back of the disk view. Not all floppy disks will have the lock and unlock symbols.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/write-protect-on.png]]
+
+ If the write protection tab is in the correct position the disk will look like the disk above with a hole in the bottom left corner
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/write-protect-off.png]]
+
+ If the write protection tab is in the incorrect position the disk will look like the disk above with no hole in the bottom right corner.
+
+1. Insert the disk into the drive.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/insert-disk.png]]
+
+** Reading media
+1. Depending on the model, a light may turn on at the front of the drive once the disk has been inserted.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/light-on.png]]
+1. You should now be able to view the contents of the floppy disk on the computer. If you cannot find the floppy disk drive under This PC > Devices and drives, consult the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Floppy-Disk-Drive/_edit#troubleshooting][troubleshooting]] section below.
+
+** Removing media
+1. When you are finished with the media, safely eject the disk from the computer.
+1. Press the button on the front of the disk drive and the disk should pop out.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/eject-disk.png]]
+
+** Troubleshooting
+*** Cannot find the drive in Finder > This PC > Devices and drives.
+ * It is possible that the drive is not functioning properly. Eject the disk following the Removing media instructions and repeat the process with a different floppy disk drive. If the new drive works, proceed with your workflow and send a message to the Digital Accessions Specialist explaining which drive is not working.
+ * If the disk still does not appear after trying a different drive, it is possible that you have found a Mac formatted disk that cannot be read on a Windows computer. Consult the Digital Accessions Specialist for instructions and proceed with a different disk.

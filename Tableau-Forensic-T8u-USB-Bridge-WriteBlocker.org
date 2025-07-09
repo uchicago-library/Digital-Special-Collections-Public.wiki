@@ -1,0 +1,32 @@
+*  Tableau Forensic T8u USB Bridge WriteBlocker
+This write blocker should be used to connect USB devices to Mac and Linux computers. This includes the BitCurator workstation.
+
+** Box Contents
+ * The write blocker bridge
+ * USB Cable
+ * Power supply (composed of two cables)
+ * Quick Start Guide
+
+** Set-Up
+1. Connect the drive to the USB port on the right side of the bridge underneath "Device USB 3.0" If you are using a floppy disk drive, do not insert the disk into the drive.
+1. Use the USB cable to connect the bridge to the computer using the port on the left side of the bridge.
+1. Connect the two cables for the power supply and plug it into an available surge protector outlet on the floor. If connected properly, the green light on the block will turn on and the bridge connection end of the cable will glow blue.
+1. Plug the blue end of the power supply into the bridge, using the left of the two circular ports on the top of the bridge. This is the black port with a smaller circle inside, not the silver port.
+1. Press the power button on the front of the device. It may take several seconds for the device to turn on. You will hear a whirring sound. Once turned on the screen should display "Tableau T8u 0 2024 OpenText" and then display "Device - N/A Not connected".
+1. At this point the lights on the right side of the front of device should be on for
+   * DC In
+   * Power
+   * Host
+   * Write Block
+   The Device light will not yet be on. If the Write Block light is not on, do not proceed with using the device and ask the Digital Accessions Specialist for assistance.
+
+1. If you are using a reader, insert the disk into the reader. Depending on the reader it may make sound. The red activity light should blink as the device connects. This process may take a minute or more.
+1. Once the device has been connected the green light next to Device should light up and the screen should begin to display details about the reader and disk. 
+1. You can now open files as usual. If you are using the BitCurator workstation make sure you select the correct icon for the reader and not the write blocker. It will likely appear as a thumbdrive symbol below the drive symbol that is for the write blocker. 
+
+1. Safely eject the disk from the computer
+1. Remove the disk from the reader
+1. Turn off the bridge
+1. Put the bridge and cables away 
+
+

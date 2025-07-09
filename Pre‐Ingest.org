@@ -1,0 +1,24 @@
+The following are instructions for preparing digital files for transfer.
+
+| *File Carrier* | *Workflow Overview* | *Step-by-Step Instructions*  
+| Floppy disk (3", 5.5", 8"), optical disc, zip disk, jaz disk, USB thumb drive | [[https://www.canva.com/design/DAGIy2NFitM/nEeicORRGN0UaHaVAQvAmA/view?utm_content=DAGIy2NFitM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Digital Media Workflow Visualization]] | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Digital-Media#i-pre-ingest][Digital Media Pre-Ingest Steps]] |
+
+| Laptop, desktop computer, or external hard drive| [[https://www.canva.com/design/DAGIy2_ROt0/NvwwO9quWYGo-IhcM_8SVg/view?utm_content=DAGIy2_ROt0&utm_campaign=designshare&utm_medium=link&utm_source=editor][Drives Workflow Visualization]]  | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Drives#i-pre-transfer][Drives Pre-Ingest Steps]] |
+
+| Files on a network server, less than 150 GB total | [[https://www.canva.com/design/DAGTq_Lhv1w/Thr4xCR_N23T8SYvt69Scg/view?utm_content=DAGTq_Lhv1w&utm_campaign=designshare&utm_medium=link&utm_source=editor][Box Workflow Visualization]]  | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box#i-pre-ingest][Box Pre-Ingest Steps]] |
+
+| Files on a network server, more than 150 GB total | [[https://www.canva.com/design/DAGTv8cYWOY/FI5E93QmMr6bjMC--okX9w/view?utm_content=DAGTv8cYWOY&utm_campaign=designshare&utm_medium=link&utm_source=editor][Local Network (SFTP) Workflow Visualization]]  | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Local-Network--(SFTP)#i-pre-transfer][Local Network (SFTP) Pre-Ingest Steps]] |
+
+| Files in Box | [[https://www.canva.com/design/DAGTq_Lhv1w/Thr4xCR_N23T8SYvt69Scg/view?utm_content=DAGTq_Lhv1w&utm_campaign=designshare&utm_medium=link&utm_source=editor][Box Workflow Visualization]]  | [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box#i-pre-ingest][Box Pre-Ingest Steps]] |
+
+| Files in Google Drive |[[https://www.canva.com/design/DAGTxSgi6ZE/ByFsRBGUPM8IVKhxVGzk_Q/edit][Google Drive Workflow Visualization]]   |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Google-Drive#i-pre-ingest][Google Drive Pre-Ingest Steps]]|
+
+| Files in DropBox |[[https://www.canva.com/design/DAGV6WVOGKA/2OduVECKsWZWukl02XnD9A/view?utm_content=DAGV6WVOGKA&utm_campaign=designshare&utm_medium=link&utm_source=editor][DropBox Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/DropBox#i-pre-ingest][DropBox Pre-Ingest Steps]] |
+
+| Files in SharePoint |[[https://www.canva.com/design/DAGV7oJDI7w/vqcjlaxIUOSlTi6IoYE13Q/view?utm_content=DAGV7oJDI7w&utm_campaign=designshare&utm_medium=link&utm_source=editor][SharePoint Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/SharePoint#i-pre-ingest][SharePoint Pre-Ingest Steps]] |
+
+| Files in OneDrive |[[https://www.canva.com/design/DAGWNvrA3g0/x6L0d7UKm_RfJR0-EXYvkw/view?utm_content=DAGWNvrA3g0&utm_campaign=designshare&utm_medium=link&utm_source=editor][OneDrive Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/OneDrive#i-pre-ingest][OneDrive Pre-Ingest Steps]] |
+
+| Files in iCloud | | |
+
+| Email |[[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Email Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Email#i-pre-ingest][Email Pre-Ingest Steps]] |

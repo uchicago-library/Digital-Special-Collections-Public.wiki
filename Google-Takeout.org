@@ -1,0 +1,54 @@
+* Overview
+Google Takeout is the second-choice option for transferring files from Google Drive or Google Photos when rclone is unsuccessful or if there is additional metadata that cannot be transferred with rclone. The Google Takeout process must be completed by the owner of the files. 
+A word document version of these instructions to send to donors can be found on [[https://uchicago.app.box.com/file/1746679009732][Box]] 
+
+** Google Takeout Instructions
+*** Configuring your export
+1. Go to [[https://takeout.google.com/][https://takeout.google.com/]] and log into the Google account associated with the content you want to transfer to Special Collections. 
+1. Under Create a New Export click on the blue Deselect all button to the right of Products. This will ensure that you don’t accidentally export more data than you intend to export. 
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-New-export.PNG]]
+1. Scroll down the page to the Drive section and click on the checkbox. 
+1. The greyed-out buttons will turn blue. Click on the “All Drive data included” button.
+1. In the pop-up window uncheck the checkbox next to “Include all files and folders in Drive.” 
+1. Click on the blue Deselect all button.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-deselect-all.PNG]] 
+1. Scroll down the list of folders in your drive and click on the checkbox next to the folder with the content you want to transfer. After you close the window, the button underneath Google Drive should change to read "1 folder selected".
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-drive-checkbox.PNG]]
+1. Click on the "Advanced settings" button. 
+1.  In the pop-up menu select the checkbox for “Include additional info for files and folders” and then click “OK.” This will ensure that metadata for files will be exported as well as the files themselves. 
+ * Please note: you must do the advanced settings step AFTER selecting the folder, otherwise your advanced settings selection will be undone.
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-additional-info.PNG]] 
+1. Scroll down to the bottom of the page and click on the blue “Next Step” button. 
+1. Under Destination, make sure “Send download link via email” is selected. 
+1. Make sure that the frequency is set to “Export once.”
+1. Make sure the file type is .zip 
+1. Set the file size to 50 GB.
+ The page should now look the same as the image below.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-export-settings.PNG]] 
+1. Click on Create Export. 
+
+*** Downloading the files
+1. In a few minutes you should receive an email from Google Takeout saying the export has completed. Click on the blue button labeled “Download your files” in that email. 
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-Download-email.PNG]]
+1. This will take you to a “Manage your exports” page. If you have used Google Takeout before, information about your previous exports will also be on this page. Your file should automatically download once this page loads, but if it does not, you can click on the download button next to the date you requested the export. 
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-your-exports.PNG]]
+1. The file you download will be a .zip file. *Do not unzip this file or extract the contents* 
+
+** Box Instructions
+1. Go to the folder in Box that was shared with you, you should always be able to do this from the original invite email. 
+ If nothing has been added to the Box folder it will look something like this:
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/e3894fc72ade98afa1b2adaf902c9b58783d6a0d/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-Box-empty-folder.png]]
+
+1. You can simply drag and drop the zip file or files you downloaded from Google Takeout anywhere on this page and it will begin to upload them to the folder.  
+ *Make sure that you are uploading the .zip file and not the extracted contents*. When it finishes uploading, the file should appear with this symbol in the Box folder. 
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7d322ab6e03c2e6d7c7a12763336401b2201fde/Wiki-Images/Software/GoogleTakeout/GoogleTakeout-Box-Zip-archive-symbol.PNG]]
+
+1. Alternatively, you can click on the Upload button, select “upload file,” and select the zip file from the finder window that pops up. 
