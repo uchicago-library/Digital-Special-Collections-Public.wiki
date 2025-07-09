@@ -6,8 +6,8 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
 <table>
     <tr>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Pre%E2%80%90Ingest">1. Pre-Ingest Preparation</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Pre%E2%80%90Ingest"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/preingest.png" alt="An icon comprised of a checklist, a pencil, a cloud, and a gear." /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Pre%E2%80%90Ingest">1. Pre-Ingest Preparation</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Pre%E2%80%90Ingest"><img src="https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/preingest.png" alt="An icon comprised of a checklist, a pencil, a cloud, and a gear." /></a></p>
 <p>Steps to:</p>
             <ul>
                 <li>Separate and physically prepare digital media and drives for transfer</li>
@@ -17,8 +17,8 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
             </ul>
         </td>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Transfer">2. Transfer Files to Server</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Transfer"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/transfer.png" alt="An icon comprised of a folder with the symbol of an arrow in the center pointing downwards." /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Transfer">2. Transfer Files to Server</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Transfer"><img src="https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/transfer.png" alt="An icon comprised of a folder with the symbol of an arrow in the center pointing downwards." /></a></p>
 <p>Steps to:</p>
             <ul>
                 <li>Update the stub record in ArchivesSpace</li>
@@ -29,8 +29,8 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
             </ul>
         </td>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Accessioning-and-Processing">3. Accession and Process</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Accessioning-and-Processing"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/process.png" alt="An icon comprised of a document, a gear, a checkmark, and three colored bars" /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Accessioning-and-Processing">3. Accession and Process</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Accessioning-and-Processing"><img src="https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/63e91aa7cb361310680173b0bb0f83cacd6fc4c6/Wiki-Images/Home/process.png" alt="An icon comprised of a document, a gear, a checkmark, and three colored bars" /></a></p>
 <p>Steps to:</p>
             <ul>
                 <li>Arrange, describe, and review files for restrictions</li>
@@ -48,8 +48,8 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
 <table>
     <tr>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Hardware-Master-List">Hardware</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Hardware-Master-List"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/4e7f51c2ac0bab9fcbf409bbe89711373fee6a29/Wiki-Images/Home/hardware.png" alt="An icon comprised of four types of computer cables" /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Hardware-Master-List">Hardware</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Hardware-Master-List"><img src="https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/4e7f51c2ac0bab9fcbf409bbe89711373fee6a29/Wiki-Images/Home/hardware.png" alt="An icon comprised of four types of computer cables" /></a></p>
 <p>A master list of hardware employed when transferring born-digital files to a Library server. Includes:</p>
             <ul>
                 <li>Tool name, function, and operating system compatibility</li>
@@ -57,8 +57,8 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
             </ul>
         </td>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Software-Master-List">Software</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Software-Master-List"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/4e7f51c2ac0bab9fcbf409bbe89711373fee6a29/Wiki-Images/Home/software.png" alt="An icon comprised of a browser window with computer code brackets displayed in the window." /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Software-Master-List">Software</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Software-Master-List"><img src="https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/4e7f51c2ac0bab9fcbf409bbe89711373fee6a29/Wiki-Images/Home/software.png" alt="An icon comprised of a browser window with computer code brackets displayed in the window." /></a></p>
 <p>A master list of software employed for accessioning and processing born-digital files. Includes:</p>
             <ul>
                 <li>Tool name and function</li>
@@ -68,6 +68,4 @@ Welcome to the Digital Special Collections wiki! This wiki contains procedural d
         </td>
     </tr>
 </table
-
-
 
