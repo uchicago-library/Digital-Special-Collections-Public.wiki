@@ -1,12 +1,12 @@
 * Overview
 
 *** Jump to instructions for 
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#accession-records][Accession Records]]
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#collection-records][Collection Records]]
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#series-records][Series Records]]
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#item-records][Item Records]]
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#digital-object-records][Digital Object Records]]
- * [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#media-locations][Adding Locations]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#accession-records][Accession Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#collection-records][Collection Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#series-records][Series Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#item-records][Item Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#digital-object-records][Digital Object Records]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#media-locations][Adding Locations]]
 
 
 ** Accession Records
@@ -99,7 +99,7 @@ Because default values are used to prepopulate some fields in records collection
 1. In the drop down menu next to Note Type select Other Finding Aids
 
  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/b2c2d6cc4cd49e069977a7ab76d6fadd373d483d/Wiki-Images/Software/ArchivesSpace/ASpace-Other-Finding-Aids.PNG]]
-1. Open up the folder for the accession and locate the file inventory (that should have been made using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]) in the Documentation.
+1. Open up the folder for the accession and locate the file inventory (that should have been made using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]) in the Documentation.
 1. Copy the full file path to the file inventory.
 1. Paste the file path in the text box for the Other Finding Aids note you created in ArchivesSpace.
 
@@ -111,7 +111,7 @@ Because default values are used to prepopulate some fields in records collection
 ** Digital Object Records
 
 *** Creating Digital Object Records
-Digital Object records are created in Archivematica and appear in ArchivesSpace once the AIP storage step of the Archivematica transfer is completed. The steps for this process can be found on the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica-Instructions#creating-digital-object-records][Archivematica instructions page]].
+Digital Object records are created in Archivematica and appear in ArchivesSpace once the AIP storage step of the Archivematica transfer is completed. The steps for this process can be found on the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica-Instructions#creating-digital-object-records][Archivematica instructions page]].
 
 *** Adding DIP filepaths
 1. Open the Digital Object record you want to edit in ArchivesSpace
@@ -199,7 +199,7 @@ If you did not add a location to a container at the time you created the contain
  
  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/1e172f459f63f9f42704acda45d078ac56112939/Wiki-Images/Software/ArchivesSpace/ArchivesSpace-view-box.PNG]] 
 1. The record for the Container will open. Click on the blue Edit button in the top left corner.
-1. Follow the instructions for linking a location in the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace#adding-locations][New Box location instructions]]. 
+1. Follow the instructions for linking a location in the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#adding-locations][New Box location instructions]]. 
 
 
 

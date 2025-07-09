@@ -12,7 +12,7 @@
     + Restrictions
 
 ** Create a stub record in ArchivesSpace
-4. Create a stub record for the accession in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. The stub record should include the following:
+4. Create a stub record for the accession in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. The stub record should include the following:
     + Collection title
     + Accession number
     + Accession date
@@ -23,11 +23,11 @@
 * II. Transfer
 ** Donor Instructions
 1. Instruct the donor to download their Instagram data using instructions from the Instagram Privacy Center. 
-2. This should result in a zip file of html files. Follow the instructions for transferring files through [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Box][Box]] to transfer the zip file to staging.
+2. This should result in a zip file of html files. Follow the instructions for transferring files through [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Box][Box]] to transfer the zip file to staging.
 
 ** Remove PII and unnecessary files
 The zip file from Instagram will contain PII and additional data about the Instagram account that should not be retained.
-1. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
+1. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
 2. If you have not already done so, extract the contents of the zip file using 7Zip.
 
 *** Removing unnecessary files

@@ -17,7 +17,7 @@ The box for the Forensic Card Reader contains only the reader. The only cable yo
 
 ** Set-Up
 *** You will need
- * To have already set up the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the directions.
+ * To have already set up the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the directions.
  * The Forensic Card Reader
 
 1. Ensure that the RO/RW switch on the front of the device is set to RO. The switch is set to RO when the small square is on the RO side. This ensures the device is in Read Only (RO) mode and not Read/Write (RW).

@@ -1,7 +1,7 @@
 * Tableau PCIe adapter for FireWire kit
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/FireWire-Adapter/FireWire-Adapter-Box.png]]
 
-This adapter can be used to connect Apple products with [[https://en.wikipedia.org/wiki/IEEE_1394][FireWire]] connections to the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Digital-Intelligence-UltraBlock-kit-PCIe][PCIe Bridge]].
+This adapter can be used to connect Apple products with [[https://en.wikipedia.org/wiki/IEEE_1394][FireWire]] connections to the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Intelligence-UltraBlock-kit-PCIe][PCIe Bridge]].
 
 ** Box Contents
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/FireWire-Adapter/FireWire-Adapter-Contents.png]]

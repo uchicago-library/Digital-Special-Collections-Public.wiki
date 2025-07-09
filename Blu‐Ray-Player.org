@@ -7,7 +7,7 @@ This player is for optical and audio disks. This includes:
  * [[https://en.wikipedia.org/wiki/Blu-ray][Blu-ray Disks]]
  * [[https://en.wikipedia.org/wiki/Compact_disc][CD]]s
 
-The Blu-ray player is only compatible with Windows computers and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]
+The Blu-ray player is only compatible with Windows computers and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]
 | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Front.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Back.png]] |
 
 There are two Blu-ray players in the devices drawer, both are identical and either can be used.
@@ -22,7 +22,7 @@ There are two Blu-ray players in the devices drawer, both are identical and eith
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/you-will-need.png]]
 
 *** You will need
- * To have already set-up the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the directions
+ * To have already set-up the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the directions
  * The Blu-ray player
  * The USB A to forked USB micro B and USB C cable
 
@@ -47,7 +47,7 @@ There are two Blu-ray players in the devices drawer, both are identical and eith
 ** Removing media
 1. Safely eject the disk from the computer. The tray should automatically pop out.
  * If the tray does not pop out when you eject the disk you can press on the button on the front of the player to release the tray
- * If the tray still does not open, follow the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/_new#the-tray-will-not-open][troublehooting instructions]] below
+ * If the tray still does not open, follow the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/_new#the-tray-will-not-open][troublehooting instructions]] below
 1. You will need to pull out the drawer again and then remove the disk by pressing the raised section in the center of the disk and popping the disk out.
 
 ** Repacking the player

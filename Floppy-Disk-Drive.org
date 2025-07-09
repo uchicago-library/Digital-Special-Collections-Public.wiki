@@ -1,7 +1,7 @@
 * Floppy Disk Drives
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/Drives.png]]
 
-These drives are for [[https://en.wikipedia.org/wiki/Floppy_disk#3%C2%BD-inch_floppy_disk][3.5" floppy disks]] only and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]. 
+These drives are for [[https://en.wikipedia.org/wiki/Floppy_disk#3%C2%BD-inch_floppy_disk][3.5" floppy disks]] only and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]. 
 Digital Special Collections has 3 floppy disk drives, each is in a purple pouch in the devices drawer and each pouch should contain a drive and a cable. 
 
 The instructions below are for the Sabrent floppy disk drive, but they should work for all three drives.
@@ -37,7 +37,7 @@ The instructions below are for the Sabrent floppy disk drive, but they should wo
 1. Depending on the model, a light may turn on at the front of the drive once the disk has been inserted.
 
  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/Floppy-Disk-Drives/light-on.png]]
-1. You should now be able to view the contents of the floppy disk on the computer. If you cannot find the floppy disk drive under This PC > Devices and drives, consult the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Floppy-Disk-Drive/_edit#troubleshooting][troubleshooting]] section below.
+1. You should now be able to view the contents of the floppy disk on the computer. If you cannot find the floppy disk drive under This PC > Devices and drives, consult the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Floppy-Disk-Drive/_edit#troubleshooting][troubleshooting]] section below.
 
 ** Removing media
 1. When you are finished with the media, safely eject the disk from the computer.

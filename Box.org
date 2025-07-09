@@ -8,7 +8,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Prepare files for transfer 
 1. Before any files are transferred through Box, the donor should zip all of their files into a single zip file. This is important because it prevents file metadata (like date created or date modified) from changing, or the original folder directory structure/hierarchy from changing, when the files are moved in and out of Box. This is one way we can prove authenticity of the files and preserve original order.   
-1. If the total size of this zip file is larger than 150 GB or the donor is uncomfortable using Box, lend a hard drive of the appropriate size for the donor to use instead (hard drives with supplies in DAS cubicle). Once the drive is received, proceed with the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Drives][drives workflow]], remembering to wipe the drive once that work is completed and return it to cubicle storage. 
+1. If the total size of this zip file is larger than 150 GB or the donor is uncomfortable using Box, lend a hard drive of the appropriate size for the donor to use instead (hard drives with supplies in DAS cubicle). Once the drive is received, proceed with the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Drives][drives workflow]], remembering to wipe the drive once that work is completed and return it to cubicle storage. 
 
 ** Prepare a landing spot for files in Box
 1. The DAS, Head of Digital Special Collections, or other Archives staff member who is facilitating the transfer should create a destination folder for the files and any administrative/provenance documentation in Box. 
@@ -38,7 +38,7 @@ Right click or control click to open a larger view of this image in a new tab
     + Restrictions
 
 ** Create a stub record in ArchivesSpace
-4. Create a stub record for the accession in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. The stub record should include the following:
+4. Create a stub record for the accession in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. The stub record should include the following:
     + Collection title
     + Accession number
     + Accession date
@@ -49,7 +49,7 @@ Right click or control click to open a larger view of this image in a new tab
 * II. Transfer
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/876c53e9a2fc13f9840f8d781ca8201897d6e829/Wiki-Images/Box-Workflow/Box-Visualization-Transfer-Section-Part1.png]]
 ** Update records in ArchivesSpace
-1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. 
+1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. 
 1. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.).
 3. Assign the transfer a unique identifier. An item stub records should be created in ArchivesSpace that includes this identifier. 
 
@@ -60,7 +60,7 @@ Right click or control click to open a larger view of this image in a new tab
 ** Transfer files from Box
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Box-Workflow/Box-Visualization-Transfer-Section-Part2.png]]
 1. Download the zip file from the Data folder in Box and move it to the Unprocessed in the Staging folder.
-1. Unzip the zip file using 7Zip and generate SHA 512 checksums for the files using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles]]. Record the results in the Fixity checks folder.
+1. Unzip the zip file using 7Zip and generate SHA 512 checksums for the files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]]. Record the results in the Fixity checks folder.
 1. Download administrative and provenance documentation from Box and move files into the Documentation folder. 
 
 ** Conduct initial appraisal of files
@@ -69,18 +69,18 @@ Right click or control click to open a larger view of this image in a new tab
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
-18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed and put it in the Working folder. This will be the working copy.
-19. Generate a file inventory for the transfer using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
-20. Scan for duplicate files using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]].
-21. If any exact duplicates, hidden, or trashed files are found, they should be deleted. Record deletions in the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item record. Save any reports generated by TreeSize Pro in the Log files folder.
-23. Upload files into [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/BulkReviewer][Bulk Reviewer]] and scan for PII.
+18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed and put it in the Working folder. This will be the working copy.
+19. Generate a file inventory for the transfer using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
+20. Scan for duplicate files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]].
+21. If any exact duplicates, hidden, or trashed files are found, they should be deleted. Record deletions in the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record. Save any reports generated by TreeSize Pro in the Log files folder.
+23. Upload files into [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/BulkReviewer][Bulk Reviewer]] and scan for PII.
 24. Move any files with found restrictions to the appropriate Restricted sub-folder based on the length of the restriction period and note restrictions in the "conditions governing access" notes in the collection and item records in ArchivesSpace. Any reports generated by Bulk Reviewer should be saved in the Documentation.
 
 ** Transfer files to Archivematica for further processing
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Box-Workflow/Box-Visualization-Transfer-Section-Part4.png]]
-25. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Bagger][Bagger]], bag files in the Working folder for transfer to [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]].
-26. Transfer materials to Archivematica. This is a mostly automated process in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. Checksums will automatically be verified. Any resulting logs should be saved in the Log files folder.
-27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item record.  
+25. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Bagger][Bagger]], bag files in the Working folder for transfer to [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]].
+26. Transfer materials to Archivematica. This is a mostly automated process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. Checksums will automatically be verified. Any resulting logs should be saved in the Log files folder.
+27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record.  
 
 * III. Accessioning and Processing
 ** Arrangement, description, and restrictions review
@@ -89,34 +89,34 @@ Right click or control click to open a larger view of this image in a new tab
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
-1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] and continue with the workflow. 
+1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and continue with the workflow. 
 1. Start a Digital Object record in the appraisal tab of Archivematica. This should include the title, identifier, and conditions governing access if known. At this point in the workflow the title and identifier should both be the assigned unique identifier. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] for further instructions.
- * If ArchivesSpace functionality is not available in Archivematica, instead create the record directly in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] at this time.
-1. Use the Preview file and Examine contents features of the Appraisal tab of the Analysis pane to survey file contents for possible restricted administrative content such as financial materials, administrative records, or student files. Move any files with found restrictions to the appropriate Restricted sub-folder based on the restriction period. Note new restrictions in the “conditions governing access” notes in the Collection and Item records in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]].
+ * If ArchivesSpace functionality is not available in Archivematica, instead create the record directly in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] at this time.
+1. Use the Preview file and Examine contents features of the Appraisal tab of the Analysis pane to survey file contents for possible restricted administrative content such as financial materials, administrative records, or student files. Move any files with found restrictions to the appropriate Restricted sub-folder based on the restriction period. Note new restrictions in the “conditions governing access” notes in the Collection and Item records in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]].
 1. Use the Preview file and Examine contents features of the Appraisal tab to better understand contents of files. In ArchivesSpace, write scope and contents notes for the Collection and Item records. Note the total size and count of files in your scope notes (can use Bulk Reviewer, Hash My Files, and TreesizePro reports). Change the titles of Item records in ArchivesSpace to better reflect contents ("3.5-inch floppy disk, Ethnomusicology Book Project, Chapters 1-3"). 
 1. Finalize the arrangement of files in the appraisal tab. All restricted files must be in the appropriate Restricted subfolder. 
 
 ** Migrate files to preservation formats for access
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/62dade4d0855a93b2d55229e4afe035cb0c54e4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]] 
-1. Generate the Archivematica SIP. This is an automatic process in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. 
+1. Generate the Archivematica SIP. This is an automatic process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. 
 1. Normalize files for access. Conversions should be noted in ArchivesSpace item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record. 
  * If ArchivesSpace functionality is not available, skip this step.
 
 ** Save preservation copy (AIP)
-1. Package the AIP in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
+1. Package the AIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the packaged Archivematica AIP and transfer it to the Preservation folder.
-1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
+1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
 
 ** Prepare an access copy (DIP)
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/62dade4d0855a93b2d55229e4afe035cb0c54e4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
-1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
+1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the Access folder. 
 1. Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder.
-1. Add the Archivematica transfer ID to the Digital Object Record in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]].
+1. Add the Archivematica transfer ID to the Digital Object Record in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]].
 
 ** Finalize description
-1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
+1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
     + Date information
     + Total File size and count
     + Scope and contents note
@@ -126,7 +126,7 @@ Right click or control click to open a larger view of this image in a new tab
     + A link to a file inventory or a file path in each Item record. 
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
-** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Box-Workflow/Box-Visualization-Accessioning-Section.png]]
 1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
 
@@ -136,4 +136,4 @@ Right click or control click to open a larger view of this image in a new tab
 ** Clean up working copies of files
 1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted. 
 1. Delete the original Box folder used for transferring files.
-1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] dashboard. 
+1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] dashboard. 

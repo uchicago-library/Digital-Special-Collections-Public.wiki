@@ -6,7 +6,7 @@ All are compatible with the USB WriteBlocker.
 
 ** Set-Up Instructions
  *You will need:*
- * To have set up the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the instructions.
+ * To have set up the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the instructions.
  * The zip disk drive
  * Appropriate cables. Consult the table below to see which cables you will need
  | Drive and Cords | Close-up of Drive | Model Number | Cables Needed | Compatibility | Other Notes |
@@ -28,7 +28,7 @@ All are compatible with the USB WriteBlocker.
 1. Depending on the model, the drive may make a whirring sound and the light on the front of the drive may blink.
  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/54822970b3bb3dc0c7899864336366150625612f/Wiki-Images/Hardware/Zip-Disk-Drive/Zip-drive-status-light.png]]
 1. The contents of the drive should automatically pop up in a Finder window. If they do not, you will need to go to Finder > This PC > Devices and drives.
- * If the drive or the contents of the drive do not appear in Finder, consult the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Zip-Disk-Drives/_edit#troubleshooting][troubleshooting]] steps.
+ * If the drive or the contents of the drive do not appear in Finder, consult the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Zip-Disk-Drives/_edit#troubleshooting][troubleshooting]] steps.
 
 ** Removing media
 1. Eject the disk from Finder > This PC > Devices and drives by right clicking on the correct drive and clicking on Eject.

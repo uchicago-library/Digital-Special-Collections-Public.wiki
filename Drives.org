@@ -20,7 +20,7 @@ Right click or control click to open a larger view of this image in a new tab
     + Personal papers / records / collection 
     + Location (either "In Digital Accessioning" or "LDR") 
     + Restrictions
-** Create a stub accession record in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+** Create a stub accession record in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
 4. Create a stub accession record in ArchivesSpace. The stub record should include the following:
     + Collection title
     + Accession number
@@ -38,7 +38,7 @@ Right click or control click to open a larger view of this image in a new tab
 6. If the computer will not turn on, remove the internal hard drive and attempt to connect it to the workstation using the appropriate write blocker. ADS may need to be contacted to assist.  
 7. Review provenance documentation for any record of login credentials. If needed and if possible, circle back to donor to ask for login information. 
 8. If the hard drive is not encrypted and login credentials are not known, work with DLDC and ADS to determine if there is another way to access the computer. If it is a Mac, a series of keystrokes may be used to login to the computer as an administrator. If it is a Windows, a thumb drive with a Linux boot system can be created and used to access the hard drive so that files can be transferred. 
-9. If the hard drive is encrypted, login credentials are not known, and the donor can be contacted, another attempt should be made to contact the donor and obtain login credentials. If that fails, the drive may not be able to be accessioned at this time. A note should be added to the accession record with the decision made and the justification for that choice. Move the drive to longer-term storage in North and update the location in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. 
+9. If the hard drive is encrypted, login credentials are not known, and the donor can be contacted, another attempt should be made to contact the donor and obtain login credentials. If that fails, the drive may not be able to be accessioned at this time. A note should be added to the accession record with the decision made and the justification for that choice. Move the drive to longer-term storage in North and update the location in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. 
 10. If the drive is able to be accessed, proceed with the transfer protocol.
  
 * II. Transfer
@@ -48,7 +48,7 @@ Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
 ** Update record in ArchivesSpace
-1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. Update the location of any physical media as the DAS cubicle.
+1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. Update the location of any physical media as the DAS cubicle.
 2. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.). 
 3. Each drive should have a unique identifier assigned. These should be written in sharpie on the case or container that holds the item. Item stub records should be created in ArchivesSpace that include this identifier. 
 4. If files in the accession are younger than 30 days old, the materials will need to be quarantined to ensure that virus-scanning software is up to date. If a drive needs to be quarantined, put it on the DAS drop-off shelves in N 42:4 and update the ArchivesSpace accession record with the storage location and date that files can be accessioned. 
@@ -66,22 +66,22 @@ Right click or control click to open a larger view of this image in a new tab
 8. Ensure that the virus-scanning software is up to date, then unplug the ethernet cable for the DAS workstation computer. 
 9. Identify the appropriate media reader and write blocker for the drive. Depending on the computer, it may need to be jumpered. Ensure that the reader and write blocker have been attached correctly.
 10. Locate the drive and file contents in file explorer and run a virus scan on the contents. 
-11. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.
+11. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.
 
 *** Transfer Method 1 - Disk Imaging
 If the drive you are accessioning  
     + Was used during the process of creation (not just used to transfer files to the archives) 
     + Is unable to have contents copied with logical transfer  
     You will need to create a *disk image* using
-    + [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/FTK-Imager][FTK Imager]] or, if that fails, [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Guymager][Guymager]]. Any resulting reports should be saved in the Log files folder 
-13. If a disk image was created and files do NOT have specialized software dependencies, files can be extracted from the disk image using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/FTK-Imager][FTK Imager]] and the original disk image can be deleted. Any resulting reports should be saved in the Log files folder. 
-14. If a disk image was created and files DO have specialized software dependencies, files can be extracted from the disk image using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/FTK-Imager][FTK Imager]] and the original disk image should be retained. Any resulting reports should be saved in the Log files folder. 
+    + [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] or, if that fails, [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Guymager][Guymager]]. Any resulting reports should be saved in the Log files folder 
+13. If a disk image was created and files do NOT have specialized software dependencies, files can be extracted from the disk image using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image can be deleted. Any resulting reports should be saved in the Log files folder. 
+14. If a disk image was created and files DO have specialized software dependencies, files can be extracted from the disk image using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image should be retained. Any resulting reports should be saved in the Log files folder. 
 *** Transfer Method 2 - Logical Copy
-If files instead meet the following criteria for *logical copy*, use [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy]] to create a logical copy and save the files to the Unprocessed folder in Staging: 
+If files instead meet the following criteria for *logical copy*, use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][TeraCopy]] to create a logical copy and save the files to the Unprocessed folder in Staging: 
     + The drive was only used to transfer files to the archives 
     + Only a portion of the files will be accessioned 
     + Contents and functionality will not be lost or irreparably altered if not disk imaged
-16. Use [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check and compare the results to the previous check to ensure files were copied correctly. Save the HashMyFiles report to the Fixity checks folder. 
+16. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check and compare the results to the previous check to ensure files were copied correctly. Save the HashMyFiles report to the Fixity checks folder. 
 
 ** Conduct initial appraisal of files
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Drives/Drives-Visualization-Transfer-Part3.png]]
@@ -89,13 +89,13 @@ If files instead meet the following criteria for *logical copy*, use [[https://g
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
-18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
-19. Generate a file inventory for the media item using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
+18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
+19. Generate a file inventory for the media item using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
 20. Scan for duplicate files using TreeSize Pro. 
 21. If a disk image was created, also scan for hidden and trashed files that may have been accidentally picked up when the disk image was created.
-22. If any exact duplicates, hidden, or trashed files are found, they should be deleted. Record deletions in the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item record. Save any reports generated by TreeSize Pro in the Log files folder. 
-23. Upload files into [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/BulkReviewer][BulkReviewer]] and scan for PII.
-24. Move any files with found restrictions to the appropriate Restricted folder based on the length of the restriction period and note restrictions in the "conditions governing access" notes in the collection and item records in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. Any reports generated by Bulk Reviewer should be saved in the Documentation folder. 
+22. If any exact duplicates, hidden, or trashed files are found, they should be deleted. Record deletions in the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record. Save any reports generated by TreeSize Pro in the Log files folder. 
+23. Upload files into [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/BulkReviewer][BulkReviewer]] and scan for PII.
+24. Move any files with found restrictions to the appropriate Restricted folder based on the length of the restriction period and note restrictions in the "conditions governing access" notes in the collection and item records in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. Any reports generated by Bulk Reviewer should be saved in the Documentation folder. 
 
 ** Transfer files to Archivematica for further processing
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Drives/Drives-Visualization-Transfer-Part4.png]]
@@ -103,12 +103,12 @@ Right click or control click to open a larger view of this image in a new tab
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
-25. Using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Bagger][Bagger]], bag files in the Working folder for transfer to Archivematica.
-26. Transfer materials to [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]]. This is a mostly automated process in Archivematica and should complete with minimal intervention. Checksums will automatically be verified. Any resulting logs should be saved in the Log files folder.
-27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item record.
+25. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Bagger][Bagger]], bag files in the Working folder for transfer to Archivematica.
+26. Transfer materials to [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is a mostly automated process in Archivematica and should complete with minimal intervention. Checksums will automatically be verified. Any resulting logs should be saved in the Log files folder.
+27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record.
 
 ** Update location information
-28. The hard drive should shelved in Digital Special Collections long-term storage and its location should be updated in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]. 
+28. The hard drive should shelved in Digital Special Collections long-term storage and its location should be updated in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. 
 29. If the hard drive was removed from the rest of the computer and there are additional components of the computer that do not need to be retained, move those parts to the e-recycling bin in the DAS cubicle.  
 
 * III. Accessioning and Processing
@@ -118,7 +118,7 @@ Right click or control click to open a larger view of this image in a new tab
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
-1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] and continue with the workflow. 
+1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and continue with the workflow. 
 1. Start a Digital Object record in the appraisal tab of Archivematica. This should include the title, identifier, and conditions governing access if known. At this point in the workflow the title and identifier should both be the assigned unique identifier. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] for further instructions. 
  * If ArchivesSpace functionality is not available in Archivematica, instead create the record directly in ArchivesSpace at this time.
 1. Use the Preview file and Examine contents features of the Appraisal tab to survey file contents for possible restricted administrative content such as financial materials, personnel records, or student files. Follow the department's Restrictions Decision Tree to know what type of content to restrict. Move any files with found restrictions to the appropriate Restricted sub-folder based on the restriction period. Note new restrictions in the “conditions governing access” notes in the Collection and Item records in ArchivesSpace. 
@@ -127,25 +127,25 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Migrate files to preservation formats for access
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c59a8ae80d4020e011b6564d0104079eb403ae4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
-1. Generate the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] SIP. This is an automatic process in Archivematica and should complete with minimal intervention. 
-1. Normalize files for access. Conversions should be noted in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] item and/or collection records. 
+1. Generate the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] SIP. This is an automatic process in Archivematica and should complete with minimal intervention. 
+1. Normalize files for access. Conversions should be noted in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record.
  * If ArchivesSpace functionality is not available, skip this step.
 
 ** Save preservation copy (AIP)
 1. Package the AIP. This is an automatic process that should complete with minimal intervention. 
 1. Download the packaged Archivematica AIP and transfer it to the Preservation folder.
-1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Admin/Documentation folder.
+1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Admin/Documentation folder.
 
 ** Prepare an access copy (DIP)
 [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c59a8ae80d4020e011b6564d0104079eb403ae4e/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
-1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
+1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the Access folder.
 1. Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder.
 1. Add the Archivematica transfer ID to the Digital Object Record in ArchivesSpace.
 
 ** Finalize description
-1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
+1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
     + Date information
     + Total File size and count
     + Scope and contents note
@@ -165,7 +165,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. If any of these criteria are met, box the item, shelve it in long-term storage in N 45, and update the item’s location in ArchivesSpace. 
 1. If none of the above criteria have been met, the item can be put in the e-recycling bin once verification of a server backup has been received. 
 
-** Update status and location in [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/ArchivesSpace][ArchivesSpace]]
+** Update status and location in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
 1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
 1. Check to make sure the location information for any physical items being kept is up-to-date.
 
@@ -174,4 +174,4 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Clean up working copies of files
 1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted. 
-1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Archivematica][Archivematica]] dashboard. 
+1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] dashboard. 
