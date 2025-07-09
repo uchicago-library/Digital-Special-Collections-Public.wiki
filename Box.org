@@ -127,7 +127,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
 ** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public-Public/wiki/ArchivesSpace][ArchivesSpace]]
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Box-Workflow/Box-Visualization-Accessioning-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Box-Workflow/Box-Visualization-Accessioning-Section.png]]
 1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
 
 ** Update SCRC accession log 
