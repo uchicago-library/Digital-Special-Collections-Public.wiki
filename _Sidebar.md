@@ -1,9 +1,9 @@
 # [Home](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki)
 
-# I. [Pre-Ingest](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Pre%E2%80%90Ingest)
-* [Digital Media](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Digital-Media#i-pre-ingest)
-* [Drives](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Drives#i-pre-transfer)
-* [Local Network](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest/wiki/Local-Network--(SFTP)#i-pre-transfer)
+# I. [Pre-Ingest](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Pre%E2%80%90Ingest)
+* [Digital Media](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Media#i-pre-ingest)
+* [Drives](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Drives#i-pre-transfer)
+* [Local Network](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Local-Network--(SFTP)#i-pre-transfer)
 * Cloud
     + [Box](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Box#i-pre-ingest)
     + [DropBox](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/DropBox#i-pre-ingest)
