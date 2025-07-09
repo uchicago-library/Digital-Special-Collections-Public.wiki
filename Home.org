@@ -1,4 +1,4 @@
-Welcome to the Digital Special Collections wiki! This wiki contains procedural documentation for the Digital Special Collections unit of the Hanna Holborn Gray Special Collections Research Center.
+Welcome to the Digital Special Collections public wiki! This wiki contains procedural documentation for the Digital Special Collections unit of the Hanna Holborn Gray Special Collections Research Center.
 
 * Workflow Documentation for Accessioning and Processing Born-Digital Collections
 
