@@ -1,7 +1,7 @@
 * Overview and Visualization
 [[https://www.canva.com/design/DAGV6WVOGKA/2OduVECKsWZWukl02XnD9A/view?utm_content=DAGV6WVOGKA&utm_campaign=designshare&utm_medium=link&utm_source=editor][Full Visualization]]
 * I. Pre-ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/Drop-Box/Drop-Box-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drop-Box/Drop-Box-Visualization-PreIngest-Section.png]]
 ** Gain access to DropBox folder
 1. The donor should grant the DAS and Head of Digital Special Collections view access to the folder. 
 
@@ -26,7 +26,7 @@
     + Conditions governing rights and access (Consult the SCRC digital collection records and the paper files in the filing cabinets in compact for relevant restrictions)
     + Provenance information that is known at the time materials are received 
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part1.png]]
 ** Update records in ArchivesSpace
 1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress.
 1. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.). 
@@ -39,14 +39,14 @@
 1. Move any administrative documentation into the Documentation folder
 
 ** Use rclone to transfer files 
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part2.png]]
 1. Configure [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/rclone][rclone]] for a DropBox shared folder transfer 
 1. Use rclone to transfer files from the DropBox folder to the Unprocessed folder in Staging. 
 1. Dropbox supports its own hash type, use rclone to check that these checksums remain unchanged.
 1. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to generate SHA 512 checksums for the files and record the results in the Fixity checks 
 
 ** Conduct initial appraisal of files
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drop-Box/DropBox-Visualization-Transfer-Part3.png]]
 18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][TeraCopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
 19. Generate a file inventory for the transfer using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
 20. Scan for duplicate files using TreeSize Pro.
@@ -60,7 +60,7 @@
 27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record.
 
 * III. Accessioning and Processing
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -73,7 +73,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory in the appraisal tab for the AIP. Save this to the Access folder and add a file path to the file inventory to the appropriate ArchivesSpace Item record.
 
 ** Migrate files to preservation formats for access
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
 1. Generate the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] SIP. This is an automatic process in Archivematica and should complete with minimal intervention. 
 1. Normalize files for access. Conversions should be noted in ArchivesSpace item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record. 
@@ -85,7 +85,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder.
 
 ** Prepare an access copy (DIP)
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
 1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the the Access folder. 
 1. Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access folder.
@@ -103,7 +103,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
 ** Update status in ArchivesSpace
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4.png]]
 1. Update the status of the accession from “in-progress” to “completed” in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. Any additional information should be added to the accession record if needed. 
 
 ** Update SCRC accession log 
