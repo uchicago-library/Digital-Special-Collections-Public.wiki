@@ -1,5 +1,5 @@
 * I. Pre-Ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drives-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Drives/Drives-Visualization-PreIngest-Section.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
