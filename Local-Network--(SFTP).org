@@ -2,7 +2,7 @@
 [[https://www.canva.com/design/DAGTv8cYWOY/FI5E93QmMr6bjMC--okX9w/view?utm_content=DAGTv8cYWOY&utm_campaign=designshare&utm_medium=link&utm_source=editor][Visualization]]
 
 * I. Pre-Ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Network-SFTP-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Network-SFTP/Network-SFTP-Visualization-PreIngest-Section.png]]
 
 ** Log receipt of items
 3. Add an entry to the SCRC accession log in order to claim or note an accession number for the accession. Entries for the digital media or born-digital portions of hybrid accessions should be recorded in the row immediately below the entry for the analog portion of accession. The following fields should be used in the accession log:
