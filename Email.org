@@ -1,7 +1,7 @@
 * Overview and Visualization
 [[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Visualization]]
 * I. Pre-Ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/004163c07a0cb06d2209414d186bdc52fbb4a7ae/Wiki-Images/Email-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email-Visualization-PreIngest-Section.png]]
 ** Obtain files
 If email files are being transferred through Box, follow the steps from the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Box][Box Workflow]] until you have downloaded the files from Box. Then start this workflow at the Create a stub record in ArchivesSpace step below.
 
@@ -28,7 +28,7 @@ If materials are being transferred by IT, work with IT and the Head of Digital S
     + Provenance information that is known at the time materials are received
 
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c836ce8cfbac3db06dfbdfbf63bf242ff6e807ec/Wiki-Images/Email-Visualization-Transfer-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email-Visualization-Transfer-Section.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -57,7 +57,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. If the inbox is not in mbox format, use emailchemy in ePADD to convert it to mbox. Make sure that the emailchemy dongle is plugged into your workstation.  
 
 * III. Accessioning and Processing
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -74,7 +74,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Download the processed version of the inbox from ePADD, making sure to exclude any restricted emails. This is now the working copy of the inbox. Any generated reports should be saved in the Log files folder.
 
 ** Migrate email attachments to preservation formats for access
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part2.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -87,7 +87,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure the original inbox is in the Preservation folder and the processed and normalized access copy is in the Access folder. 
 
 ** Finalize description
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/642fb6c90dc5569d9a8d54cbfb55051b73c9d5cd/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email/Email-Visualization-Accessioning-Section-Part3.png]]
 1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
     + Date information
     + Total File size and count
