@@ -1,7 +1,7 @@
 * Overview and Visualization
 [[https://www.canva.com/design/DAGV7oJDI7w/vqcjlaxIUOSlTi6IoYE13Q/view?utm_content=DAGV7oJDI7w&utm_campaign=designshare&utm_medium=link&utm_source=editor][Full Visualization]]
 * I. Pre-ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/SharePoint/SharePoint-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/SharePoint/SharePoint-Visualization-PreIngest-Section.png]]
 ** Gain access to the SharePoint Library
 1. The owner or person in charge of the SharePoint Library should give the DAS and Head of Digital Special Collections view access to the Library.
      * If these are actively used or accessed files, the Library should be made read-only until a copy of materials has been successfully transferred to Digital Special Collections.
@@ -28,7 +28,7 @@
     + Provenance information that is known at the time materials are received 
 
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/SharePoint/SharePoint-Visualization-Transfer-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/SharePoint/SharePoint-Visualization-Transfer-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -56,7 +56,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Once sure that all files have been successfully transferred into Staging, go to SharePoint syncing settings on the computer that was used to transfer files and turn off synching for the SharePoint Library.
 
 ** Conduct initial appraisal of files
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/dddb89d6dff68492eb8be2d4955e8d5d0ba77d8f/Wiki-Images/SharePoint/SharePoint-Visualization-Transfer-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/SharePoint/SharePoint-Visualization-Transfer-Section-Part2.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -73,7 +73,7 @@ Transfer materials to Archivematica. This is a mostly automated process in [[htt
 27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record. 
 
 * III. Accessioning and Processing
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -87,7 +87,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory in the appraisal tab for the AIP. Save this to the Access folder and add a file path to the file inventory to the appropriate ArchivesSpace Item record.
 
 ** Migrate files to preservation formats for access
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part2.png]]
 1. Generate the Archivematica SIP. This is an automatic process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. 
 1. Normalize files for access. Conversions should be noted in ArchivesSpace item and/or collection records. 
 1. Connect the files from the transfer to the Digital Object Record. 
@@ -98,7 +98,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Generate a file inventory for the AIP using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder.
 
 ** Prepare an access copy (DIP)
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part3.png]]
 1. Package the DIP in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]]. This is an automated process that should complete with minimal intervention. 
 1. Download the DIP from Archivematica and transfer it to the Access folder. 
 1. Separate the Restricted folder in the DIP from the rest of the DIP contents and save it in the Access.
@@ -117,7 +117,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access is listed in the Digital Object Record. 
 
 ** Update status in ArchivesSpace
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/3565aedd274a027083b482fc97f06ec2d5fb3c14/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4.png]]
 1. Update the status of the accession from “in-progress” to “completed” in ArchivesSpace. Any additional information should be added to the accession record if needed. 
 
 ** Update SCRC accession log 
