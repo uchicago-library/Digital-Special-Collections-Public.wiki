@@ -2,7 +2,7 @@
 [[https://www.canva.com/design/DAGTxSgi6ZE/ByFsRBGUPM8IVKhxVGzk_Q/edit][Visualization]]
 
 * I. Pre-Ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/c8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Google-Drive/Google-Drive-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Google-Drive/Google-Drive-Visualization-PreIngest-Section.png]]
 
 ** Gain access to Google Drive
 1. The donor or person in charge of the Google Drive should give the DAS and Head of Digital Special Collections view access to the drive. 
