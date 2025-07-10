@@ -11,7 +11,7 @@ The disk drive is in the devices drawer. The only cord you need is connected to 
 ** Reading Media
 1. Insert the disk into the slot on the front of the drive. The drive should "grab" onto and pull in the disk automatically. Do not force the disk into the drive.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/Mac-Disk-Drive/Mac-DiskDrive-Front.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Mac-Disk-Drive/Mac-DiskDrive-Front.png]]
 2. The drive will make a whirring sound and an icon should appear on the screen. Double click on the icon to view the disk contents.
 
 ** Removing media
