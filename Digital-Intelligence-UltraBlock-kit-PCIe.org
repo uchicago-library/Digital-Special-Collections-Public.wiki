@@ -1,5 +1,5 @@
 * Digital Intelligence UltraBlock kit PCIe
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-Box.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-Box.png]]
 
 ** Box Contents
  * PCIe Bridge
@@ -9,13 +9,13 @@
  * Quick Reference Guide
 
 ** Set-Up
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-Top.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-Top.png]]
  1. Connect the drive to the bridge with the PCIe cable to the labeled PCIe port on the side of the port
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-PCIe-side.png]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-PCIe-side.png]]
  1. Connect the bridge to the computer using the USB cable
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-USB-side.png]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/PCIe-WriteBlocker/PCIe-Bridge-USB-side.png]]
  1. Turn on the bridge using the power button
   * Do not plug anything into the bridge while it is on. The bridge must be powered off before a drive is connected.
 
