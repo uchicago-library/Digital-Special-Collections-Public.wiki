@@ -1,5 +1,5 @@
 * WiebeTech Forensic ComboDock
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/c7bdeb77b500a62e4b603f35be6147124066b2eb/Wiki-Images/Hardware/Forensic-ComboDock/ForensicDock-Box.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ForensicDock-Box.png]]
 
 This WriteBlocker is for use with bare [[https://en.wikipedia.org/wiki/Parallel_ATA][IDE]] and [[https://en.wikipedia.org/wiki/SATA][SATA drives]] and is compatible with jrl-spc-42 in the DAS cubicle.
 
@@ -15,21 +15,21 @@ This WriteBlocker is for use with bare [[https://en.wikipedia.org/wiki/Parallel_
  * Quick Start Guide
 
 ** Set-Up
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Top.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Top.png]]
 
  1. If you are attaching an IDE/PATA drive, configure the jumpers on the back of the drive to Primary.
  1. If you are connecting an IDE/PATA drive, connect the IDE ribbon and the Molex Mini-Fit to legacy power cables to the ComboDock.
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Front.png]]
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Front.png]]
  1. If you are connecting a SATA drive, connect the Molex Mini-Fit and eSATA ends of the SATA drive attachment cable to the ComboDock
  1. If you are using an additional adapter, connect the drive to the adapter.
  1. Connect the USB A end of the USB A to USB C cable to the computer and the USB C end to the ComboDock
    
-   [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Side-USB.png]]
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Side-USB.png]]
 
  1. Plug the power cable into the surge protector on the floor of the DAS cubicle and the ComboDock
   
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/63a5b667a2e9d6e4ae9b5c0efa93de6b0cdaacd4/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Side-Power.png]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ComboDock-Side-Power.png]]
 
  1. Turn on the ComboDock
 
