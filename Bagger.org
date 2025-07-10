@@ -5,69 +5,69 @@ Bagger is used to package files in bags for transfer to Archivematica.
 1. Open the Bagger folder by double clicking on the desktop icon.
 1. Navigate to the bin folder and double click on the bat file. This will either say Windows Batch File or display with a .bat file ending.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-Batch-file.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-Batch-file.PNG]]
 It may take a few seconds for Bagger to open and load. As it open two windows will appear. One will be a command line window (black with white text). *Do not close this window*, closing it will close the application. You can minimize it if it is taking too much space on the screen. You do not need to do anything in this window. The other window contains the GUI for bagger. It will look like:
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-GUI-Window.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-GUI-Window.PNG]]
 
 
 ** Creating a New Bag
 1. Click create new bag
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-CreateNewBag.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-CreateNewBag.PNG]]
 1. Make sure <no profile> is selected in the drop-down menu next to Select Profile. Click OK.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-NoProfile.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-NoProfile.PNG]]
 1. Next to payload click on the green plus sign.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-AddtoPayload.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-AddtoPayload.PNG]]
 1. In the pop-up window next to Look In will be a drop-down menu. Scroll to the top of this list and select Recent.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-RecentDropDown.PNG]]
-1. The folder contents will display in the window below. Navigate to _STAGING and then to the correct working folder. If you need to go up a level in the file tree, use the button next to the drop-down menu. [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-UpOneLevel.PNG]]  Make sure you are in the Working folder.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-RecentDropDown.PNG]]
+1. The folder contents will display in the window below. Navigate to _STAGING and then to the correct working folder. If you need to go up a level in the file tree, use the button next to the drop-down menu. [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-UpOneLevel.PNG]]  Make sure you are in the Working folder.
 1. Hold the Ctrl and A keys to highlight all of the files in the folder and Click the Open button. *Do not* change the text that populates in the file name field before clicking on Open.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-SelectAllFiles.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-SelectAllFiles.PNG]]
 1. The files will now display in the Payload window.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-FilesinPayload.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-FilesinPayload.PNG]]
 
 ** Saving a bag
 1. Click on Save Bag As... in the top right of the screen
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-SaveBagAs.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-SaveBagAs.PNG]]
 1. Under Save in click on Browse. *Do not* copy and paste a file path into the text box, this will cause an error.
  
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-BrowseLocation.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-BrowseLocation.PNG]]
 1. Next to Save In will be a drop-down menu. Scroll to the top of this list and select Recent. In the file list below, navigate to _STAGING and then to the correct working folder. If you need to go up a level in the file tree, use the button next to the drop down menu.
 1. Under File name use the assigned unique identifier for the media item or transfer and then _bag. E.g. 2025-100-003_bag.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/0a6fa73ec1beb9725bdd80c1b3439472998c0034/Wiki-Images/Software/Bagger/Bagger-SaveFileName.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-SaveFileName.PNG]]
 1. Click save. The pop-up window will close and return you to the Save Bag window.
 1. Make sure the check boxes next to Generate tag manifest? And Generate Payload Manifest? Are checked and that both have sha512 listed as the manifest algorithms. 
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-Bag-Settings-Algorithm.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-Bag-Settings-Algorithm.PNG]]
 1. Click on OK at the bottom of the screen. Your curser will turn into the loading cursor. Depending on the size of your bag, this process may take a few minutes. 
 1. Once the process is complete a small pop-up window will appear telling you the bag has been saved successfully. Click on OK.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-SavedSuccessfully.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-SavedSuccessfully.PNG]]
 
 ** Validating the bag
 Before uploading to Archivematica, the bag still needs to be verified. 
 
 After a bag has been created the console at the bottom of the window will appear as:
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-ConsoleUnComplete.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-ConsoleUnComplete.PNG]]
 
 1. Click on Validate Bag at the top of the window. 
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-ValidateButton.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-ValidateButton.PNG]]
 1. Once validation has finished, a pop-up window will appear telling you Validation was successful. 
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-ValidationSuccessful.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-ValidationSuccessful.PNG]]
 1. Click on OK. The grey symbols in the console should now display as green checkmarks. 
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/335ba8ba2bce2d3c632c52828713968715907ecf/Wiki-Images/Software/Bagger/Bagger-ConsoleComplelte.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/Bagger/Bagger-ConsoleComplelte.PNG]]
 
 You can close the application once verification is complete.
  
