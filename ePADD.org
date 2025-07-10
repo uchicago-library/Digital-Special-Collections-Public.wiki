@@ -15,16 +15,16 @@ The emailchemy dongle. This is the labeled usb stick in a pouch in the devices d
 
 3. Scroll down on the main screen of ePADD to the Import section. When ePADD has first started the Emailchemy license line will say "No license dongle present" in red. It may take up to a minute for the license dongle to register as ePADD finishes booting up, but the status should change to "License active" in green.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/Emailchemy-no-dongle.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/ePADD/Emailchemy-no-dongle.PNG]]
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/4b3e2738c4e7fe75621a436f2addffa0c7011988/Wiki-Images/Software/ePADD/ePADD-license-active.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/ePADD/ePADD-license-active.PNG]]
 
 4. Remember to safely eject the dongle before removing it from the computer once you are finished. 
 
 ** Importing email
 
 *** About this Archive metadata
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/About-this-archive.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/ePADD/About-this-archive.PNG]]
 
 Before you can begin importing files, you will need to fill out three fields of information about the accession in the About this Archive section.
 
@@ -33,7 +33,7 @@ Before you can begin importing files, you will need to fill out three fields of 
 1. Archive Title - This should be the title of the collection or accession these emails are from. Use the same title used in ArchivesSpace. E.g. Doe, Jane. Papers.
 
 *** Importing mbox files
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/04d2de9f97e7db0394523c5000c11f54dc659412/Wiki-Images/Software/ePADD/MBOX-upload.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/ePADD/MBOX-upload.PNG]]
 
 If the inbox you are accessioning is already in mbox format, use these instructions. If the inbox is not in mbox format it will need to be converted with emailchemy. Use the instructions for configuring emailchemy above, and use the instructions below for non-mbox files.
 1. Scroll down to the MBOX Files section
