@@ -1,7 +1,7 @@
 * Overview and Visualization
 [[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Visualization]]
 * I. Pre-Ingest
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email-Visualization-PreIngest-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email/Email-Visualization-PreIngest-Section.png]]
 ** Obtain files
 If email files are being transferred through Box, follow the steps from the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Box][Box Workflow]] until you have downloaded the files from Box. Then start this workflow at the Create a stub record in ArchivesSpace step below.
 
@@ -28,7 +28,7 @@ If materials are being transferred by IT, work with IT and the Head of Digital S
     + Provenance information that is known at the time materials are received
 
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email-Visualization-Transfer-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Email/Email-Visualization-Transfer-Section.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
