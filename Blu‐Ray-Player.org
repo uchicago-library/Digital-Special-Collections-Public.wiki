@@ -1,5 +1,5 @@
 * Blu-Ray Player
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Boxes.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/Boxes.png]]
 
 This player is for optical and audio disks. This includes:
  
@@ -8,18 +8,18 @@ This player is for optical and audio disks. This includes:
  * [[https://en.wikipedia.org/wiki/Compact_disc][CD]]s
 
 The Blu-ray player is only compatible with Windows computers and should be used with the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]]
-| [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Front.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Back.png]] |
+| [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/Front.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/Back.png]] |
 
 There are two Blu-ray players in the devices drawer, both are identical and either can be used.
 
 ** Box Contents
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/Box-contents.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/Box-contents.png]]
  * The Blu-ray player
  * [[https://commons.wikimedia.org/wiki/File:USB_Type-A_plug_B%26W.svg][USB A]] to forked [[https://commons.wikimedia.org/wiki/File:USB_3.0_Micro_B_plug.jpg][USB Micro-B]] and [[https://commons.wikimedia.org/wiki/File:Usb_type-c_plug_socket.jpg][USB C]] cable
  * [[https://commons.wikimedia.org/wiki/File:USB_Micro_Type-A.jpg][USB A to micro USB]] cable
 
 ** Set-up
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/you-will-need.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/you-will-need.png]]
 
 *** You will need
  * To have already set-up the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/WiebeTech-USB-3.1-WriteBlocker][USB WriteBlocker]] according to the directions
@@ -28,21 +28,21 @@ There are two Blu-ray players in the devices drawer, both are identical and eith
 
 1. Attach the USB micro B section of the forked end of the cable to the port on the back of the player.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/54822970b3bb3dc0c7899864336366150625612f/Wiki-Images/Hardware/BluRay-Player/bluray-back-with-cords.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/bluray-back-with-cords.png]]
 
 1. Plug the other end (USB A) into the appropriate port on the Source side of the USB WriteBlocker. The player might make a whirring sound and the light on the front will flash yellow for a few seconds, this is normal.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/connected-to-writeblocker.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/connected-to-writeblocker.png]]
 
 ** Reading media
 1. Press the button on the front of the player. This will pop out the disk tray, but you will need to pull it out further.
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/open-drawer.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/open-drawer.png]]
 1. Insert the disk into the tray, pressing carefully around the center to make sure it snaps into place.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/drawer-with-disk.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/drawer-with-disk.png]]
 1. Close the tray
 1. The player will make a whirring noise again and the yellow light on the front should turn on and stay on.
- [[https://github.com/uchicago-library/Digital-Special-Collections/blob/54822970b3bb3dc0c7899864336366150625612f/Wiki-Images/Hardware/BluRay-Player/bluray-status-light.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/bluray-status-light.png]]
 
 ** Removing media
 1. Safely eject the disk from the computer. The tray should automatically pop out.
@@ -57,4 +57,4 @@ There are two Blu-ray players in the devices drawer, both are identical and eith
 ** Troubleshooting
 *** The tray will not open.
 1. In the tray underneath the desk below the computer is a partially unfolded paper clip. Unplug the player from the WriteBlocker and carefully insert the unfolded end into the hole to the right of the tray on the front of the player. The drawer should now pop out. If this does not work, ask the Digital Accessions Specialist for assistance.
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/7e007a6c50b2066a7038a2f1c73279de5ae3838f/Wiki-Images/Hardware/BluRay-Player/paperclip.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/BluRay-Player/paperclip.png]]
