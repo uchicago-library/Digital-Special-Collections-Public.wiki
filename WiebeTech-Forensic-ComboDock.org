@@ -1,5 +1,5 @@
 * WiebeTech Forensic ComboDock
-[[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ForensicDock-Box.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/Forensic-ComboDock/ForensicDock-Box.png]]
 
 This WriteBlocker is for use with bare [[https://en.wikipedia.org/wiki/Parallel_ATA][IDE]] and [[https://en.wikipedia.org/wiki/SATA][SATA drives]] and is compatible with jrl-spc-42 in the DAS cubicle.
 
