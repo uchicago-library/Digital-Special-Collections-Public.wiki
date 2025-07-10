@@ -1,5 +1,5 @@
 * WiebeTech USB 3.1 WriteBlocker 
-| [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/box.png]] |
+| [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/box.png]] |
 
 This WriteBlocker is for devices that need a [[https://commons.wikimedia.org/wiki/File:USB_Type-A_plug_B%26W.svg][USB A]] or [[https://commons.wikimedia.org/wiki/File:USB_Type-C_plug_20170626_crop.jpg][USB C]] connection. This includes: 
      * [[https://commons.wikimedia.org/wiki/File:USB_flash_drives.jpg][Flash drives]] 
@@ -14,7 +14,7 @@ This WriteBlocker is for devices that need a [[https://commons.wikimedia.org/wik
      * USB A to USB C cable
      * USB c to USB C cable
      * Flashdrive containing the driver for the WriteBlocker
-| [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/Box-contents.png]] |
+| [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/Box-contents.png]] |
 
 ** Set-Up
 This device is compatible with computer jrl-spc-42 in the DAS cubicle. If you need to use a different computer, ask the Digital Accessions Specialist for assistance. 
@@ -25,29 +25,29 @@ You will need:
      * The write blocker 
 
 1. Make sure the power cable is ready. If the prongs have been removed from the rest of the power cable, you will need to reattach them. Align the notches at the top of the prong section with the slots at the end of the power cable and twist the prong section to the right. You will hear a click. 
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/power-cord.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/power-cord.png]] |
 
  #+BEGIN_QUOTE
  The WriteBlocker has two sides: Host and Source. The Host side is for connecting the WriteBlocker to the computer and the power source and the Source side is for connecting readers and devices to the WriteBlocker. 
  #+END_QUOTE
 
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/Host-side.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/Source-side.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/Host-side.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/Source-side.png]] |
 
 1. Plug the power cable into the surge protector on the floor of the DAS cubicle and the other end into the “DC in” port on the Host side of the write blocker. If the power cable has been attached correctly the status light on the top of the write blocker will come on and turn yellow. 
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/power-attached.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/power-attached.png]] |
 1. Plug the USB A side of the USB A to USB C cable into one of the [[https://commons.wikimedia.org/wiki/File:SS_power_USB_port.jpg][SS (Super Speed USB) ports]] on the computer (these are the blue USB A ports).
 1. Plug the other end of the cable into the USB 3.1 port on the Host side of the WriteBlocker. The status light on the top of the write blocker may turn red or may remain yellow.
  
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/both-cords-attached.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/both-cords-attached.png]] |
 
 ** Validating the WriteBlocker and connecting devices 
 1. Press the red validate button on the Host side of the WriteBlocker. This is the small button in between the two cables you have plugged in. The status light may briefly turn yellow, but should then turn green and stay green. It may take several seconds for the status light to change. Once the status light is green, the WriteBlocker is active and devices can be connected.
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/green-status.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/green-status.png]] |
  * If the status light turns red or turns yellow and then red, an error has occurred. Unplug the USB A to USB C cable from the write blocker and the computer and connect the cable to a different USB A input on the computer if one is free. Repeat the steps for attaching the USB A to USB C cable and validating. If the status light still does not turn green, ask the Digital Accessions Specialist for help.
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/yellow-status.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/red-status.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/yellow-status.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/red-status.png]] |
 1. Now you can plug your device or reader into one of the USB A or USB C ports on the Source side of the WriteBlocker. The status light should remain green when the device is connected. 
  * If the status light changes to red after a device has been connected, the device or reader may not be compatible with the WriteBlocker. Ask the Digital Accessions Specialist about how to proceed.
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/source-cable-attached.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/24b808b28a4db3a4c95a627f3f0d50b6bcd840bc/Wiki-Images/Hardware/USB-Writeblocker/device-connected.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/source-cable-attached.png]] | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/device-connected.png]] |
 1. Now you can open files on the computer and proceed with the steps in your workflow. When you are finished, remember to safely eject the media you are using. Then unplug the reader from the WriteBlocker. 
 
 ** Repacking the WriteBlocker
