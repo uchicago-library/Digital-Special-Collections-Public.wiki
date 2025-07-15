@@ -6,10 +6,10 @@ TeraCopy is used to create logical copies of files and is already installed on t
 1. Navigate to the file location you want to copy the files to.
 1. Right click and select paste
 1. A pop-up window will appear asking you if you would like to use File Explorer or TeraCopy to paste the files. Select TeraCopy.
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/Teracopy/TeraCopy-Copy-files-Redacted.PNG]]
 
 1. A pop-up window with a progress bar will appear to show the progress of the paste. The top bar shows the progress of a file and the bottom bar shows the overall progress. Once the process has finished, if no errors occurred, the pop-up window will automatically close.
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/Teracopy/TeraCopy-Progress-Redacted.PNG]]
 
 
 
@@ -23,11 +23,11 @@ TeraCopy is used to create logical copies of files and is already installed on t
 If you need to review the results of a move or copy after the window has closed, you can do so for a limited time in TeraCopy.
 1. Open TeraCopy, there should be an icon on the desktop
 1. On the left of the window will be a list of past transfers organized by date and time. Results are deleted after a week, so only results from the past week will be visible.
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/Teracopy/TeraCopy-History-Redacted.PNG]]
 
 1. Click on the transfer you want to review.
 1. The results will display on the right side of the screen. 
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/Teracopy/TeraCopy-Results-Redacted.PNG]]
 
 The results page includes:
   * Result of the transfer - whether or not the transfer was successful
