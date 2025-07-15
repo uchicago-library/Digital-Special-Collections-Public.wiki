@@ -102,7 +102,8 @@ Because default values are used to prepopulate some fields in records collection
 1. Open up the folder for the accession and locate the file inventory (that should have been made using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]) in the Documentation.
 1. Copy the full file path to the file inventory.
 1. Paste the file path in the text box for the Other Finding Aids note you created in ArchivesSpace.
-
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/ArchivesSpace/ASpace-File-Inventory-Redacted.PNG]]
 
 1. Remember to click the blue Save Archival Object button at the bottom of the screen when you are finished editing the Item record.
 
@@ -123,6 +124,7 @@ Digital Object records are created in Archivematica and appear in ArchivesSpace 
 1. Locate the DIP in the access folder and copy the full file path to the DIP
 1. Paste the file path into the File URI field of the File Versions section in ArchivesSpace
 
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/ArchivesSpace/ASpace-DIP-File-Path-Redacted.PNG]]
 
 1. Remember to click on the blue Save Digital Object button at the bottom of the screen when you are finished editing.
 
