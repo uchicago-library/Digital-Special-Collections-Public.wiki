@@ -18,7 +18,7 @@ Archivematica is used to normalize files for access, complete final appraisal an
 1. Navigate to the working folder for the accession you want to transfer. To expand folders click on the folder icons, DO NOT click on the names of the folders, that will select them for transfer. Once you have found the bag in the working folder, click on the title of the bag. It should highlight blue.
 
 1. Click Add. The file path should now appear above the Default transfer source window and the Start Transfer button should no longer appear greyed out. Nothing will change in the file tree. Do not click on the Add button again.
- 
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/Archivematica/Archivematica-FilesSelected-Redacted.PNG]]
 1. Click on the green start transfer button
  * If you have accidentally started multiple transfers by clicking on the add or start transfer buttons more than once or realize you have not selected the correct files, select Reject transfer when asked if you’d like to approve the transfer 
 1. A blue pop-up will appear at the top of the screen saying the transfer has started and the transfer will appear at the top of the transfer list in the lower half of the screen 
