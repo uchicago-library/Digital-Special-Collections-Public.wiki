@@ -11,7 +11,7 @@ HashMyFiles is used to generate checksums and complete fixity checks.
    * Select Add Files and navigate to the file in the pop-up window
   * If you are generating checksums for an entire folder:
    * Select Add folder and paste the file path you copied earlier into the text box
-
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/HashMyFiles/HashMyFiles-Select-Folder-Redacted.PNG]]
     
    * Make sure the "Add files in subfolders" checkbox is ticked and click on OK.
 1. The checksum generation will begin and the bottom of the screen will say Loading
