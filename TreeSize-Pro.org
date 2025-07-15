@@ -49,9 +49,9 @@ TreeSize Pro is used to generate file inventories and identify duplicate files.
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-start-scan.PNG]]
 1. The results will populate on the right side of the screen. 
   * If no duplicate files were identified the screen will display "The search is complete. No matching results have been found."
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-no-duplicates-found.PNG]]
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-no-duplicates-found.PNG]]
   * If duplicate files are identified the names of the duplicate files will be displayed. These will be categorized by match, duplicate files will be grouped together. 
-
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/TreeSize/TreeSize-duplicates-found-Redacted.PNG]]
 
 *** Save scan results
  1. Click on the Export button in the top left corner of the window.
