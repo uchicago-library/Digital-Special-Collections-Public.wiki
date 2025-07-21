@@ -55,6 +55,7 @@ Right click or control click to open a larger view of this image in a new tab
 ** Prepare a landing spot for the files in a secure server space
 5. Create a temporary folder in Staging by creating a copy of the Template folder inside Staging and renaming it with the EADID. Make sure to add the EADID to the SCRC EADID list if you created a new one. 
 6. Within the new EADID folder you just created in Staging, create another folder with the accession number for the items you are transferring. Move the Admin and Data folders into that accession folder.
+6. Within the Unprocessed folder in the Data folder, create a folder for the drive. Name this folder with the identifier, e.g. 2025-100-001
 7. Move any administrative documentation to the Documentation folder.
 
 ** Transfer files off of their original carrier and into secure server space
