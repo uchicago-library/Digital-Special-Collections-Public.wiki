@@ -26,7 +26,7 @@ HashMyFiles is used to generate checksums and complete fixity checks.
 1. Click on the save button in the top left
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/HashMyFiles/HashMyFiles-Save-Button.PNG]]
- * If this is the first report you care making for the item or transfer, name the file with the identifier followed by HashMyFiles-Initial-Report. 
+ * If this is the first report you are making for the item or transfer, name the file with the identifier followed by HashMyFiles-Initial-Report. 
   * E.g. 2025-100-001-HashMyFiles-Initial-Report. 
  * If you are completing the report after transferring files, name the file with the identifier followed by HashMyFiles-Transfer-Report.
   * E.g. 2025-100-001-HashMyFiles-Transfer-Report. 
