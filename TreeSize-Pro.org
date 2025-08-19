@@ -81,6 +81,7 @@ The first time you use TreeSize there are several settings that need to be chang
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-start-scan.PNG]]
 1. The results will populate on the right side of the screen. 
   * If no duplicate files were identified the screen will display "The search is complete. No matching results have been found."
+
     [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-no-duplicates-found.PNG]]
   * If duplicate files are identified the names of the duplicate files will be displayed. These will be categorized by match, duplicate files will be grouped together. 
 
