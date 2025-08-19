@@ -1,3 +1,24 @@
 * Overview
+ClamTK is used to scan digital media items for viruses on the BitCurator machine. This software is only installed on the BitCurator machine.
 
-** Configurations
+** Instructions
+1. Open ClamTK by clicking on Applications in the top left corner of the screen, hovering over Additional Tools and then selecting ClamTK from the list.
+
+  
+1. A pop-up window will appear. Click on Scan a directory underneath Analysis.
+
+  
+1. In the bar on the left side of the screen select the drive that contains the digital media item you want to scan. This should appear underneath Videos and have a eject triangle icon to the right of the name.
+
+  
+1. Once selected it will be highlighted in orange. Then click on the OK button in the top right corner.
+
+  
+1. A new pop-up window will appear with a progress bar for the scan.
+
+  
+1. When the scan has completed a new pop-up will appear.
+  * If the pop-up says "No threats found" you may proceed with accessioning
+
+    
+  * If threats were found, eject the disk and notify the Digital Accessions Specialist.  
