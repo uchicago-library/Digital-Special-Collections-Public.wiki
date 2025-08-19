@@ -1,5 +1,32 @@
 * Overview
+Guymager is used to disk image digital media items. It is only available on the BitCurator machine.
 
-** Configurations
 
 ** Instructions
+1. Click on Applications in the top left corner of the screen, hover over Imaging and Recovery, and then select Guymager.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/SelectApplication.png]]
+1. You will be prompted for your password, enter the same password you use to log onto the BitCurator machine.
+1. Locate and click on the line corresponding to the drive with the digital media item you want to image.
+  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/SelectDevice.png]]
+1. Right click on the selected drive and click on Acquire image.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/AcquireImage.png]]
+1. A new window will appear. Fill in the following information
+  * Choose Export Witness format underneath File Format (this is the second option)
+  * Set the Split size to something large (such as 2 EiB)
+  * Batch number: Use the accession number with an underscore instead of a dash (e.g. 2016_259 *not 2016-259* )
+  * Item number: Use the last section of the uuid for the item that corresponds to the item number. If the uuid for the item is 2016-259-001, enter 001 in this field
+  * Click on the ... button next to Image directory and select the appropriate Unprocessed folder in Staging
+  * Under Image filename and Info filename use the full uuid with underscores instead of dashes (e.g. 2016_259_001 instead of 2016-259-001)
+  * Check the box next to Calculate MD5 underneath Hash calculation / verification
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/FillOutMetadata.png]]
+1. Click on start
+1. The window will close and the circle in the State column will change to blue.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/InProgress.png]]
+1. When the imaging is complete, the circle in the state column will change to green.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Guymager/Finished.png]]
+1. When imaging is complete you can eject the media item.
