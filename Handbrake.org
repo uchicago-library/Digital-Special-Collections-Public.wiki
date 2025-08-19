@@ -1,5 +1,38 @@
 * Overview
+Handbrake is used to create MP4 access copies of DVDs and CD-ROMs with interactive menus.
 
 ** Configurations
+Before using Handbrake for the first time or for the first time after the computer has updated, you should check that these settings have been applied
 
+ * On the main screen make sure that Preset is set to HQ 1080 30 Surround and Format is set to MP4
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Settings.PNG]]
+ * Go to Tools > Preferences and select the Output files menu
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Tools-Preferences.PNG]]
+ * Enable Automatically name output files and click on the "Browse" button to navigate to the correct folder in Unprocessed
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Browse%20Save%20Location.PNG]]
+ * Under File Format enter source-title
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/FileFormat.PNG]]
+ * Under Filename collision behavior select Append Number 
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Append%20Number.PNG]]
+ * Make sure that Always use MP4 option under MP4 File extension is selected.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/MP4%20Extension.PNG]]
 ** Instructions
+ 1. Under Open Source select the drive that corresponds to the bluray player.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/SourceSelection.PNG]]
+ 1. Click Add to queue 
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Add%20to%20queue.PNG]]
+ 1. If there are multiple titles on the disk click the arrow and select Add all 
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/AddAllToQueue.PNG]]
+ 1. Click start. This may take a long period of time. There should be a progress bar at the bottom of the window and an estimate for how long the process will take to complete
+ 1. When it is done it will say “Queue finished” at the bottom of the screen. 
+ 1. You can then close Handbrake 
+ 1. Remember to safely eject the disk from the drive
