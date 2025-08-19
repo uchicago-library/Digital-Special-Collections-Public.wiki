@@ -1,3 +1,36 @@
 * Overview
+Brunnhilde is used to create file directories for media items that cannot be scanned with TreeSize Pro.
 
-** Configurations
+** Instructions
+1. Click on Applications in the top left corner, hover over Forensics and Reporting and select Brunnhilde GUI 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/ApplicationSelect.png]]
+1. Click on the Directory tab 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/DirectoryTab.png]]
+1. Under Source click on the browse button. A pop-up window will appear, click on the media item you are investigating in the left hand bar. It should show up under Videos. When it has been selected, it will be highlighted in orange.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/SelectDirectory.png]]
+1. Once the media item or drive has been selected, click on open in the top right corner 
+1. Click on the Browse button under Destination and navigate to the =Admin/Documentation= folder for the accession. This is where Brunnhilde will save the reports it generates 
+1. Under Accession number / identifier enter the uuid for the media item followed by –Brunnhilde-Reports (e.g. 2025-100-001-Brunnhilde-Reports)
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/DirectoryInformation.png]]
+1. In the options tab make sure the following options have been selected 
+  * Scan for viruses is checked 
+  * Sha512 is selected as the Checksum algorithm 
+  * Nothing is checked underneath Disk image options unless the DAS has instructed you to do otherwise 
+  * The box next to scan archive files has been checked 
+  * The box next to Include Siegfried warnings in HTML report has been selected 
+  * The box next to Run bulk_extractor has not been selected.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/Options.png]]
+1. Go back to the Directory tab and click on Start Scan 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/StartScan.png]]
+1. The Status bar will display Processing while the scan runs 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/Processing-Status.png]]
+1. When the scan is finished, a pop-up window will appear saying the scan is complete.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Brunnhilde/ScanFinished.png]]
