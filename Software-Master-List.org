@@ -25,6 +25,8 @@
 
 | Box | Cloud | File transfer | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Box-Instructions][Box Instructions]]|
 
+| CrowdStrike | Digital media, Drives | Virus scanning | First choice for Windows | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/CrowdStrike][CrowdStrike Instructions]] |
+
 | emailchemy | Email | Email inbox conversion | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/emailchemy][emailchemy Instructions]]|
 
 | ePADD | Email | Processing email | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ePADD][ePADD Instructions]]|
