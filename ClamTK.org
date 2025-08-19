@@ -2,23 +2,24 @@
 ClamTK is used to scan digital media items for viruses on the BitCurator machine. This software is only installed on the BitCurator machine.
 
 ** Instructions
-1. Open ClamTK by clicking on Applications in the top left corner of the screen, hovering over Additional Tools and then selecting ClamTK from the list.
+ 1. Open ClamTK by clicking on Applications in the top left corner of the screen, hovering over Additional Tools and then selecting ClamTK from the list.
 
-  
-1. A pop-up window will appear. Click on Scan a directory underneath Analysis.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/SelectApplication.png]]
+ 1. A pop-up window will appear. Click on Scan a directory underneath Analysis.
 
-  
-1. In the bar on the left side of the screen select the drive that contains the digital media item you want to scan. This should appear underneath Videos and have a eject triangle icon to the right of the name.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/ScanFolder.png]]
+ 1. In the bar on the left side of the screen select the drive that contains the digital media item you want to scan. This should appear underneath Videos and have a eject triangle icon to the right of the name.
 
-  
-1. Once selected it will be highlighted in orange. Then click on the OK button in the top right corner.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/SelectDrive.png]]
+ 1. Once selected it will be highlighted in orange. Then click on the OK button in the top right corner.
 
-  
-1. A new pop-up window will appear with a progress bar for the scan.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/OkButton.png]]
+ 1. A new pop-up window will appear with a progress bar for the scan.
 
-  
-1. When the scan has completed a new pop-up will appear.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/ProgressBar.png]]
+ 1. When the scan has completed a new pop-up will appear.
   * If the pop-up says "No threats found" you may proceed with accessioning
-
+    
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/ClamTK/NoThreatsFound.png]]
     
   * If threats were found, eject the disk and notify the Digital Accessions Specialist.  
