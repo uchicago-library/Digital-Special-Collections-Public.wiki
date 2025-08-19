@@ -1,64 +1,95 @@
 * Overview
 TreeSize Pro is used to generate file inventories and identify duplicate files. 
+** Configuring Settings
+The first time you use TreeSize there are several settings that need to be changed.
+*** Enabling full directory tree view
+1. Click on the details tab at the top of the window
+1. Click on the options button. This will open up a new window.
+ 
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Home-Options-Button.png]]
+1. Under "View" on the left side of the window, select Directory Tree
+
+1. Make sure that your settings match the image below
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Options-Directory-Tree.png]]
+
+
+*** Configuring csv exports
+1. Click on the details tab at the top of the window
+1. Click on the options button. This will open up a new window.
+1. Under "Export" on the left side of the pop-up window, select CSV
+1. Make sure that your settings match the image below
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Options-CSVExport.png]]
+
 
 ** Generating File Inventories
 *** Start a scan
 1. Open TreeSize Pro, there should be an icon on the desktop.
 1. In the top left of the screen will be a button labeled "Select Scan Target." Click on this button.
  
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-File-Select.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-File-Select.PNG]]
 1. In the pop-up window select "Directory." This will open up a window similar to File Explorer. 
  
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-Select-Directory.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Select-Directory.PNG]]
 1. Navigate to the Working folder of the accession you are working on and click on the select folder button at the bottom of the window. 
   * When navigating through the folder select window, use the arrow buttons next to the folders instead of double clicking on folders to move within them. Double clicking on a folder may cause that folder to be selected and a scan will automatically begin in a location you don't want to scan.
 1. The scan will begin. Depending on the size of the folder, this may take some time. Once the scan has finished, results will appear in the Details tab to the right.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-Scan-Results.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Scan-Results.PNG]]
+
+1. Expand the directory tree view by clicking on the arrow underneath the Expand button in the top bar and selecting "Full expand"
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-FullExpand.png]]
 
 *** Review results
 1. Above the tab section will be a display listing the total size of the scanned folder and the number of files. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines]] for guidance on where to record this information in the ArchivesSpace accession record.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-Sizes.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Sizes.PNG]]
 1. Click on the Extensions tab and review the results. Note any unusual file extensions in the Content Description field of the ArchivesSpace accession record.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-Extensions.PNG]]
-1. Save a copy of the file inventory by clicking on the Details tab and then clicking on the Export Details button in the top left. This button will be in the same place the "Select Scan Target" button was when TreeSize was started. Select "Plain text" and save the file inventory to the Documentation folder for the collection.
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Extensions.PNG]]
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-Save-Report.PNG]]
+*** Save a copy of the file inventory
+1. Click and highlight the topmost folder in the directory tree view. In the image below that is the 14.7 MB D:\ on [Testing Disk 1] line
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Top-Level-Directory-Tree.png]]
+1. Right click on the same line and then select Export Data and then CSV
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-ExportCSV.png]]
 
 ** Identify duplicate files
 *** Start a duplicate scan
 1. Navigate to the Tools tab at the top of the TreeSize window and click on "Open TreeSize File Search".
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-launch-Search.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-launch-Search.PNG]]
 1. This will open a new window for File Search. Select "Duplicate Search" from the tab list on the left.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-duplicate-tab.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-duplicate-tab.PNG]]
 1. Click inside the file path box to select the media item or folder you would like to scan. 
 1. In the top bar, make sure that "File Content" is selected as the comparison method.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-comparison-method.PNG]]
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-comparison-method.PNG]]
 1. If you have started TreeSize for the first time, there may be a default size filter in the filters list. Click on the filter and then click on the trash can icon to delete this filter.
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-remove-filter.PNG]]
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-remove-filter.PNG]]
 1. When all filters have been removed the window should appear as below:
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-search-filters-removed.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-filters-removed.PNG]]
 1. Click on the start button to start the scan.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-start-scan.PNG]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-start-scan.PNG]]
 1. The results will populate on the right side of the screen. 
   * If no duplicate files were identified the screen will display "The search is complete. No matching results have been found."
-    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-no-duplicates-found.PNG]]
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-no-duplicates-found.PNG]]
   * If duplicate files are identified the names of the duplicate files will be displayed. These will be categorized by match, duplicate files will be grouped together. 
-    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/a1510374ea397bb7bec24a6fe2437fa81af8612f/Wiki-Images/Software/TreeSize/TreeSize-duplicates-found-Redacted.PNG]]
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-duplicates-found-Redacted.PNG]]
 
 *** Save scan results
+The results of the scan should be saved even if no duplicate files were found.
  1. Click on the Export button in the top left corner of the window.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-search-export.PNG]]
- 1. Select "Plain text" and save the duplicate file report to the Documentation folder for the collection.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-export.PNG]]
+ 1. Select "Plain text" and save the duplicate file report to the =Admin/Documentation= folder for the collection in =digital_archives/_STAGING=.
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/TreeSize/TreeSize-search-export-plain-text.PNG]]
-
-
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-export-plain-text.PNG]]
