@@ -1,3 +1,2 @@
 * Overview
-
-** Configurations
+CloneZilla is our third choice for disk imaging items without special disk imaging needs. If you have an item that needs to be imaged with CloneZilla, contact the Digital Accessions Specialist for further instructions.
