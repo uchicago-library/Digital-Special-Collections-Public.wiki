@@ -1,5 +1,2 @@
 * Overview
-
-** Configurations
-
-** Instructions
+Iso Buster is used to disk imager Zip and Jaz Drives. If you have an item that needs to be imaged with Iso Buster, contact the Digital Accessions Specialist for further instructions.
