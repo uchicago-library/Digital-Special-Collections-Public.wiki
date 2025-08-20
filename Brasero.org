@@ -1,5 +1,35 @@
 * Overview
+Brasero is used to disk image optical disks that have interactive elements.
 
 ** Configurations
+Consult with the DAS to determine what write blocker to use when connecting the disk drive to the BitCurator machine.
+
+When you insert the disk, do not click on the disk symbol in the left-hand bar and do not mount the disk.
+
 
 ** Instructions
+1. Click on Applications in the top left corner of the screen, hover over Imaging and Recovery, and select Brasero 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/ApplicationSelection.png]]
+1. Click on Disk copy 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/DiscCopy.png]]
+1. A pop-up will appear. Select the disk you want to image from the drop-down menu if it was not automatically selected. 
+1. Under "select a disc to write" choose Image File 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/CreateImage.png]]
+1. Click on the properties button and navigate to the folder in =Unprocessed= for the item you are imaging. Once in the correct folder, enter the media's unique identifier and append it with .iso in the top bar next to Name (e.g. 2016-259-001.iso) 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/NameFile.png]]
+1. If prompted, make sure iso9068 is selected as file type. 
+1. Click save. The pop-up window will close. 
+1. You can now click on the “Create Image” button. 
+1. Brasero will now copy the disc. A progress bar will appear
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/ProgressBar.png]]
+1. When imaging is complete, a message will display saying the image has been created
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/ImagingComplete.png]]
+1. Right click on the disk icon in the left-hand bar and select "Eject" 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/EjectDisk.png]]
