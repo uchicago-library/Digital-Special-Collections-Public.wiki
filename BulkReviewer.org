@@ -1,5 +1,42 @@
 * Overview
-
-** Configurations
+BulkReviewer is used to scan files for PII and other protected information. It is available on the BitCurator workstation
 
 ** Instructions
+1. Click on Applications and then hover over Forensics and Reporting and select BulkReviewer 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/ApplicatonSelect.png]]
+1. Click on the purple Scan new directory or disk image button
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/Mainmenu.png]]
+1. Under Type select Directory 
+1. For name use the uuid-BulkReviewer-Reports, e.g. 2025-100-001-BulkReviewer-Reports
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/NewSessionInfo.png]]
+1. Click on Browse and navigate to the Working folder in Staging containing the files you wish to scan  
+1. Click on the plus sign next to options to expand the menu 
+1. Under Social Security Number identification mode select “Lenient”
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/Options.png]]
+1. Click on start scan 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/StartScan.png]]
+1. When the scan is finished, it will display the results. 
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/ScanResults.png]]
+1. Click on the Download CSV button 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/DownloadCSV.png]]
+1. In the pop-up window, navigate to the Admin/Documentation folder for the accession 
+1. Click Save 
+1. A pop-up window will appear saying the report was successfully saved
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/SuccessScreen.png]]
+1. Open up the File Viewer in BitCurator from the left sidebar 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/FileExplorer.png]]
+1. Navigate to the bulk-reviewer folder 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/bulkreviewer-Folder.png]]
+1. In this folder will be a json file and a folder with filenames that begin with the uuid you entered. Move both of these into the =Admin/Documentation= folder for the accession. 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/FilesToMove.png]]
