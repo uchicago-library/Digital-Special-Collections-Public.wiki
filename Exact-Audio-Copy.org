@@ -1,5 +1,66 @@
 * Overview
+Exact Audio Copy is used to create Wav files for tracks of Audio CDs
+
+** How to identify an audio CD
+When you view the contents of the disk in File Explorer, the tracks should like CDA Audio file as the file type
+
+  
 
 ** Configurations
+Check to make sure the the following configurations have been set
+
+Go to EAC > EAC Options > Character replacements and verify that " ^ and % symbols are set to be replaced with nothing
+
+  
+
+Go to EAC > EAC Options > Write and disable the option to use all uppercase characters on writing.
+
+  
+
+Go to EAC > EAC Options > Tools and check the boxes to write a status report after extraction and append a checksum to this report
+
+ 
+
+Under compression options select Microsoft PCM Converter and 44. 100 khz, 16bit stereo
+  
+  
 
 ** Instructions
+You will need to connect your optical disk drive to the computer (with a write blocker!) before opening Exact Audio Copy or the correct options will not appear.
+
+1. Outside of EAC, create a folder on the Desktop named with the unique identifier
+
+1. Select the disk drive from the drop-down menu in the top left corner. When the correct one has been selected, the tracks will prepopulate in the window
+
+  
+1. In the top bar add in the CD title and CD Artist
+  * If the item is a commercial disk, use the title and artist listed
+  * If the item is not a commercial disk and no title or artist is listed, enter the uuid for the item as the title and the creator of the collection as the artist.
+
+  
+1. You will also need to add in the titles for the tracks. To edit a track name double click on the track title to enable editing. After entering in the correct title, click outside of the title box or hit the Enter key. 
+
+  
+1. Make sure the boxes next to all tracks have been checked
+
+  
+1. Click on Action > Copy selected tracks > Uncompressed
+
+  
+1. When prompted, select the folder you created on the desktop then click on save
+1. EAC will start to copy the tracks. A pop-up window will display a progress bar and an estimate for how much time is remaining.
+
+  
+1. When the process has completed click on the button to save the status report. Save this to the same folder on the desktop and add "Log" to the end of the file name
+
+  
+1. Click on Action > Create CUE Sheet > Multiple WAV Files. Save this file in the same folder. This file will have the metadata you entered and information on track listing and timing. 
+
+  
+1. In the Desktop folder there should be 
+  * a wav file for each track
+  * a CUE file
+  * two text files
+
+  
+1. Use Teracopy to move the two txt files from the folder on the desktop to the Log Folder in Admin for the collection. Then move the folder containing the audio files and CUE file into the Unprocessed folder.
