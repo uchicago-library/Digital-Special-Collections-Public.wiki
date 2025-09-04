@@ -50,7 +50,8 @@ Right click or control click to open a larger view of this image in a new tab
 ** Update stub record in ArchivesSpace
 1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. Update the location of any physical media as the DAS cubicle.
 2. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.). 
-3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the case or envelope that holds the item. Item stub records should be created in ArchivesSpace that include this identifier and a transcription of any label or insert information. Complete these steps even if an item, such as a Jaz disk or 5.25" floppy disk, cannot be processed at this time 
+3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the case or envelope that holds the item. Item stub records should be created in ArchivesSpace that include this identifier and a transcription of any label or insert information. Complete these steps even if an item, such as a Jaz disk or 5.25" floppy disk, cannot be processed at this time.
+  * *If the accession contains commercially produced items, ask the DAS before assigning a unique identifier or transferring files.* 
 4. If files in the accession are younger than 30 days old, the materials will need to be quarantined to ensure that virus-scanning software is up to date. If items need to be quarantined, put them in a box in the DAS drop-off shelves in N 42:4 and update the ArchivesSpace accession record with the storage location and date that files can be accessioned. 
 
 ** Prepare a landing spot for the files in a secure server space
@@ -109,6 +110,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Transfer files to Archivematica for further processing
 [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Digital-Media/DigitalMedia-Visualization-Transfer-Section-Part4.png]]
+ *Not all files should be transferred to Archivematica, ask the DAS before completing any of the steps in this section.*
 25. Using Bagger, bag files in the Working folder for transfer to [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]].
 26. Transfer materials to Archivematica. This is a mostly automated process in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and should complete with minimal intervention. Checksums will automatically be verified. Any resulting logs should be saved in the Log files folder.
 27. At the end of the transfer workflow, send the transfer to the Archivematica backlog. Note the move in the appropriate [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record.  
