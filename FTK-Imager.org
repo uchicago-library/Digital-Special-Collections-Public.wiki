@@ -8,80 +8,84 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
 
 1. Click on File and then select "Add Evidence Item".
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/AddItem.PNG]]
 1. In the pop-up screen, select the correct type of drive. If you are using a floppy disk drive or the blu-ray player, select Logical drive. If you are disk imaging a flash drive or hard drive, select Physical Drive. If you are unsure which option to select, ask the Digital Accessions Specialist for further instructions. Click on next.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/Logical%20Drive.PNG]]
 1. Select the correct drive from the drop down menu.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectDriveLetter.PNG]]
  * If you are unsure which drive is correct, go to File Explorer, click on This PC and look for the letter that corresponds to the drive you are using. This will most likely be A if you are using a floppy disk drive or E if you are using the blu-ray player. 
 
    
-
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ThisPC.PNG]]
 *** Disk Imaging
 1. On the desktop create a new folder and title it with the uuid for the item you are accessioning.
 1. Click on File and then select "Create Disk Image"
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/CreateDiskImage.PNG]]
 1. Select the correct source type. If you are using a floppy disk drive or the blu-ray player, select Logical drive. If you are disk imaging a flash drive or hard drive, select Physical Drive. If you are unsure which option to select, ask the Digital Accessions Specialist for further instructions. Click on next.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/Logical%20Drive.PNG]]
 1. Select the correct drive in the drop down menu and click on Finish.
 1. A "create Image" pop-up window will appear. Under the Image Destination Box click on the Add... button and select the folder you created on the desktop and make the filename the uuid-DiskImage. 
 1. Select Raw as the disk image type and then click on Next
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectTypeRaw.PNG]]
 1. In the next window, "Evidence Item Information," enter the accession number as the Case Number and the remaining part of the uuid as the Evidence number. If the uuid for the item is 2025-100-001, enter 2025-100 as the Case Number and 001 as the Evidence Number. Click next.
 
- 
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/EvidenceItemInformation.PNG]]
 1. In the next window, "Select Image Destination," fill out the following information
   * select the folder you created on the desktop as the Image Destination Folder
   * For the filename use the uuid-DiskImage
   * Make sure the Image Fragment Size is 0
   * Make sure the compression is 0
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectImageDestinationNew.PNG]]
 1. Click on Finish, this will take you back to the Create Image window. 
 1. Make sure the checkbox next to "Verify images after they are created" is checked
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/VerifyImages.PNG]]
 1. Click start.
 1. Disk Imaging will start. A pop-up window with a progress bar should appear.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ProgressBar.PNG]]
 1. When the imaging has finished, a pop-up will appear confirming that the disk image has passed verification. Click on the close button.
   
-
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/DiskImageResults.PNG]]
 1. When the pop-up window has closed, click on the Remove Evidence button at the top of the screen.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/RemoveEvidenceItem.png]]
 1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using.
 
 
 *** Extracting files from a disk image
 1. In the desktop folder you made for the disk image, add a folder titled Extracted Files
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/NewFolderForExtractedFiles.PNG]]
 1. Open or reopen FTK Imager
 1. Select "Add Evidence Item" from the file menu.
 1. In the pop-up menu, select Image File and in the file explorer window navigate and select the correct disk image. Make sure to *not* select the txt file.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectImageFile.PNG]]
 1. The disk image contents will display in the Evidence Tree display on the left of the window.
 1. In the Evidence Tree section of the screen locate the [root] folder, this should be at or very close to the top of the file tree.
 1. Click on the [root] folder and the full file list should appear in the File List panel. 
  * Files that appear with a red X symbol are deleted files, these should *not* be extracted
 
-  
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/DeletedFiles.PNG]]
  * Files that are listed as File Slack under Type also do not need to be extracted.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/DoNotSelectFileSlack.PNG]]
 1. Select the files in the File List that need to be extracted. You can hold the Ctrl key to select more than one file. Do not select any files that have a red X symbol or any files that are listed as FileSlack
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/WhatToSelect.PNG]]
 1. Right click on the selected files and click on select "Export Files." When prompted for a location to save the files to, select the new "Extracted Files" folder you made on the desktop.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ExportFiles.PNG]]
 1. When the transfer has finished, click on the Remove Evidence button at the top of the screen.
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/RemoveEvidenceItem.png]]
 1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using=
 1. If you will not be retaining the original disk image, it may now be deleted.
 1. Move the folder with the extracted files and the txt file that was generated into the =data/unprocessed= folder for the item
@@ -90,5 +94,5 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
   *only follow these instructions if told to do so by the Digital Accessions Specialist*
 1. Once the evidence item has been selected, it will be listed under the Evidence Tree section of the screen. Right click on the directory that corresponds to the media reader or player you are using and select "Export Directory Listing."
 
-  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ExportDirectoryListings.PNG]]
 1. In the pop-up window navigate to the =Admin/Documentation= folder of the collection folder in =digital_archives= and save the file inventory
