@@ -88,7 +88,7 @@ The first time you use TreeSize there are several settings that need to be chang
    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-duplicates-found-Redacted.PNG]]
 
 *** Save scan results
-The results of the scan should be saved even if no duplicate files were found.
+ If duplicate files were found, you will need to save a copy of the report.
  1. Click on the Export button in the top left corner of the window.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-export.PNG]]
