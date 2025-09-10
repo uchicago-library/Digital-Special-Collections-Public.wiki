@@ -2,7 +2,7 @@
 Exact Audio Copy is used to create Wav files for tracks of Audio CDs
 
 ** How to identify an audio CD
-When you view the contents of the disk in File Explorer, the tracks should like CDA Audio file as the file type
+When you view the contents of the disk in File Explorer, the tracks wil list CDA Audio file as the file type
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/801453abcb1d25d700c86c91e4f4e482577ce630/Wiki-Images/Software/Exact%20Audio%20Copy/CDAFiles.PNG]]
 
