@@ -49,9 +49,18 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Update stub record in ArchivesSpace
 1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress. Update the location of any physical media as the DAS cubicle.
-2. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.). 
-3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the back of the case or envelope that holds the item. For items such as 3.5” floppy disks or Zip disks, write the uuid on the plastic portion of the back side of the disk. Item stub records should be created in ArchivesSpace that include this identifier and a transcription of any label or insert information. Complete these steps even if an item, such as a Jaz disk or 5.25” floppy disk, cannot be processed at this time.
-  * *If the accession contains commercially produced items, ask the DAS before assigning a unique identifier or transferring files.* 
+2. In ArchiveSpace create stub records for each of the categories below 
+  1. A collection record
+  2. A Born-Digital series record
+  3. Sub-series records for each type of digital media in the accession (floppy disks, optical disks, email, etc.)
+
+  * *If the accession contains commercially produced items, ask the DAS before proceeding with assigning a unique identifier or transferring files.* 
+ 
+3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the back of the case or envelope that holds the item and should not obscure any text printed on the case. For items such as 3.5” floppy disks or Zip disks, write the uuid on the plastic portion of the back side of the disk.
+  * If there is more than one item in the same case, such as a CD case with two disks, put the second disk in a clear plastic archival case and number it with a uuid that follows the first disk in the case. If the first disk in the case has a uuid that ends in 001, the other disk in the case should have a uuid that ends in 002. 
+4. Create an item stub record for the item in ArchivesSpace under the correct sub-series. This should include the uuid you wrote on the case and a transcription of any label or insert information. Do this even if an item, such as a Jaz disk or 5.25” floppy disk, cannot be processed at this time. 
+  * If multiple items were housed in the same case, make sure the transcription of any label or insert information is included in the item records for each item housed together and that include in the Processing Note for the item which items were originally housed together. E.g. "Items 2025-999-001 and 2025-999-002 were originally housed in the same case."
+
 4. If files in the accession are younger than 30 days old, the materials will need to be quarantined to ensure that virus-scanning software is up to date. If items need to be quarantined, put them in a box in the DAS drop-off shelves in N 42:4 and update the ArchivesSpace accession record with the storage location and date that files can be accessioned. 
 
 ** Prepare a landing spot for the files in a secure server space
@@ -77,14 +86,17 @@ Right click or control click to open a larger view of this image in a new tab
     + Is an optical disk with interactive features (such as an interactive menu) 
     + Was used during the process of creation (not just used to transfer files to the archives) 
     + Is unable to have contents copied with logical transfer  
-    You will need to create a *disk image* using
-    + [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy][Exact Audio Copy]] for Audio CDs  
+    You will need to create a *disk image* using  
     + [[https://github.com/uchicago-library/Digital-Special-Collection-Public/wiki/Brasero][Brasero]] for Optical Disks with interactive elements 
     + Or [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] for all other media items. If FTK Imager is unsuccessful, [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Guymager][Guymager]] (part of BitCurator) should be attempted. 
         + In some cases Guymager and FTK may not work with Zip or Jaz drives. If this happens use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Iso-Buster][Iso Buster]] instead. 
 13. If the item is a video DVD with interactive features, you will also need to create an MP4 copy using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Handbrake][Handbrake]] 
 14. If the files /do not/ have specialized software dependencies and the whole disk image does not need to be retained, files should be extracted using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image should be deleted. Any reports generated during this process should be saved in the Logs folder. 
 15. If the files /do/ have specialized software dependencies and the whole disk image does need to be retained, files should be extracted using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image should be saved for inclusion in the AIP. Any reports generated during this process should be saved in the Logs folder. 
+
+*** Audio CDS (CDA)
+1. If the item you are accessioning is an *Audio CD*, you will use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy][Exact Audio Copy]] to transfer the files.
+17. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check and compare the results to the previous check to ensure files were copied correctly. Save the HashMyFiles report to the Fixity checks folder. 
 
 *** Transfer Method 2 - Logical Copy
 16. If files instead meet the following criteria for *logical copy*, use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]] to create a logical copy and save the files to the Unprocessed folder in Staging: 
