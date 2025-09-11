@@ -38,7 +38,7 @@ You will need:
 1. Plug the USB A side of the USB A to USB C cable into one of the [[https://commons.wikimedia.org/wiki/File:SS_power_USB_port.jpg][SS (Super Speed USB) ports]] on the computer (these are the blue USB A ports).
 1. Plug the other end of the cable into the USB 3.1 port on the Host side of the WriteBlocker. The status light on the top of the write blocker may turn red or may remain yellow.
  
- | [[https://github.com/uchicago-library/Digital-Special-Collections/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Hardware/USB-Writeblocker/both-cords-attached.png]] |
+ | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Hardware/USB-Writeblocker/both-cords-attached.png]] |
 
 ** Validating the WriteBlocker and connecting devices 
 1. Press the red validate button on the Host side of the WriteBlocker. This is the small button in between the two cables you have plugged in. The status light may briefly turn yellow, but should then turn green and stay green. It may take several seconds for the status light to change. Once the status light is green, the WriteBlocker is active and devices can be connected.
