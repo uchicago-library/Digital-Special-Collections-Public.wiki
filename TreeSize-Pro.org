@@ -58,6 +58,8 @@ The first time you use TreeSize there are several settings that need to be chang
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-ExportCSV.png]]
 
+1. For the filename enter the uuid followed by -TreeSize-FileDirectory. e.g. 2025-999-001-TreeSize-FileDirectory.
+
 ** Identify duplicate files
 *** Start a duplicate scan
 1. Navigate to the Tools tab at the top of the TreeSize window and click on "Open TreeSize File Search".
@@ -92,6 +94,7 @@ The first time you use TreeSize there are several settings that need to be chang
  1. Click on the Export button in the top left corner of the window.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-export.PNG]]
+ 1. Title the file with the uuid followed by -TreeSize-DuplicateFileScanResults. e.g. 2025-999-001-TreeSize-DuplicateFileScanResults.
  1. Select "Plain text" and save the duplicate file report to the =Admin/Documentation= folder for the collection in =digital_archives/_STAGING=.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-search-export-plain-text.PNG]]
