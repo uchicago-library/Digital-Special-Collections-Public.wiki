@@ -97,7 +97,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 *** Audio CDS (CDA)
 1. If the item you are accessioning is an *Audio CD*, you will use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy][Exact Audio Copy]] to transfer the files.
-17. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check and compare the results to the previous check to ensure files were copied correctly. Save the HashMyFiles report to the Fixity checks folder. 
+17. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check. Save the HashMyFiles report to the Fixity checks folder. 
 
 *** Transfer Method 2 - Logical Copy
 16. If files instead meet the following criteria for *logical copy*, use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]] to create a logical copy and save the files to the Unprocessed folder in Staging: 
