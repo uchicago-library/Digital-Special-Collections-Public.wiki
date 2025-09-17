@@ -58,7 +58,7 @@ Right click or control click to open a larger view of this image in a new tab
  
 3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the back of the case or envelope that holds the item and should not obscure any text printed on the case. For items such as 3.5” floppy disks or Zip disks, write the uuid on the plastic portion of the back side of the disk.
   * If there is more than one item in the same case, such as a CD case with two disks, write the uuid of both disks on the back of the case and make sure the numbers are sequential. If the first disk in the case has a uuid that ends in 001, the other disk in the case should have a uuid that ends in 002. 
-4. Create an item stub record for the item in ArchivesSpace under the correct sub-series. This should include the uuid you wrote on the case and a transcription of any label or insert information. Do this even if an item, such as a Jaz disk or 5.25” floppy disk, cannot be processed at this time. 
+4. Create an item stub record for the item in ArchivesSpace under the correct sub-series. This should include the uuid you wrote on the case, a transcription of any label or insert information, and the folder the item was removed from. Do this even if an item, such as a Jaz disk or 5.25” floppy disk, cannot be processed at this time. 
   * If multiple items were housed in the same case, each item should have its own item record. Make sure the transcription of any label or insert information is included in the item records for each item housed together and that include in the Processing Note for the item that this is part of a set, e.g. "Disk 1/6" for the first disk in the case and "Disk 2/6" for the next disk in the case.
 
 4. If files in the accession are younger than 30 days old, the materials will need to be quarantined to ensure that virus-scanning software is up to date. If items need to be quarantined, put them in a box in the DAS drop-off shelves in N 42:4 and update the ArchivesSpace accession record with the storage location and date that files can be accessioned. 
@@ -78,7 +78,7 @@ Right click or control click to open a larger view of this image in a new tab
 8. Ensure that the virus-scanning software is up to date, then unplug the ethernet cable for the DAS workstation computer. 
 9. Identify the appropriate media reader and write blocker for the media item you want to begin working with. Ensure that the reader and write blocker have been attached correctly.  
 10. Locate the drive and file contents of the media item in file explorer and run a virus scan on the contents. 
-11. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder. 
+11. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.  
 
 *** Transfer Method 1 - Disk Imaging
 12. If the item you are accessioning  
@@ -114,7 +114,8 @@ Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 
 18. The files in the Unprocessed folder should stay as an untouched "raw" copy of the files should we ever need to recover files or reprocess in the future. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]], make a copy of the contents of the Unprocessed folder and put it in the Working folder. This will be the working copy.
-19. Generate a file inventory for the media item using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder. 
+19. Generate a file inventory for the media item using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. Save the inventory in the Documentation folder, record the total size and number of folders in the extent field of the Item record, and update the Date field for the Item record.
+  * Audio CDs should have the date listed as undated and a processing information note about dates added. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] or ask the Digital Accessions Specialist for further instructions.
 20. Scan for duplicate files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]]. 
 21. If a disk image was created, also scan for hidden and trashed files that may have been accidentally picked up when the disk image was created. 
 22. If any exact duplicates, hidden, or trashed files are found, they should be deleted. Record deletions in the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] item record. Save any reports generated by TreeSize Pro in the Log files folder. 
