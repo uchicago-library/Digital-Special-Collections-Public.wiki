@@ -9,7 +9,8 @@
 
 ** Separate and physically prepare items for transfer
 1. Before materials are brought to a designated drop-off area for the Digital Accessions Specialist, they are prepped by the Accessions Assistants or another member of Archives staff. Detailed steps for separating, preparing, and transferring digital media to the Digital Accessions Specialist are in Box.
-2. Items such as videotapes, audiocassette tapes, reel-to-reel tapes, vinyl albums, and films should stay with the physical collection. If these are mistakenly put in a drop-off area, they should be returned to the Archives and Manuscripts Accessions Supervisor. 
+2. Items such as videotapes, audiocassette tapes, reel-to-reel tapes, vinyl albums, and films should stay with the physical collection. If these are mistakenly put in a drop-off area, they should be returned to the Archives and Manuscripts Accessions Supervisor.
+3. Commercially produced media including commercially produced CDs, DVDs, and floppy disks should not be transferred to Digital Accessioning. If commercial materials with artifactual value have been mistakenly transferred to Digital Accessioning, they should be returned to the Accessions Supervisor for reintegration with the physical collection.   
 
 ** Log receipt of items
 3. Add an entry to the SCRC accession log in order to claim or note an accession number for the accession. Entries for the digital media or born-digital portions of hybrid accessions should be recorded in the row immediately below the entry for the analog portion of accession. The following fields should be used in the accession log:
@@ -34,11 +35,17 @@
     + Provenance information that is known at the time materials are received. For hybrid collections, this includes the date materials were separated from the analog materials. 
 
 ** Weed items that are out of scope
-5. Working with the University Archivist and the Head of Digital Special Collections, appraise out any items that are determined to be out of scope. A list of removed items and an explanation for why they were removed should be recorded and added to the collection file in the SCRC's digital Collection Files. The following types of content are out of scope:
-    + Commercial products clearly outside the scope of the collection
+5. Working with the University Archivist and the Head of Digital Special Collections, appraise out any items that are determined to be out of scope.  The following types of content are out of scope:
+    + Commercial products that do not contain artifactual value
     + Obvious duplicates within the collection
     + Media the donor has identified as a duplicate or accidental inclusion
-    + Software installation disks for common software (not highly-specialized, discipline-specific software needed to render or emulate files in the future). Add these to our in-house "library" in the DAS cubicle to be used for future access purposes like emulation. 
+    + Software installation disks for common software (not highly-specialized, discipline-specific software needed to render or emulate files in the future). Add these to our in-house "library" in the DAS cubicle to be used for future access purposes like emulation.
+
+If materials are out of scope and should be deaccessioned
+1. A list of removed items and an explanation for why they were removed should be recorded and added to the collection file in the SCRC's digital Collection Files.
+1. A list of removed items and an explanation for why they were removed should be recorded in the Disposition field in the Accession record in ArchivesSpace
+1. The separation sheet in the physical collection should be removed or updated.
+ 
  
 * II. Transfer
 [[https://github.com/uchicago-library/Digital-Special-Collections-Public/raw/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Digital-Media/DigitalMedia-Visualization-Transfer-Section-Part1.png]]
@@ -181,7 +188,8 @@ Right click or control click to open a larger view of this image in a new tab
 [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4-DecisionTree.png]]
 1. Revisit the donor agreement to determine if any digital media items need to be returned to the donor. If so, return the media items. 
 1. Digital media items may be kept if they meet the following criteria: 
-   + The item has artefactual value 
+   + The item has artefactual value
+     + non-commercial items with artefactual value should be returned to the Accessions Supervisor for integration into the physical collection after processing is completed. 
    + The item is a Jaz disk, 5.25" floppy disk, or another format that cannot currently be read in-house
    + File transfer was unsuccessful 
    + The file contents require specialized software or research data 
