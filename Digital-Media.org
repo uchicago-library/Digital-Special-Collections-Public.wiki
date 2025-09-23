@@ -35,7 +35,7 @@
     + Provenance information that is known at the time materials are received. For hybrid collections, this includes the date materials were separated from the analog materials. 
 
 ** Weed items that are out of scope
-5. Working with the University Archivist and the Head of Digital Special Collections, appraise out any items that are determined to be out of scope.  The following types of content are out of scope:
+5. Working with the University Archivist and the Head of Digital Special Collections, appraise out any items that are determined to be out of scope. The following types of content are out of scope:
     + Commercial products
       + these should be returned to the Accessions Supervisor if they have artefactual value and weeded according to the instructions below if they do not have artefactual value.
     + Obvious duplicates within the collection
