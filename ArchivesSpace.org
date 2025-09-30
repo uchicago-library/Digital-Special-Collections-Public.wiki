@@ -109,6 +109,17 @@ Because default values are used to prepopulate some fields in records collection
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Software/ArchivesSpace/ASpace-Save-Archival-Object.PNG]]
 
+*** Adding Languages
+1. Click on the Add language button next to the Language field
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bf5047e67547c7bdf67378c131085e70724d8b37/Wiki-Images/Software/ArchivesSpace/add-first-language.png]]
+1. As you type the language, the field should autofill.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bf5047e67547c7bdf67378c131085e70724d8b37/Wiki-Images/Software/ArchivesSpace/Add-language.png]]
+1. To add additional languages, click on the Add Language button underneath the first entry
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bf5047e67547c7bdf67378c131085e70724d8b37/Wiki-Images/Software/ArchivesSpace/Add-additional-langauge.png]]
+
 ** Digital Object Records
 
 *** Creating Digital Object Records
