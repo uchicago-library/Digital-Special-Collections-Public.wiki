@@ -7,6 +7,7 @@
  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#item-records][Item Records]]
  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#digital-object-records][Digital Object Records]]
  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#media-locations][Adding Locations]]
+ * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#special-characters][Special Characters]]
 
 
 ** Accession Records
@@ -214,6 +215,14 @@ If you did not add a location to a container at the time you created the contain
 1. The record for the Container will open. Click on the blue Edit button in the top left corner.
 1. Follow the instructions for linking a location in the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace#adding-locations][New Box location instructions]]. 
 
+** Special Characters
+Some symbols and special characters cannot be typed as normal in note fields and require the use of entity names or entity numbers to display correctly. 
+You will know if a character or symbol needs to be replaced with an entity if it appears in red on the screen.
 
+When a valid entity has been entered the text will turn blue.
+
+Below are some commonly used symbols and special characters and their corresponding entities.
+| Character | Entity |
+| & | &amp; |
 
 *** Searching in ArchivesSpace
