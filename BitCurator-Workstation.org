@@ -1,0 +1,31 @@
+The BitCurator Workstation is in the DAS cubicle and contains additional software not available on the Windows workstation. 
+
+** Logging in
+Log in to the BitCurator account using the log-in credentials provided by the DAS. The username and password you use for the Windows workstation will not work on this machine.
+
+** Connecting to digital_archives
+You will need to set-up access to digital_archives each time you log in.
+
+1. Click on the Files icon on the left side of the screen
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/44b994252e9890365976835f56e81d48effe586a/Wiki-Images/Hardware/BitCurator-Machine/Select-Files.png]]
+
+1. Click on Other Locations on the left side of the files pop-up window
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/44b994252e9890365976835f56e81d48effe586a/Wiki-Images/Hardware/BitCurator-Machine/Other-Locations.png]]
+
+1. Enter the samba address in the text field next to the Connect to Server field and click on Connect. Ask the Digital Accessions Specialist for this address.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/44b994252e9890365976835f56e81d48effe586a/Wiki-Images/Hardware/BitCurator-Machine/Enter-Address.png]]
+
+1. If the address was entered correctly, a set of files should populate in the window. If you receive an error message ask the DAS for further instructions.
+
+1. Double click on the digital archives folder.
+
+1. Another pop-up window will appear asking for log-in information. Select Registered User and enter in the information provided by the DAS. Make sure "Remember password until you logout" is selected. *DO NOT SELECT Remember Forever* 
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/44b994252e9890365976835f56e81d48effe586a/Wiki-Images/Hardware/BitCurator-Machine/Enter-Credentials.png]]
+
+1. Click on Connect
+
+1. The contents of digital archives should populate. They may appear in a different order than they appear on the Windows workstation. 
