@@ -4,7 +4,7 @@ The BitCurator Workstation is in the DAS cubicle and contains additional softwar
 Log in to the BitCurator account using the log-in credentials provided by the DAS. The username and password you use for the Windows workstation will not work on this machine.
 
 ** Connecting to digital_archives
-You will need to set-up access to digital_archives each time you log in.
+You will need to set-up access to digital archives each time you log in.
 
 1. Click on the Files icon on the left side of the screen
 
