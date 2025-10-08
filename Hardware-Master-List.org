@@ -27,3 +27,5 @@
 | Wbacon tray loading BluRay player (2) | Optical disk drive | Any optical disks | Windows only | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Blu%E2%80%90Ray-Player][Instructions]]|
 
 | Jaz Disk Drive | Jaz Disk drive | Jaz disks |  | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Jaz-Disk-Drive][Instructions]] |
+
+| BitCurator Workstation | Computer | When specialized software is needed | | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/BitCurator-Workstation][Instructions]]|
