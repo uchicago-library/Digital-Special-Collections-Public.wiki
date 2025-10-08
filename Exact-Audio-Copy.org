@@ -68,7 +68,8 @@ You will need to connect your optical disk drive to the computer (with a write b
 1. Use Teracopy to move the two txt files from the folder on the desktop to the Log Folder in Admin for the collection. Then move the folder containing the audio files and CUE file into the Unprocessed folder.
 
 ** Troubleshooting
-* [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#extraction-finished-but-errors-occurred-during-extraction][Extraction finished, but errors occurred during extraction]]
+
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#extraction-finished-but-errors-occurred-during-extraction][Extraction finished, but errors occurred during extraction]]
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#the-estimated-time-remaining-for-extraction-is-very-very-long][The estimated time remaining for extraction is very, very long]]
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#i-tried-burst-mode-but-it-failed--took-too-long--something-went-wrongl][I tried burst mode but something went wrong]]
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#there-are-more-tracks-on-the-disk-than-expected][There are more tracks on the disk than expected]]
