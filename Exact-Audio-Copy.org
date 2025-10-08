@@ -68,6 +68,12 @@ You will need to connect your optical disk drive to the computer (with a write b
 1. Use Teracopy to move the two txt files from the folder on the desktop to the Log Folder in Admin for the collection. Then move the folder containing the audio files and CUE file into the Unprocessed folder.
 
 ** Troubleshooting
+* [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#extraction-finished-but-errors-occurred-during-extraction][Extraction finished, but errors occurred during extraction]]
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#the-estimated-time-remaining-for-extraction-is-very-very-long][The estimated time remaining for extraction is very, very long]]
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#i-tried-burst-mode-but-it-failed--took-too-long--something-went-wrongl][I tried burst mode but something went wrong]]
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#there-are-more-tracks-on-the-disk-than-expected][There are more tracks on the disk than expected]]
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#one-or-more-tracks-are-silent][One or more track is silent]]
+
 *** Extraction finished, but errors occurred during extraction
   1. Save a copy of the log file and CUE file as normal.
   1. In the Log file there will be a list of suspicious positions and timestamps underneath the tracks that had errors.
@@ -88,3 +94,31 @@ You will need to connect your optical disk drive to the computer (with a write b
   1. *Before you close EAC change the extraction mode back to secure.*
    
     [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d14b934986732455d9d2de7578c9aab1b577f669/Wiki-Images/Software/Exact%20Audio%20Copy/Secure-mode-selection.png]]
+
+*** I tried burst mode, but it failed / took too long / something went wrong
+  If this is the first time you have tried to extract with burst mode:
+    1. Cancel the EAC transfer
+    1. Safely eject the disk
+    1. Unplug the disk drive from the write blocker and allow the drive to cool down
+    1. Re-attempt extraction with burst mode
+  If you have tried burst mode twice and still had issues, notify the Digital Accessions Specialist. The contents of the disk may not be able to be extracted.
+  
+
+*** There are more tracks on the disk than expected
+  In some cases you may find that there are more tracks on a disk than are listed in the track listing or insert.
+  1. Listen to a short portion of each of the tracks on the disk, it is possible that you will be able to identify the extra track because it is silent.
+  1. If you are able to identify which track is the extra track, leave the default title for that track and notify the DAS with your findings. Then,
+    1. Proceed with extraction as usual.
+    1. If the track was blank, add a note in the processing note in the ArchivesSpace item record that mentions which track did not contain audio. 
+  1. If you are unable to identify which track is the extra track, ask the DAS for further instructions.
+
+*** One or more tracks are silent
+  If you listen to the extracted audio after EAC has finished and find that one or more tracks do not contain any audio:
+  1. Listen to the track(s) on the disk
+  If the track on the disk is also silent:
+     1. Proceed with accessioning as usual
+     1. Add a note in the processing note section of the ArchivesSpace Item record listing which track is silent ("Track 1 on this CD does not contain audio")
+  If the track on the disk contains audio and only the extracted track is silent
+     1. Attempt extraction again and review the results
+     1. If only secure mode has been attempted, attempt the extraction with burst mode
+     1. If you are still unable to extract audio for that track, notify the DAS.
