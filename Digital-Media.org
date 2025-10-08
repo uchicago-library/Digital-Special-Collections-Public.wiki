@@ -155,7 +155,7 @@ Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
 1. When you are ready to begin processing, find the transfer in the backlog tab of [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] and continue with the workflow. 
 1. Start a Digital Object record in the appraisal tab of Archivematica. This should include the title, identifier, and conditions governing access if known. At this point in the workflow the title and identifier should both be the assigned unique identifier. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] for further instructions.
- * If ArchivesSpace functionality is not available in Archivematica, instead create the record directly in ArchivesSpace at this time.
+ * *If ArchivesSpace functionality is not available in Archivematica, instead create the record directly in ArchivesSpace at this time.*
 1. Use the Preview file and Examine contents features of the Appraisal tab to survey file contents for possible restricted administrative content such as financial materials, personnel records, or student files. Follow the department’s Restrictions Decision Tree to know what type of content to restrict.
   * If files are found that need to be restricted:
    1. make a folder with the item's uuid in the appropriate sub-folder of =Working/Restricted= based on the restriction period and move restricted files into that folder. 
