@@ -4,10 +4,20 @@ Brasero is used to disk image optical disks that have interactive elements.
 ** Configurations
 Consult with the DAS to determine what write blocker to use when connecting the disk drive to the BitCurator machine.
 
-When you insert the disk, do not click on the disk symbol in the left-hand bar and do not mount the disk.
+When you insert the disk, *do not click on the disk symbol in the left-hand bar and do not mount the disk.*
 
 
 ** Instructions
+Before starting the application, create a folder on the desktop to temporarily store the files you will create
+
+1. Right click on the desktop and select New folder
+  
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/655056160ad94173021edd55acbb9a64b8afe916/Wiki-Images/Software/Brasero/New-folder.png]]
+
+1. Name the folder with the uuid of the item you will be imaging.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/655056160ad94173021edd55acbb9a64b8afe916/Wiki-Images/Software/Brasero/Folder-title.png]]
+
 1. Click on Applications in the top left corner of the screen, hover over Imaging and Recovery, and select Brasero 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/ApplicationSelection.png]]
@@ -18,7 +28,7 @@ When you insert the disk, do not click on the disk symbol in the left-hand bar a
 1. Under "select a disc to write" choose Image File 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/CreateImage.png]]
-1. Click on the properties button and navigate to the folder in =Unprocessed= for the item you are imaging. Once in the correct folder, enter the media's unique identifier and append it with .iso in the top bar next to Name (e.g. 2016-259-001.iso) 
+1. Click on the properties button and navigate to the folder you created on the desktop. Once in the correct folder, enter the media's unique identifier and append it with .iso in the top bar next to Name (e.g. 2016-259-001.iso) 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/NameFile.png]]
 1. If prompted, make sure iso9068 is selected as file type. 
@@ -33,3 +43,5 @@ When you insert the disk, do not click on the disk symbol in the left-hand bar a
 1. Right click on the disk icon in the left-hand bar and select "Eject" 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/Brasero/EjectDisk.png]]
+
+1. Move the files in the desktop folder you created into the appropriate folder in Unprocessed.
