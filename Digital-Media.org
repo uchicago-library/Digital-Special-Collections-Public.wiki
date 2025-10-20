@@ -95,7 +95,7 @@ Right click or control click to open a larger view of this image in a new tab
     + Was used during the process of creation (not just used to transfer files to the archives) 
     + Is unable to have contents copied with logical transfer  
     You will need to create a *disk image* using  
-    + [[https://github.com/uchicago-library/Digital-Special-Collection-Public/wiki/Brasero][Brasero]] for Optical Disks with interactive elements 
+    + [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Brasero][Brasero]] for Optical Disks with interactive elements 
     + Or [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] for all other media items. If FTK Imager is unsuccessful, [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Guymager][Guymager]] (part of BitCurator) should be attempted. 
         + In some cases Guymager and FTK may not work with Zip or Jaz drives. If this happens use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Iso-Buster][Iso Buster]] instead. 
 13. If the item is a video DVD with interactive features, you will also need to create an MP4 copy using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Handbrake][Handbrake]] 
