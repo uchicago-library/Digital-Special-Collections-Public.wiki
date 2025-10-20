@@ -50,3 +50,5 @@ When you view the contents of the disk in File Explorer you should see an AUDIO_
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/e1bd74c629afe38cfda9a4a03aaa9ca7318ac50b/Wiki-Images/Software/Handbrake/Queue-Finished.PNG]]
  1. You can then close Handbrake 
  1. *Remember to safely eject the disk from the drive*
+ 1. Open up and review the first few seconds of the file to ensure that both video and audio were copied.
+ 1. Record the runtime in the Scope and Contents note for the item in ASpace
