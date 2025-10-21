@@ -6,7 +6,7 @@ When you view the contents of the disk in File Explorer you should see an AUDIO_
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/e1bd74c629afe38cfda9a4a03aaa9ca7318ac50b/Wiki-Images/Software/Handbrake/Identifying%20Video%20CDs.PNG]]
 
 ** Configurations
-  *These settings must reset each time you open HandBrake*
+  *These settings must be reset each time you open HandBrake*
 
  1. Under Open Source select the drive that corresponds to the bluray player.
 
