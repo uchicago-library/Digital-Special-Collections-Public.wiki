@@ -18,7 +18,7 @@ When you view the contents of the disk in File Explorer you should see an AUDIO_
  1. Go to Tools > Preferences and select the Output files menu
 
    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/Handbrake/Tools-Preferences.PNG]]
- 1. Click on the check box to enable Automatically name output files. Leave the default path box as it is.
+ 1. Click on the check box to enable Automatically name output files. Click on the browse button next to Default Path and navigate to the folder in Unprocessed that corresponds to the disk.
 
    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/e1bd74c629afe38cfda9a4a03aaa9ca7318ac50b/Wiki-Images/Software/Handbrake/Browse%20Save%20Location.PNG]]
  1. Under File Format enter source-title
@@ -34,7 +34,7 @@ When you view the contents of the disk in File Explorer you should see an AUDIO_
  1. Click on the back button underneath Preferences to return to the main screen.
 ** Instructions
  
- 1. Click on browse at the bottom of the screen and navigate to the correct folder in Unprocessed.
+ 1. Click on browse at the bottom of the screen and navigate to the correct folder in Unprocessed if it has not automatically populated.
 
    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/e1bd74c629afe38cfda9a4a03aaa9ca7318ac50b/Wiki-Images/Software/Handbrake/Browse-save-location.PNG]]
 
