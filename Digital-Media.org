@@ -144,6 +144,7 @@ Right click or control click to open a larger view of this image in a new tab
 * II. Accessioning and Processing
 
 ** Arrangement, description, and restrictions review
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE 
@@ -159,6 +160,10 @@ Right click or control click to open a larger view of this image in a new tab
 1. Update the digital object record to reflect any changes made to the corresponding item record.  
 
 ** Save preservation copy (AIP)
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part2.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE 
 1. Rename the top-level folder for the item in the Working folder from the uuid to the title that is assigned to the item in ArchivesSpace.
 1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]], make a copy of the contents of the Working folder and put it in the Preservation folder. This will be the AIP.
 1. If this is the final item for the accession, use Teracopy to make a copy of the Restricted folder and move in into the Preservation folder.
@@ -170,6 +175,10 @@ Right click or control click to open a larger view of this image in a new tab
  
 
 ** Finalize description
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part3.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE 
 1. Complete a copyright assessment, making sure to review the donor files and collections records for the accession.
 1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
     + Date information
@@ -182,7 +191,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record. 
 
 ** Permanently store or discard digital media
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4-DecisionTree.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part4.png]]
 1. Revisit the donor agreement to determine if any digital media items need to be returned to the donor. If so, return the media items. 
 1. Digital media items may be kept if they meet the following criteria: 
    + The item has artefactual value
