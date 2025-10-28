@@ -212,4 +212,3 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Clean up working copies of files
 1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted. 
-1. Once absolutely certain that all work with this accession has been finished, the SIP can be removed from the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica]] dashboard. 
