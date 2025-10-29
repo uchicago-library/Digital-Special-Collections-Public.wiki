@@ -124,7 +124,31 @@ Because default values are used to prepopulate some fields in records collection
 ** Digital Object Records
 
 *** Creating Digital Object Records
-Digital Object records are created in Archivematica and appear in ArchivesSpace once the AIP storage step of the Archivematica transfer is completed. The steps for this process can be found on the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica-Instructions#creating-digital-object-records][Archivematica instructions page]].
+1. Open the item record you want to create a Digital Object record for.
+1. Scroll down to the Instances section and click on the "Add Digital Object" button.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Add-Digital-Object-Record.png]]
+1. Click on the down arrow next to the right of the search bar that appears and select "Create"
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Create-New.png]]
+1. A pop-up window will appear. You will need to add at minimum a title and an identifier. Make both of these the uuid for the item or transfer.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Basic-information.png]]
+1. Click on the blue Create and Link button.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Create-and-link.png]]
+
+*** Editing Digital Object Records
+1. Open up the corresponding Item record.
+1. Scroll down to the Instances section and click on the drop-down arrow next to the Digital Object listing.
+
+   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Open-Dig-Obj-Record.png]]
+1. Click on the blue button with the Digital Object title and select View.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-View-Record.png]]
+1. This will open up the full record and you can edit it as you would any other record in ArchivesSpace.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/bca595979bc1c3bfb5046e378ce0831a6493c009/Wiki-Images/Software/ArchivesSpace/DigObj-Edit-Record.png]]
 
 *** Adding DIP filepaths
 1. Open the Digital Object record you want to edit in ArchivesSpace
