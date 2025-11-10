@@ -141,7 +141,7 @@ Right click or control click to open a larger view of this image in a new tab
 ** Update location information
 29. Return physical items to their storage location in North and update their location in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. 
 
-* II. Accessioning and Processing
+* III. Accessioning and Processing
 
 ** Arrangement, description, and restrictions review
 [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part1.png]]
