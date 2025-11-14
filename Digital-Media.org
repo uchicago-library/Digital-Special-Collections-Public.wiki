@@ -44,7 +44,7 @@
 
 If materials are out of scope and should be deaccessioned
 1. A list of removed items and an explanation for why they were removed should be recorded and added to the collection file in the SCRC's digital Collection Files.
-1. A list of removed items and an explanation for why they were removed should be recorded in the Disposition field in the Accession record in ArchivesSpace
+1. A list of removed items and an explanation for why they were removed should be recorded in the Deaccession field in the Accession record in ArchivesSpace. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] for more information on how to fill out this field.
 1. The separation sheet in the physical collection should be removed or updated.
  
  
