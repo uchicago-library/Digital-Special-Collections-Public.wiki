@@ -59,6 +59,7 @@ The first time you use TreeSize there are several settings that need to be chang
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-ExportCSV.png]]
 
 1. For the filename enter the uuid followed by -TreeSize-FileDirectory. e.g. 2025-999-001-TreeSize-FileDirectory.
+  * If you are creating the file directory for the Access copy name the file the uuid followed by -TreeSize-DIP-FileDirectory
 
 ** Identify duplicate files
 *** Start a duplicate scan
