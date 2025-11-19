@@ -169,8 +169,8 @@ Right click or control click to open a larger view of this image in a new tab
 1. If this is the final item for the accession, use Teracopy to make a copy of the Restricted folder and move in into the Preservation folder.
 
 ** Save access copy (DIP)
-1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]], make a copy of the Access folder and put it in the Preservation folder. Do not copy the Restricted folder. This will be the DIP.
-1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro] create file inventory for the Access copy of the files. Save this directory in the Documentation folder.
+1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]], make a copy of the Preservation folder and put it in the Access folder. Do not copy the Restricted folder. This will be the DIP.
+1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]] create file inventory for the Access copy of the files. Save this directory in the Documentation folder.
 1. Add the filepath to the access copy of the files to the digital object record for the item.
  
 
