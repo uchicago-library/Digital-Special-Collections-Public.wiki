@@ -1,8 +1,6 @@
 
 | *Tool* | *Workflow* | *Purpose* | *Priority* | *Instructions* |
 
-| Archivematica | All workflows | File normalization, AIP and DIP creation | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Archivematica][Archivematica Instructions]] | 
-
 | ArchivesSpace | All workflows | Collections management, descriptive metadata | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace Instructions]] |
 
 | Attachment Converter | Email | File normalization of email attachments | Only tool for this task | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Attachment-Converter][Attachment Converter Instructions]]|
