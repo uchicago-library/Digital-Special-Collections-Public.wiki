@@ -25,7 +25,6 @@ Welcome to the Digital Special Collections public wiki! This wiki contains proce
                 <li>Prepare a landing spot for files on a secure Library server</li>
                 <li>Safely copy digital files off of their original storage location and onto Library server</li>
                 <li>Conduct initial appraisal of files</li>
-                <li>Move files into Archivematica or ePADD for further processing</li>
             </ul>
         </td>
         <td valign="top" style="width: 33.333%">
