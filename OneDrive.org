@@ -28,7 +28,7 @@
     + Provenance information that is known at the time materials are received 
 
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/One-Drive/OneDrive-Visualization-Transfer-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/2742fb0b40dd67f047d026f1355ee7cf3f7be202/Wiki-Images/One-Drive/OneDrive-Visualization-Transfer-Section-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
