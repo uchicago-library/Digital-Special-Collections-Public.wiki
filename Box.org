@@ -58,7 +58,7 @@ Right click or control click to open a larger view of this image in a new tab
 6. Within the new EADID folder you just created in Staging, create another folder with the accession number for the items you are transferring. Move the Admin and Data folders into that accession folder.
 
 ** Transfer files from Box
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Box-Workflow/Box-Visualization-Transfer-Section-Part2.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/026926a505e4a5f2ae49d3a8faea54434abed48c/Wiki-Images/Box-Workflow/Transfer-files-from-Box.png]]
 1. Download the zip file from the Data folder in Box and move it to the Unprocessed in the Staging folder.
 1. Unzip the zip file using 7Zip and generate SHA 512 checksums for the files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]]. Record the results in the Fixity checks folder.
 1. Download administrative and provenance documentation from Box and move files into the Documentation folder. 
@@ -139,9 +139,8 @@ Right click or control click to open a larger view of this image in a new tab
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record.  
 
 ** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public-Public/wiki/ArchivesSpace][ArchivesSpace]]
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Box-Workflow/Box-Visualization-Accessioning-Section.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/026926a505e4a5f2ae49d3a8faea54434abed48c/Wiki-Images/Box-Workflow/Update-status-in-ArchivesSpace.png]]
 1. Update the status of the accession from “in-progress” to “completed” in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. Any additional information should be added to the accession record if needed. 
-1. Check to make sure the location information for any physical items being kept is up-to-date.
 
 ** Update SCRC accession log 
 1. Update the entry in the SCRC accession log with the date accessioned, FY accessioned, and any restrictions added. 
