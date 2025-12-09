@@ -149,4 +149,5 @@ Right click or control click to open a larger view of this image in a new tab
 1. Update the entry in the SCRC accession log with the date accessioned, FY accessioned, and any restrictions added. 
 
 ** Clean up working copies of files
+1. Delete the Box folder that was created for the transfer.
 1. After verifying that a server backup has occurred, any remaining working copies of files in the Working folder should be deleted.
