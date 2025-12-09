@@ -95,7 +95,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 * III. Accessioning and Processing
 ** Arrangement, description, and restrictions review
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -112,7 +112,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Update the digital object record to reflect any changes made to the corresponding item record.  
 
 ** Save preservation copy (AIP)
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part2.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE 
@@ -126,6 +126,7 @@ Right click or control click to open a larger view of this image in a new tab
 1. Add the filepath to the access copy of the files to the digital object record for the item.
 
 ** Finalize description
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part3.png]]
 1. Complete a copyright assessment, making sure to review the donor files and collections records for the accession.
 1. Verify that descriptive metadata in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] is complete. Collection and Item level records should be finalized with information learned during the accessioning and processing workflow. Both should contain:
     + Date information
