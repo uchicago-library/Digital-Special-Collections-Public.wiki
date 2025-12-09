@@ -73,7 +73,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 * III. Accessioning and Processing
 ** Arrangement, description, and restrictions review
-
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/d2cc8d35f81ddc287fa4644cb9b122550a43ae5f/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Part1.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
@@ -115,7 +115,7 @@ Right click or control click to open a larger view of this image in a new tab
     + A link to a file inventory or a file path in each Item record. 
 1. Make sure a file path to the DIP in the Access folder is listed in the Digital Object Record.  
 
-** Update status and location in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
+** Update status in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
 [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Accessioning-Processing/Accessioning-Processing-Visualization-Section-Part4.png]]
 1. Update the status of the accession from “in-progress” to “completed” in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. Any additional information should be added to the accession record if needed. 
 
