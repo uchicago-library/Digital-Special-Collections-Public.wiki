@@ -33,7 +33,6 @@ Welcome to the Digital Special Collections public wiki! This wiki contains proce
 <p>Steps to:</p>
             <ul>
                 <li>Arrange, describe, and review files for restrictions</li>
-                <li>Migrate files to preservation formats</li>
                 <li>Create and store an AIP (preservation copy) and a DIP (access copy) </li>
             </ul>
         </td>
