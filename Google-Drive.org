@@ -54,7 +54,7 @@
 If the rclone transfer was unsuccessful or if there is additional metadata that rclone was unable to transfer, ask the donor to transfer files with [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Google-Takeout][Google Takeout]]
 
 ** Conduct initial appraisal of files
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Google-Drive/Google-Drive-Visualization-Transfer-Section-Part3.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0d228bf0a6c3d275ef3bfde508eaeb058a40d199/Wiki-Images/Drives/Drives-Visualization-Transfer-Part3.png]]
 #+BEGIN_QUOTE
 Right click or control click to open a larger view of this image in a new tab
 #+END_QUOTE
