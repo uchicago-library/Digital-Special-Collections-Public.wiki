@@ -25,7 +25,7 @@
     + Conditions governing rights and access (Consult the SCRC digital collection records and the paper files in the filing cabinets in compact for relevant restrictions)
     + Provenance information that is known at the time materials are received
 * II. Transfer
-[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/cf8cac61b5d46c34df170321d0eed338b3d69011/Wiki-Images/Network-SFTP/Network-SFTP-Visualization-Transfer-Section-Part1.png]]
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/59c479035b962db1d597d2612f3c30a17bb93de6/Wiki-Images/Network-SFTP/Network-SFTP-Visualization-Transfer-Section-Part1.png]]
 ** Update records in ArchivesSpace
 1. Mark the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]] accession record as in progress.
 1. Create stub collection, series, and sub-series records in ArchivesSpace. The collection record should contain a born-digital series and sub-series records for all digital media formats (floppy disks, optical disks, email, etc.). 
