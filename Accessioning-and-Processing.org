@@ -1,7 +1,7 @@
 The following instructions are for accessioning and processing digital files after they have been transferred to Digital Special Collections.
 
 | *File Types* | *Workflow Overview* | *Step-by-Step Instructions*  
-| All file types except email | [[https://www.canva.com/design/DAGKxfmlTa0/wR6OF_UqqXsLISZvH0lB6g/view?utm_content=DAGKxfmlTa0&utm_campaign=designshare&utm_medium=link&utm_source=editor][Accessioning and Processing Workflow Visualization]] | Follow steps below. | 
+| All file types except email | [[https://www.canva.com/design/DAG2owpUBi0/xwleTpD95m67f2By6evGaQ/view?utm_content=DAG2owpUBi0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd52ebc1356][Accessioning and Processing Workflow Visualization]] | Follow steps below. | 
 
 | Email |[[https://www.canva.com/design/DAGMoUmQqMM/VrujDYl2nEwlsjHzufIwAA/view?utm_content=DAGMoUmQqMM&utm_campaign=designshare&utm_medium=link&utm_source=editor][Email Workflow Visualization]] |[[https://github.com/uchicago-library/Digital-Special-Collections/wiki/Email#iii-accessioning-and-processing][Email Accessioning and Processing Steps]] |
 
