@@ -1,4 +1,1 @@
-* Overview and Visualization
-* I. Pre-ingest
-* II. Transfer
-* III. Accessioning and Processing
+A workflow for files in iCloud is in development, but not available at this time.
