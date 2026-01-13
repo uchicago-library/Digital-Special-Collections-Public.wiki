@@ -66,7 +66,7 @@ Right click or control click to open a larger view of this image in a new tab
 
 8. Ensure that the virus-scanning software is up to date, then unplug the ethernet cable for the DAS workstation computer. 
 9. Identify the appropriate media reader and write blocker for the drive. Depending on the computer, it may need to be jumpered. Ensure that the reader and write blocker have been attached correctly.
-10. Locate the drive and file contents in file explorer and run a virus scan on the contents. 
+10. Locate the drive and file contents in file explorer and run a virus scan on the contents using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/CrowdStrike][CrowdStrike]]. 
 11. Generate SHA 512 checksums for files using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] and record the results in the Fixity checks folder.
 
 *** Transfer Method 1 - Disk Imaging
