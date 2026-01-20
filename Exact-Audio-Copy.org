@@ -53,7 +53,7 @@ You will need to connect your optical disk drive to the computer (with a write b
 1. EAC will start to copy the tracks. A pop-up window will display a progress bar and an estimate for how much time is remaining.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/801453abcb1d25d700c86c91e4f4e482577ce630/Wiki-Images/Software/Exact%20Audio%20Copy/ProgressBar.PNG]]
-1. When the process has completed click on the button to save the status report. Save this to the same folder on the desktop and add "Log" to the end of the file name
+1. When the process has completed click on the "OK" button and then the "Create Log" button to save the status report. Save this to the same folder on the desktop and add "Log" to the end of the file name.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/801453abcb1d25d700c86c91e4f4e482577ce630/Wiki-Images/Software/Exact%20Audio%20Copy/SaveLog.PNG]]
 1. Click on Action > Create CUE Sheet > Multiple WAV Files. Save this file in the same folder. This file will have the metadata you entered and information on track listing and timing. 
