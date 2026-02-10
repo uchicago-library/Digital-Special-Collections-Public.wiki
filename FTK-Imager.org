@@ -88,7 +88,7 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/RemoveEvidenceItem.png]]
 1. Remember to safely eject the media item you are working with before removing it from the drive or player you are using=
 1. If you will not be retaining the original disk image, it may now be deleted.
-1. Move the folder with the extracted files and the txt file that was generated into the =data/unprocessed= folder for the item
+1. Move the folder with the extracted files into the =data/unprocessed= folder for the item and the txt file that was generated into the =admin/documentation= folder.
 
 *** Generating a file inventory
   *only follow these instructions if told to do so by the Digital Accessions Specialist*
