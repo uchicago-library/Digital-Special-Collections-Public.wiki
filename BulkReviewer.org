@@ -37,6 +37,6 @@ BulkReviewer is used to scan files for PII and other protected information. It i
 1. Navigate to the bulk-reviewer folder 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/bulkreviewer-Folder.png]]
-1. In this folder will be a json file and a folder with filenames that begin with the uuid you entered. Move both of these into the =Admin/Documentation= folder for the accession. 
+1. In this folder will be a json file and a folder with filenames that begin with the uuid you entered. Select both of these files, then right click and select Move to... and navigate to the =Admin/Documentation= folder for the accession. 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/FilesToMove.png]]
