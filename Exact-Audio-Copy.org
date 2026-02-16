@@ -75,6 +75,8 @@ You will need to connect your optical disk drive to the computer (with a write b
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#there-are-more-tracks-on-the-disk-than-expected][There are more tracks on the disk than expected]]
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#one-or-more-tracks-are-silent][One or more track is silent]]
   * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#the-disk-has-a-paper-label-that-is-getting-caught-in-the-disk-drive][The disk has a paper label that is getting caught in the disk drive]]
+  * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#eac-auto-filled-information-about-the-disk-with-information-entered-for-a-different-disk][EAC auto filled information about the disk with information entered for a different disk]]
+
 
 *** Extraction finished, but errors occurred during extraction
   1. Save a copy of the log file and CUE file as normal.
@@ -127,3 +129,6 @@ You will need to connect your optical disk drive to the computer (with a write b
 *** The disk has a paper label that is getting caught in the disk drive
   1. Notify the Digital Accessions Specialist about the issue 
   1. Extract audio using burst mode. Follow the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#the-estimated-time-remaining-for-extraction-is-very-very-long][instructions above]]
+
+*** EAC auto filled information about the disk with information entered for a different disk
+  1. This disk is very likely an exact duplicate of a disc you ripped earlier. Notify the DAS before proceeding with ripping the disc.
