@@ -131,4 +131,4 @@ You will need to connect your optical disk drive to the computer (with a write b
   1. Extract audio using burst mode. Follow the [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Exact-Audio-Copy#the-estimated-time-remaining-for-extraction-is-very-very-long][instructions above]]
 
 *** EAC auto filled information about the disk with information entered for a different disk
-  1. This disk is very likely an exact duplicate of a disc you ripped earlier. Notify the DAS before proceeding with ripping the disc.
+  1. This disk is very likely an exact duplicate of a disk you ripped earlier. Notify the DAS before proceeding with ripping the disk.
