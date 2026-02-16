@@ -36,9 +36,12 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/EvidenceItemInformation.PNG]]
 1. In the next window, "Select Image Destination," fill out the following information
-  * select the folder you created on the desktop as the Image Destination Folder
+  * Select the folder you created on the desktop as the Image Destination Folder. You will need to navigate through This PC > Local Disk > Users > the folder with your login username > Desktop > the folder you created on the desk top
+    * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/03d53304bf818a5837d1f915db5b02a3990e7fde/Wiki-Images/Software/FTK%20Imager/FTKImager-Savelocation1.png]]
+    * [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/03d53304bf818a5837d1f915db5b02a3990e7fde/Wiki-Images/Software/FTK%20Imager/FTKImager-Savelocation2.png]]
   * For the filename use the uuid-DiskImage
   * Make sure the Image Fragment Size is 0
+    * If the Image Fragment Size field is greyed out, leave the field as is
   * Make sure the compression is 0
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectImageDestinationNew.PNG]]
