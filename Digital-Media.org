@@ -170,6 +170,11 @@ Right click or control click to open a larger view of this image in a new tab
 
 ** Save access copy (DIP)
 1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy]], make a copy of the Preservation folder and put it in the Access folder. Do not copy the Restricted folder. This will be the DIP.
+   * If the accession includes files extracted from disk images of optical discs and contains more than one file system folder, only move one file system folder into the Access folder per item. 
+     * If there is a [UDF] folder present, move a copy of that folder 
+     * If there is no [UDF] folder, but there is a [Joliet] folder, move a copy of the [Joliet] folder 
+     * If there is not a [UDF] or [Joliet] folder, but there is a [ISO9660] folder, move a copy of the [ISO9660] folder
+
 1. Using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/TreeSize-Pro][TreeSize Pro]] create file inventory for the Access copy of the files. Save this directory in the Documentation folder.
 1. Add the filepath to the access copy of the files to the digital object record for the item.
  
