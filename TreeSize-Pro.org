@@ -34,6 +34,11 @@ The first time you use TreeSize there are several settings that need to be chang
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Select-Directory.PNG]]
 1. Navigate to the Working folder of the accession you are working on and click on the select folder button at the bottom of the window. 
   * When navigating through the folder select window, use the arrow buttons next to the folders instead of double clicking on folders to move within them. Double clicking on a folder may cause that folder to be selected and a scan will automatically begin in a location you don't want to scan.
+  * If you are scanning the contents of an optical disc that had multiple file system folders extracted, only scan one of the folders
+    * If there is a [UDF] folder present, scan that folder 
+    * If there is no [UDF] folder, but there is a [Joliet] folder, scan the [Joliet] folder 
+    * If there is not a [UDF] or [Joliet] folder, but there is a [ISO9660] folder, scan the [ISO9660] folder 
+
 1. The scan will begin. Depending on the size of the folder, this may take some time. Once the scan has finished, results will appear in the Details tab to the right.
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Scan-Results.PNG]]
@@ -70,6 +75,10 @@ The first time you use TreeSize there are several settings that need to be chang
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-duplicate-tab.PNG]]
 1. Click inside the file path box to select the media item or folder you would like to scan. 
+ * If you are scanning the contents of an optical disc that had multiple file system folders extracted, only scan one of the folders
+    * If there is a [UDF] folder present, scan that folder 
+    * If there is no [UDF] folder, but there is a [Joliet] folder, scan the [Joliet] folder 
+    * If there is not a [UDF] or [Joliet] folder, but there is a [ISO9660] folder, scan the [ISO9660] folder 
 1. In the top bar, make sure that "File Content" is selected as the comparison method.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-comparison-method.PNG]]
