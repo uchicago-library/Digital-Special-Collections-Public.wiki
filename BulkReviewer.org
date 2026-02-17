@@ -23,6 +23,8 @@ BulkReviewer is used to scan files for PII and other protected information. It i
 1. When the scan is finished, it will display the results. 
 
    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/ScanResults.png]]
+
+  If no results were found, you do not need to save anything and can proceed with the workflow.
 1. Click on the Download CSV button 
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/BulkReviewer/DownloadCSV.png]]
