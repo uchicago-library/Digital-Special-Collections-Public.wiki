@@ -72,6 +72,20 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/SelectImageFile.PNG]]
 1. The disk image contents will display in the Evidence Tree display on the left of the window.
+
+**** Optical Discs
+When you view the contents of some optical discs in the file viewer you may see folders with file system names in square brackets in the title ([HFS], [UDF], [Joliet], or [ISO9660]).
+
+If the disc includes a [HFS] or [HFS+] folder, extract *all* of the available folders following the instructions below. Folders should still be checked for deleted files.
+
+If the disc does not contain a [HFS] or [HFS+] folder, only extract one folder.
+  * If the If there is a [UDF] folder present, extract that folder and then proceed with the rest of the workflow 
+  * If there is no [UDF] folder, but there is a [Joliet] folder, extract the [Joliet] folder and then proceed with the rest of the workflow 
+  * If there is not a [UDF] or [Joliet] folder, but there is a [ISO9660] folder, extract the [ISO9660] folder and proceed with the rest of the workflow 
+  * If the disc does not contain any of those, ask the DAS for further instructions.
+*The folder should still be checked for deleted files following the instructions below.*
+
+*** Extracting files cont.
 1. In the Evidence Tree section of the screen locate the [root] folder, this should be at or very close to the top of the file tree.
 1. Click on the [root] folder and the full file list should appear in the File List panel. 
  * Files that appear with a red X symbol are deleted files, these should *not* be extracted
@@ -80,10 +94,10 @@ FTK Imager is used to disk image items that do not have special disk imaging nee
  * Files that are listed as File Slack under Type also do not need to be extracted.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/DoNotSelectFileSlack.PNG]]
-1. Select the files in the File List that need to be extracted. You can hold the Ctrl key to select more than one file. Do not select any files that have a red X symbol or any files that are listed as FileSlack
+1. Select the files in the File List that need to be extracted. You can hold the Ctrl key to select more than one file. Do not select any files that have a red X symbol or any files that are listed as FileSlack. If you are extracting a whole folder, click on the folder on the left-side panel instead of the individual files in the file viewer.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/WhatToSelect.PNG]]
-1. Right click on the selected files and click on select "Export Files." When prompted for a location to save the files to, select the new "Extracted Files" folder you made on the desktop.
+1. Right click on the selected files or folder and select "Export Files." When prompted for a location to save the files to, select the new "Extracted Files" folder you made on the desktop.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ExportFiles.PNG]]
 1. When the transfer has finished, click on the Remove Evidence button at the top of the screen.
