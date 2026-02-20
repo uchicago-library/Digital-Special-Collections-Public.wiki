@@ -20,7 +20,7 @@ The first time Iso Buster is started or if it has been updated, some settings wi
 
 **** Optical discs
 When you view the contents of optical discs there will be color-coded symbols to the left of the folder titles indicating the file systems present on the disc. These folders are copies of the same content stored with different file systems. Due to limitations on the lengths of filenames and allowable characters, these titles may not be the same. These symbols may be partially obscured by a refresh symbol when the disc contents are first loaded. An explanation of the colors is listed below in the instructions for extracting files.
-*If you are working on a floppy disk containing a FAT file system or an optical disc that contains HDF, HDF+, or UDF file systems*, the item can be disk imaged with Iso Buster, but the contents will need to be extracted with FTK Imager.  
+*If you are working on a floppy disk containing a FAT file system or an optical disc that contains HDF, HDF+, or UDF file systems*, the item can be disk imaged with Iso Buster, but the contents will need to be extracted with [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager.]]  
 
 *** Creating a disk image
 1. Right click on the media icon (the topmost line in the file tree)
@@ -62,7 +62,7 @@ File systems present on optical discs are indicated by symbols with the followin
 | Gray | HFS |
 
 
- * If the disc contains HFS and/or UDF file systems, the contents will need to be extracted with FTK Imager. Close Iso Buster and follow the instructions for extracting files from a disk image in FTK Imager.
+ * If the disc contains HFS and/or UDF file systems, the contents will need to be extracted with FTK Imager. Close Iso Buster and follow the instructions for [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager#extracting-files-from-a-disk-image][extracting files from a disk image in FTK Imager.]]
  * If the disc does not contain HFS, HFS+, or UDF folders, but does contain a Joliet folder, extract that folder and proceed with the workflow.
  * If the disc does not contain a Joliet folder, but does contain an ISO 9660 folder, extract that folder and proceed with the workflow.
  * If the disc does not contain any of the above file systems, ask the DAS for further instructions.
@@ -72,5 +72,5 @@ File systems present on optical discs are indicated by symbols with the followin
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/ExtractJoliet.png]]
 
 1. in the popup window, navigate to the Extracted Files folder you created. ISO Buster should auto-expand the file tree to the Unprocessed folder that contains the disk image you are extracting from.
-1. If the disk image will be retained, move the checksum file into the Fixity Check folder using Teracopy.
+1. If the disk image will be retained, move the checksum file into the Fixity Check folder using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Teracopy][Teracopy.]]
 1. If the disk image will not be retained, delete the disk image file, cue file (if present), and the checksum file.
