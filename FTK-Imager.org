@@ -82,7 +82,7 @@ If the disc does not contain a [HFS] or [HFS+] folder, only extract one folder.
   * If the If there is a [UDF] folder present, extract that folder and then proceed with the rest of the workflow 
   * If there is no [UDF] folder, but there is a [Joliet] folder, extract the [Joliet] folder and then proceed with the rest of the workflow 
   * If there is not a [UDF] or [Joliet] folder, but there is a [ISO9660] folder, extract the [ISO9660] folder and proceed with the rest of the workflow 
-  * If the disc does not contain any of those, ask the DAS for further instructions.
+  * If the disc does not contain any of the above file systems, ask the DAS for further instructions.
 *The folder should still be checked for deleted files following the instructions below.*
 
 *** Extracting files cont.
@@ -113,3 +113,11 @@ If the disc does not contain a [HFS] or [HFS+] folder, only extract one folder.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/36cf2c46afe4cd6348581e9b5aa2338e12fa568b/Wiki-Images/Software/FTK%20Imager/ExportDirectoryListings.PNG]]
 1. In the pop-up window navigate to the =Admin/Documentation= folder of the collection folder in =digital_archives= and save the file inventory
+
+*** Troubleshooting
+
+**** An item or image file was selected, but the contents are not displaying in the evidence tree panel
+  * If you are imaging a media item, first check to see if the contents of the media item appear in File Explorer. If the contents do not, the disk may not be able to be opened on this computer. Ask the Digital Accessions Specialist for guidance.
+  * If contents do appear in File Explorer, you may need to reset the windows in FTK Imager. Click on View and then select Reset Docked Windows. The evidence tree panel should reappear.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/FTK%20Imager/Reset-Docked-Windows.png]]
+  * If this does not work, safely eject the media item and reboot the computer. If the problem still persists, ask the Digital Accessions Specialist for next steps.
