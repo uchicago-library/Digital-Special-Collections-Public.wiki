@@ -1,2 +1,76 @@
 * Overview
-Iso Buster is used to disk imager Zip and Jaz Drives. If you have an item that needs to be imaged with Iso Buster, contact the Digital Accessions Specialist for further instructions.
+Iso Buster is our second-choice for disk imaging media items that do not have special disk imaging needs.
+** Configurations
+The first time Iso Buster is started or if it has been updated, some settings will need to be applied
+
+ * Click on Options and then select Image Files
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/Options-ImageFile.png]]
+
+ * Under Image File Creation, make sure that the check box next to "Split large Image Files" is unchecked
+ * Under "Select when a cue sheet file will be created" select "Always after a CD, DVD, or BD image is created.
+ * Under "Select when a MD5 checksum file will be created" select "Always after an image is created."
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/Options-Selections.png]] 
+
+ * Click OK
+
+** Instructions
+*** Adding a media item
+1. Click on the drop-down arrow next to Select a drive and select the appropriate drive. The contents of the media item should display in the left panel. Clicking on a folder will highlight it and reveal an arrow symbol to the left of the folder title. Clicking on this arrow will expand the contents of the folder and individual file titles will be displayed in the right panel.
+
+**** Optical discs
+When you view the contents of optical discs there will be color-coded symbols to the left of the folder titles indicating the file systems present on the disc. These folders are copies of the same content stored with different file systems. Due to limitations on the lengths of filenames and allowable characters, these titles may not be the same. These symbols may be partially obscured by a refresh symbol when the disc contents are first loaded. An explanation of the colors is listed below in the instructions for extracting files.
+*If you are working on a floppy disk containing a FAT file system or an optical disc that contains HDF, HDF+, or UDF file systems*, the item can be disk imaged with Iso Buster, but the contents will need to be extracted with FTK Imager.  
+
+*** Creating a disk image
+1. Right click on the media icon (the topmost line in the file tree)
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/RightClickMediaIcon.png]]
+1. Select Extract <Image> and then select RAW. 
+  * The content of the parenthesis will vary based on the type of media you are imaging, make sure to select the RAW option and not the User Data or RAW2UserData options.
+1. A new window will appear. Select the correct Unprocessed folder for the item as the save location
+1. In the file name field enter the uuid followed by -DiskImage (e.g. 2025-998-005-DiskImage)
+1. Select *.iso in the dropdown menu next to "Save as type"
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/SaveSelections.png]]
+1. Click on save
+1. A pop-up window will appear with a progress bar
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/Progress%20Bar.png]]
+1. When imaging has completed you should have the following in the Unprocessed folder
+  * For optical disks there should be a CUE file, a Disc Image File, and a Checksum file
+    [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/FilesSaved.png]]
+
+  * For other media items there should be a Disc Image File and a Checksum file
+1. Close Iso Buster and safely eject the disk
+
+*** Extracting files from a disk image
+1. Click on File and select Open Image File
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/OpenImageFile.png]]
+1. Navigate to the Unprocessed folder where the disk image was saved and double click on the disk image file
+1. In File Explorer, navigate to the Unprocessed folder for the item and create a new folder titled Extracted Files
+1. In the file tree panel of Iso Buster identify which folders need to be extracted. *Do not extract folders that are titled File Slack*.
+**** Optical Discs
+File systems present on optical discs are indicated by symbols with the following colors
+
+[[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/FileSystemColorsRefreshed.png]]
+| Color | File system |
+| Red | ISO 9660 |
+| Blue | Joliet |
+| Purple | UDF |
+| Gray | HFS |
+
+
+ * If the disc contains HFS and/or UDF file systems, the contents will need to be extracted with FTK Imager. Close Iso Buster and follow the instructions for extracting files from a disk image in FTK Imager.
+ * If the disc does not contain HFS, HFS+, or UDF folders, but does contain a Joliet folder, extract that folder and proceed with the workflow.
+ * If the disc does not contain a Joliet folder, but does contain an ISO 9660 folder, extract that folder and proceed with the workflow.
+ * If the disc does not contain any of the above file systems, ask the DAS for further instructions.
+
+1. Right click on the folder to be extracted and select Extract contents.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/ee5d8859fb7f7ed5de7995151b7da8e82acb80e5/Wiki-Images/Software/IsoBuster/ExtractJoliet.png]]
+
+1. in the popup window, navigate to the Extracted Files folder you created. ISO Buster should auto-expand the file tree to the Unprocessed folder that contains the disk image you are extracting from.
+1. If the disk image will be retained, move the checksum file into the Fixity Check folder using Teracopy.
+1. If the disk image will not be retained, delete the disk image file, cue file (if present), and the checksum file.
