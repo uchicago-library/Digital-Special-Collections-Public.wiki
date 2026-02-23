@@ -97,7 +97,8 @@ Right click or control click to open a larger view of this image in a new tab
     You will need to create a *disk image* using  
     + [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Brasero][Brasero]] for Optical Disks with interactive elements 
     + Or [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] for all other media items. If FTK Imager is unsuccessful, [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Guymager][Guymager]] (part of BitCurator) should be attempted. 
-        + In some cases Guymager and FTK may not work with Zip or Jaz drives. If this happens use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Iso-Buster][Iso Buster]] instead. 
+        + In some cases Guymager and FTK may not work with Zip or Jaz drives. If this happens use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Iso-Buster][Iso Buster]] instead.
+        + If the media item is a flash drive or removable hard drive with a capacity of 500 GB or larger, ask the Digital Accessions Specialist before imaging to ensure there is adequate space on the workstation computer. 
 13. If the item is a video DVD with interactive features, you will also need to create an MP4 copy using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Handbrake][Handbrake]] 
 14. If the files /do not/ have specialized software dependencies and the whole disk image does not need to be retained, files should be extracted using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image should be deleted. Any reports generated during this process should be saved in the Logs folder. 
 15. If the files /do/ have specialized software dependencies and the whole disk image does need to be retained, files should be extracted using [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/FTK-Imager][FTK Imager]] and the original disk image should be saved for inclusion in the AIP. Any reports generated during this process should be saved in the Logs folder. 
@@ -113,6 +114,7 @@ Right click or control click to open a larger view of this image in a new tab
     + Only a portion of the files will be accessioned 
     + The media contained is a published item available elsewhere 
     + Contents and functionality will not be lost or irreparably altered if not disk imaged
+    + The item is a flash drive or removable hard drive with 1 GB or less of data
 17. Use [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/HashMyFiles][HashMyFiles]] to conduct another fixity check and compare the results to the previous check to ensure files were copied correctly. Save the HashMyFiles report to the Fixity checks folder. 
 
 ** Conduct initial appraisal of files
