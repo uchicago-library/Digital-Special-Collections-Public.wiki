@@ -159,7 +159,7 @@ Right click or control click to open a larger view of this image in a new tab
    + The item has artefactual value 
    + File transfer was unsuccessful 
    + The file contents require specialized software or research data 
-1. If any of these criteria are met, box the item, shelve it in long-term storage in N 45, and update the item’s location in ArchivesSpace. 
+1. If any of these criteria are met, box the item, shelve it in long-term storage, and update the item’s location in ArchivesSpace. 
 1. If none of the above criteria have been met, the item can be put in the e-recycling bin once verification of a server backup has been received. 
 
 ** Update status and location in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]
