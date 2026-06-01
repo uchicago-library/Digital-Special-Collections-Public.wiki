@@ -1,0 +1,43 @@
+* Overview and Visualization
+[[https://canva.link/vykzcdr88gx2yuz][Full visualization]]
+
+* I. Acquisition and Cataloging
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/main/Wiki-Images/Rare-Books/Born-Digital-Rare-Books-Workflow-Part1.png]]
+
+1. The Special Collections Metadata Librarian creates a catalog record for the born-digital rare book. A note is included in the catalog record about access. 
+2. The Special Collections Metadata Librarian and the Curator of Rare Books share provenance documentation with the Digital Special Collections Unit via Box. A subfolder is made within the designated Box folder to contain the provenance documentation for a digital media item. The subfolder is named with the Bib number assigned to the digital media item during cataloging. A comment is added to the new Box subfolder to alert the Digital Accessions Specialist that new documentation is available (@Person’sName). 
+
+* II. Transfer of Digital Media Item
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/main/Wiki-Images/Rare-Books/Born-Digital-Rare-Books-Workflow-Part2.png]]
+
+The Special Collections Metadata Librarian: 
+1. Places the digital item into a file folder and writes the Bib number on the folder heading. 
+2. Leaves the foldered digital media item in the designated drop-off bin located in the Digital Accessions Specialist’s desk in Special Collections. 
+3. Emails the Digital Accessions Specialist and CCs the Head of Digital Special Collections, notifying them that a born-digital rare book has been transferred to the Digital Special Collections Unit. 
+
+* III. Preservation Copy Made and Stored
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/main/Wiki-Images/Rare-Books/Born-Digital-Rare-Books-Workflow-Part3.png]]
+#+BEGIN_QUOTE
+Right click or control click to open a larger view of this image in a new tab
+#+END_QUOTE
+The Digital Accessions Specialist: 
+
+1. Copies the contents of the born-digital rare book according to established protocols for handling digital media.  
+2. Saves a preservation copy of the born-digital rare book to the designated directory in the LDR, following the folder structure template.
+3. Generates a checksum report for the copied files and saves it in the same LDR directory. 
+4. Saves shared provenance documentation alongside the files in the same LDR directory. 
+6. Returns the digital media item to the Special Collections Metadata Librarian’s desk. 
+6. Emails the Special Collections Metadata Librarian and CCs the Curator of Rare Books to notify them that the digital media item has been returned to them and share if copying was successful. If successful, shares a file path to the preservation copy in the LDR. 
+
+* IV. Further Analysis and Description
+
+[[https://github.com/uchicago-library/Digital-Special-Collections/blob/main/Wiki-Images/Rare-Books/Born-Digital-Rare-Books-Workflow-Part4.png]]
+
+The Special Collections Metadata Librarian: 
+
+1. Inspects the contents of the born-digital rare book saved to the LDR. The Digital Special Collections Unit can assist with software as needed (QuickView Plus is available on a DAS computer and on the reading room laptop. It may be the best bet for opening many file types). 
+2. Updates the catalog record as needed. 
+3. /Optional, but appreciated:/ Adds notes as a README text file to the LDR directory that would aid in later access to the contents (i.e. if there are unusual file formats, rendering problems, etc.). 
