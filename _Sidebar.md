@@ -27,6 +27,7 @@
     + [OneDrive](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/OneDrive#ii-transfer)
     + [SharePoint](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/SharePoint#ii-transfer)
 * [Email](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Email#ii-transfer)
+* [Born-Digital Rare Books](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Born%E2%80%90Digital-Rare-Books)
 
 # III. [Accessioning and Processing](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Accessioning-and-Processing)
 * [All file types except email](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Accessioning-and-Processing)
