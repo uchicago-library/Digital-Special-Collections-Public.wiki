@@ -3,7 +3,7 @@ TreeSize Pro is used to generate file inventories and identify duplicate files.
 ** Configuring Settings
 The first time you use TreeSize there are several settings that need to be changed.
 *** Enabling full directory tree view
-1. Click on the details tab at the top of the window
+1. Click on the home tab at the top of the window
 1. Click on the options button. This will open up a new window.
  
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/359c4885a0f3f440d7b6d862e7f9b0e166505f85/Wiki-Images/Software/TreeSize/TreeSize-Home-Options-Button.png]]
@@ -15,7 +15,7 @@ The first time you use TreeSize there are several settings that need to be chang
 
 
 *** Configuring csv exports
-1. Click on the details tab at the top of the window
+1. Click on the home tab at the top of the window
 1. Click on the options button. This will open up a new window.
 1. Under "Export" on the left side of the pop-up window, select CSV
 1. Make sure that your settings match the image below
