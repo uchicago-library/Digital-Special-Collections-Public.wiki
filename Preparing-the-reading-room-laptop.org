@@ -16,15 +16,40 @@ This page contains instructions for loading files onto the reading room laptop f
 1. Move the request to the "Born-Digital Files in Process of Being Transferred" Aeon queue
 1. Log onto the Reading Room Laptop with your staff credentials
 1. On the laptop, log into ArchivesSpace and search for the item title from the Aeon request
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-SearchBar.png]]
 1. Find the archival object with the title, make sure not to select an archival object that is listed as being in a restricted series 
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-ArchivalObject.png]]
+ #+BEGIN_QUOTE
+ Item record for files that are ok to circulate
+ #+END_QUOTE
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-RestrictedObject.png]]
+ #+BEGIN_QUOTE
+ Item record for files that are restricted and should not circulate
+ #+END_QUOTE
+
 1. Click on "View" on the far right of the row
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-ViewButton.png]]
 1. This will open the item record for the item. Look at the file tree and verify that this is the file package needed for the request
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-FileTreeView.png]]
 1. Scroll down to instances 
-1. Click on the arrow next to the Digital Object 
+1. Click on the arrow next to the Digital Object
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-Instances.png]] 
 1. Click on the blue link and then click on View
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-ViewDigitalObject.png]]
 1. This will open up the Digital Object record.
 1. Under file versions will be a file path. Copy the full file path, it should start with =\\=
+ 
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-FilePath.png]]
 1. Open a File Explorer window and paste the file path into the text box at the top of the window, then click enter
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-SearchFilePath.png]]
 1. This should take you to the folder containing the files the patron has requested
 1. Use Ctrl + A to select all the files in the folder
 1. Right click and select Copy or use Ctrl + C
@@ -32,6 +57,8 @@ This page contains instructions for loading files onto the reading room laptop f
 1. Create a folder with the patron's surname
 1. Paste the copied files into that folder with Teracopy.
   * If you paste, a window should appear asking which application you would like to use to paste. Select Teracopy in this window.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-Teracopy-Paste.png]]
 1. Record which patron account was used in the user notes field of the Aeon request 
 1. Log out of your staff account and log into the patron account that was used.
 1. Verify the copied files are available on the desktop
