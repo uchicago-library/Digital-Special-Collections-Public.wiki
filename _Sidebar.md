@@ -33,6 +33,8 @@
 * [All file types except email](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Accessioning-and-Processing)
 * [Email](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Email#iii-accessioning-and-processing)
 
+# IIII. [Access](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Access)
+
 # Tools
 * [Software](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Software-Master-List)
 * [Hardware](https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Hardware-Master-List)
