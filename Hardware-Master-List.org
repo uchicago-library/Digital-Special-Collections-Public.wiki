@@ -14,9 +14,7 @@
 
 | Digital Intelligence UltraBlock kit SAS | Write blocker | SAS drives | Windows 7, 8, 10, MacOS X, Most modern Linux distributions | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Digital-Intelligence-UltraBlock-kit-SAS][Instructions]] |
 
-| Sabrent USB Floppy Disk Drive | Floppy disk drive | Floppy disks | | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Floppy-Disk-Drive][Instructions]] |
-
-| HP USB Floppy Disk Drive | Floppy disk drive | Floppy disks | | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Floppy-Disk-Drive][Instructions]] |
+| USB Floppy Disk Drive | Floppy disk drive | Floppy disks | | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Floppy-Disk-Drive][Instructions]] |
 
 | Iomega Zip 100 Drives | Zip disk drive | Zip disks | | [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Zip-Disk-Drives][Instructions]] |
 
