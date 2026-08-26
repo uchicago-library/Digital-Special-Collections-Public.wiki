@@ -1,16 +1,17 @@
-This page contains instructions for loading files onto the reading room laptop for use by patrons in the reading room.
-
+This page contains instructions for loading files onto the reading room laptop for use by patrons in the reading room. 
+*
 ** Initial Aeon Steps
-1. Move the Aeon request to the born-digital queue
+1. Move the Aeon request to the "New Born-Digital Request" queue
 2. Check the born-digital checkbox
 
-** Review the Request
-1. Review request 
-1. Determine the method of delivery 
-1. Alert Digital Special Collections staff to the request 
-1. Digital Special Collections staff will review the request for potential file format issues 
-1. Send a follow-up message in Lib answers 
-1. Log the request in Lib apps 
+** Review Request
+1. Use the Born-Digital Access Decision Tree to determine if access can be granted AND if the reading room laptop is the best method of delivery. If yes to both, proceed.
+1. Alert Digital Special Collections staff to the request. Digital Special Collections staff will review the request for potential file format issues. 
+
+** Communication
+1. Send a follow-up message in LibAnswers with access determination within 5 business days. Boilerplate language is available in LibAnswers.
+1. Approve LibCal appointment. Boilerplate language is available.
+1. If the request is made in-person, log the request in LibApps. 
 
 ** Copy files to laptop
 1. Move the request to the "Born-Digital Files in Process of Being Transferred" Aeon queue
