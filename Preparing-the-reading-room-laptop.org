@@ -54,7 +54,9 @@ This page contains instructions for loading files onto the reading room laptop f
 1. This should take you to the folder containing the files the patron has requested
 1. Use Ctrl + A to select all the files in the folder
 1. Right click and select Copy or use Ctrl + C
-1. In a different File Explorer window, navigate to the Desktop for one of the patron accounts
+1. In a different File Explorer window, navigate to the Desktop for one of the patron accounts using the shortcuts on the desktop of your staff account. If you do not yet have these shortcuts set up, a member of Digital Special Collections can assist.
+
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/4758922877f7a1bfca84ea1f3dc79c5c8fd84e96/Wiki-Images/Access/Laptop/Acess-laptop-patron-folders.png]]
 1. Create a folder with the patron's surname
 1. Paste the copied files into that folder with Teracopy.
   * If you paste, a window should appear asking which application you would like to use to paste. Select Teracopy in this window.
