@@ -5,7 +5,7 @@ This page contains instructions for loading files onto the reading room laptop f
 2. Check the born-digital checkbox
 
 ** Review Request
-1. Use the [[https://canva.link/mj1m9fmc4ugfb2r][Born-Digital Access Decision Tree]] to determine if access can be granted AND if the reading room laptop is the best method of delivery. If yes to both, proceed.
+1. Use the Born-Digital Access Decision Tree to determine if access can be granted AND if the reading room laptop is the best method of delivery. If yes to both, proceed.
 1. Alert Digital Special Collections staff to the request. Digital Special Collections staff will review the request for potential file format issues. 
 
 ** Communication
