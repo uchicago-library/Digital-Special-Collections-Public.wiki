@@ -63,6 +63,8 @@ Right click or control click to open a larger view of this image in a new tab
   3. Sub-series records for each type of digital media in the accession (floppy disks, optical disks, email, etc.)
 
   * *If the accession contains commercially produced items, ask the DAS before proceeding with assigning a unique identifier or transferring files.* 
+
+ * *If the accession contains 10 or more optical discs, ask the DAS before proceeding. It may be better to use the Nimbie to transfer the contents of the optical discs.*
  
 3. Each digital media item should have a unique identifier assigned. These should be written in sharpie on the back of the case or envelope that holds the item and should not obscure any text printed on the case. For items such as 3.5” floppy disks or Zip disks, write the uuid on the plastic portion of the back side of the disk.
   * If there is more than one item in the same case, such as a CD case with two disks, write the uuid of both disks on the back of the case and make sure the numbers are sequential. If the first disk in the case has a uuid that ends in 001, the other disk in the case should have a uuid that ends in 002. 
