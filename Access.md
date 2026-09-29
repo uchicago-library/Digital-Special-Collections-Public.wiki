@@ -2,7 +2,7 @@
 
 [Full visualization](https://www.canva.com/design/DAG0pfSWLEc/og1WtlExK9Y5XFJXBboK0A/edit?utm_content=DAG0pfSWLEc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-[Born-Digital Access Decision Tree](https://www.canva.com/design/DAG2bvESKMg/E3sfvgISI9havs53K82CiA/edit?utm_content=DAG2bvESKMg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Born-Digital Access Decision Tree](https://canva.link/mj1m9fmc4ugfb2r)
 
 # Reading Room Access Procedures
 
