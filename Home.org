@@ -74,8 +74,8 @@ Welcome to the Digital Special Collections public wiki! This wiki contains proce
 <table>
     <tr>
         <td valign="top" style="width: 33.333%">
-            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Access">Access</a></h2>
-            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections/wiki/Access"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/8528a8409252a98e02e8ec2ed65f719a4cca6f2c/Wiki-Images/Access/Laptop/access.png" width="256" height="256" alt="An icon comprised of a hand offering a floppy disk into an outstretched hand" /></a></p>
+            <h2><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Access">Access</a></h2>
+            <p><a href="https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/Access"><img src="https://github.com/uchicago-library/Digital-Special-Collections/blob/8528a8409252a98e02e8ec2ed65f719a4cca6f2c/Wiki-Images/Access/Laptop/access.png" width="256" height="256" alt="An icon comprised of a hand offering a floppy disk into an outstretched hand" /></a></p>
 <p>Steps to:</p>
             <ul>
                 <li>Determine appropriate means of access for born-digital collections</li>
