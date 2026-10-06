@@ -1,5 +1,5 @@
 This page contains instructions for loading files onto the reading room laptop for use by patrons in the reading room. 
-*
+
 ** Initial Aeon Steps
 1. Move the Aeon request to the "New Born-Digital Request" queue
 2. Check the born-digital checkbox
