@@ -2,7 +2,6 @@ This page contains instructions for loading files onto the reading room laptop f
 
 ** Initial Aeon Steps
 1. Move the Aeon request to the "New Born-Digital Request" queue
-2. Check the born-digital checkbox
 
 ** Review Request
 1. Use the [[https://canva.link/mj1m9fmc4ugfb2r][Born-Digital Access Decision Tree]] to determine if access can be granted AND if the reading room laptop is the best method of delivery. If yes to both, proceed.
@@ -66,3 +65,10 @@ This page contains instructions for loading files onto the reading room laptop f
 1. Log out of your staff account and log into the patron account that was used.
 1. Verify the copied files are available on the desktop
 1. In Aeon, move the request to the “Born-digital Files on Laptop” queue
+
+** Deleting files when the patron has left
+1. When the patron has finished viewing files and is not planning on returning to view them again, they can be deleted from the laptop.
+1. Login to the laptop using the patron credentials (patron1 or patron2) that the patron used.
+1. Locate the folder with their surname on the desktop. Right click and select "delete"
+1. Locate the Recycle Bin icon on the desktop, right click and select 'Empty Recycle Bin"
+  * Emptying the recycle bin helps us ensure that no files from a previous patron visit are visible to later patrons.
