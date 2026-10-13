@@ -15,7 +15,10 @@ This page contains instructions for loading files onto the reading room laptop f
 ** Copy files to laptop
 1. Move the request to the "Born-Digital Files in Process of Being Transferred" Aeon queue
 1. Log onto the Reading Room Laptop with your staff credentials
-1. On the laptop, log into ArchivesSpace and search for the item title from the Aeon request
+1. On the laptop, log into ArchivesSpace. Use the UChicago Okta Sign In button in the top right corner. Do not use the log in fields in the center of the page
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/7edb931b36b5d2b52ddd9d89a0af1a4bf5a3169e/Wiki-Images/Software/ArchivesSpace/ASpace-Okta.png]]
+1. Search for the item title from the Aeon request
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-ASpace-SearchBar.png]]
 1. Find the archival object with the title, make sure not to select an archival object that is listed as being in a restricted series 
