@@ -64,7 +64,7 @@ This page contains instructions for loading files onto the reading room laptop f
   * If you paste, a window should appear asking which application you would like to use to paste. Select Teracopy in this window.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-Teracopy-Paste.png]]
-1. Record which patron account was used in the user notes field of the Aeon request 
+1. In the Aeon request, right click into the Notes field at the bottom of the Request Information window and add a note about which Patron account was used (patron1 or patron2). 
 1. Log out of your staff account and log into the patron account that was used.
 1. Verify the copied files are available on the desktop
 1. In Aeon, move the request to the “Born-digital Files on Laptop” queue
