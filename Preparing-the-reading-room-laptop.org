@@ -58,14 +58,25 @@ This page contains instructions for loading files onto the reading room laptop f
 1. Right click and select Copy or use Ctrl + C
 1. Navigate to the Desktop for one of the patron accounts using the shortcuts on the desktop of your staff account. If you do not yet have these shortcuts set up, a member of Digital Special Collections can assist.
 
- [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/4758922877f7a1bfca84ea1f3dc79c5c8fd84e96/Wiki-Images/Access/Laptop/Acess-laptop-patron-folders.png]]
+ [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/fa8263ac4f1b9a4165fb9cb0f43e54a6373ccf34/Wiki-Images/Access/Laptop/laptop-patron-desktop-folders.png]]
 
  * The first time you access the patron1 or patron2 desktop, you may see a pop-up saying you do not have permission to access that folder. Click on the Continue button in this pop-up. If you are still denied access, contact the Digital Accessions Specialist or Head of Digital Special Collections for help.
 
  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/7ef0b010e421de356fbbc0cf7ecb4a89cd8936c7/Wiki-Images/Access/Laptop/laptop-no-permission-pop-up.png]]
 
-1. Create a folder with the patron's surname
-1. Paste the copied files into that folder with Teracopy.
+1. Create a folder with the patron's surname. There are two ways to do this
+ 1. Right click (press on the bottom right corner of the track pad) in an empty area of the File Explorer window, then hover over New, and then select Folder. Then type in the patron's surname and then press the Enter button on the keyboard.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/fa8263ac4f1b9a4165fb9cb0f43e54a6373ccf34/Wiki-Images/Access/Laptop/laptop-create-new-folder.png]]
+ 1. Click on an empty area of the File Explorer window, then press Ctrl + Shift + N. This will create a new folder with the title already highlighted. You can then type in the patron's surname and then press the Enter button on the keyboard.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/fa8263ac4f1b9a4165fb9cb0f43e54a6373ccf34/Wiki-Images/Access/Laptop/laptop-new-folder.png]]
+ * If you need to change the folder title (you mistyped the surname), you can either 
+ 1. Right click (press on the bottom right corner of the track pad) while the cursor is over the folder, then select Rename
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/fa8263ac4f1b9a4165fb9cb0f43e54a6373ccf34/Wiki-Images/Access/Laptop/laptop-rename-folder.png]]
+ 1. Click once on the folder to select it, then click the F2 button on the keyboard.
+1. Paste the copied files into the surname folder with Teracopy.
   * If you paste, a window should appear asking which application you would like to use to paste. Select Teracopy in this window.
 
   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/0abbd547c56d1bf7b16b4acf94fa1695ca8ac9a0/Wiki-Images/Access/Laptop/Access-Teracopy-Paste.png]]
