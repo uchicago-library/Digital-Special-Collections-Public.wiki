@@ -44,8 +44,13 @@
 
 If materials are out of scope and should be deaccessioned
 1. A list of removed items and an explanation for why they were removed should be recorded and added to the collection file in the SCRC's digital Collection Files.
-1. A list of removed items and an explanation for why they were removed should be recorded in the Deaccession field in the Accession record in ArchivesSpace. Refer to the [[https://uchicago.app.box.com/file/1714800282876?s=pw597bhh393zfztqnvgqo572sxcfxrue][Description Guidelines for ArchivesSpace]] for more information on how to fill out this field.
+1. A list of removed items and an explanation for why they were removed should be recorded in the Disposition field in the Accession record in ArchivesSpace
 1. The separation sheet in the physical collection should be removed or updated.
+1. The accession inventory should be updated. Include the following at the end of the inventory
+  1. UPDATED BY: your name
+  1. DATE: the date the update is being made
+  1. REASON: Include what was deaccessioned, why, the original transferred media count, and a note explaining that more information can be found in the ArchivesSpace accession record.
+1. Print a copy of the updated inventory and add it to the paper collection files. 
  
  
 * II. Transfer
@@ -232,7 +237,19 @@ Right click or control click to open a larger view of this image in a new tab
 1. Update the status of the accession from “in-progress” to “completed” in [[https://github.com/uchicago-library/Digital-Special-Collections-Public/wiki/ArchivesSpace][ArchivesSpace]]. Any additional information should be added to the accession record if needed. 
 1. Check to make sure the location information for any physical items being kept is up-to-date.
 
-** Update the separation sheet 
+** Update records outside of ArchivesSpace 
+1. Retrieve the original separation sheet from the analog materials and create a new separation sheet using the template in [[https://uchicago.app.box.com/file/1564662372000?s=onz2scgkj0ynsn895xfbf0anzv3ss746][Box]]
+1. On the new sheet, update the count of digital media to no longer include the items that were deaccessioned.
+1. Print the new separation sheet and replace the original separation sheet in the analog materials with the new separation sheet.
+1. A list of removed items and an explanation for why they were removed should be recorded and added to the collection file in the SCRC's digital Collection Files.
+1. A printed copy of the deaccessioned items list should be added to the paper Collection files
+1. A list of removed items and an explanation for why they were removed should be recorded in the Disposition field in the Accession record and Collection record in ArchivesSpace.
+1. The accession inventory should be updated. Include the following at the end of the inventory
+  1. UPDATED BY: your name
+  1. DATE: the date the update is being made
+  1. REASON: Include what was deaccessioned, why, the original transferred media count, and a note explaining that more information can be found in the ArchivesSpace accession record.
+1. Print a copy of the updated inventory and add it to the paper collection files.
+
 *If there were media items that had unsuccessful file transfers*
 1. Retrieve the original separation sheet from the analog materials and create a new separation sheet using the template in [[https://uchicago.app.box.com/file/1564662372000?s=onz2scgkj0ynsn895xfbf0anzv3ss746][Box]]
 1. On the new sheet, update the count of digital media to no longer include the items that had unsuccessful transfers and add or update the General Note field to explain to explain which items could not have files transferred and that the items have been retained.
