@@ -36,7 +36,7 @@
 3. Assign the transfer a unique identifier. An item stub record should be created in ArchivesSpace that includes this identifier. 
 
 ** Prepare a landing spot for the files in a secure server space
-5. Create a temporary folder in Staging by creating a copy of the Template folder inside Staging and renaming it with the EADID. Make sure to add the EADID to the SCRC EADID list at if you created a new one. 
+5. Create a temporary folder in Staging by creating a copy of the Template folder inside Staging and renaming it with the EADID. Check the master EADID list in SharePoint first. If there isn't an existing EADID for this collection, create one and add it to the list.
 6. Within the new EADID folder you just created in Staging, create another folder with the accession number for the files you are transferring. 
 7. Move the Admin and Data folders into that accession folder.
 
