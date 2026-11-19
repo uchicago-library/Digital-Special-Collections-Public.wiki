@@ -2,34 +2,36 @@
 CrowdStrike is used to scan media items for viruses on Windows machines.
 
 ** Instructions
-
 *** Start a new scan
- 1. Click on the Windows start button at the bottom of your screen
+1. Open a File Explorer winder 
+1. After attaching the appropriate writeblocker and media reader to the computer, wait for the media reader / drive to appear in left panel underneath "This PC"
+1. Right click on the reader in the list and select "Show More Options"
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/WindowsButton.png]]
- 1. Click on Settings
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/Crowdstrike-OtherOptions.png]]
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/SettingsButton.png]]
- 1. Select Privacy & Security on the left side of the window
+1. Hover over CrowdStrike Falcon malware scan and then select "Scan"
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/Privacy%20and%20Security.png]]
- 1. Select Windows Security 
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/CrowdStrike-ScanSelect.png]]
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/Windows%20Security.png]]
- 1. Select Virus and threat protection. This will open a new window.
+1. A pop-up will appear in the lower right corner of the screen indicating the scan has started
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/VirusandThreatProtection.png]]
- 1. Click Scan options underneath the Quick Scan button
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/CrowdStrike-StartingScan.png]]
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/Scan%20Options.png]]
- 1. Select Custom Scan
+1. After a few seconds another pop-up should appear indicating the scan has finished
 
-  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/CustomScan.png]]
-   
- 1. In the pop-up window, navigate to the drive with the media you want to scan in the left side bar and then click on "select folder"
- 1. The scan will start. You can see the progress at the top of the Scan options page.
- 1. After the scan is complete it will display when the last scan was completed, how many threats were found, how long the scan lasted, and how many files were scanned.
+*** Review scan results
+1. right click anywhere on the desktop outside of any application windows
+1. Click on "Show More Options"
 
-   [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/334f0898a1bdebd04a559a9797866a7385267945/Wiki-Images/Software/CrowdStrike/Scan%20Results.png]]
-  * *If any threats were detected, eject the media item and notify the Digital Accessions Specialist.*
-  * If no threats were detected, you may proceed with accessioning.
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/CrowdStrike-DesktopMoreOptions.png]]
+
+1. Hover over CrowdStrike Falcon  malware scan and select "See results of last scan"
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/CrowdStrike-SeeResults.png]]
+
+1. A terminal window will appear. Make sure the that the number of Suspicious files is zero.
+
+  [[https://github.com/uchicago-library/Digital-Special-Collections-Public/blob/504e7d45124408a54ec2f18ce7964d22839e5c83/Wiki-Images/Software/CrowdStrike/CrowdStrike-ViewResults.png]]
+ 
+  * If the number of suspicious files is *not* zero, copy the contents of the terminal window and paste the contents into an email or message to the Digital Accessions Specialist. Eject the media item from the computer and do not proceed with transferring files.
+1. Close the terminal window and proceed with transferring files
